@@ -1,7 +1,7 @@
 {
   "WAQI|-565105": {
     "region": "Bakersfield, CA",
-    "tier": "alert",
+    "tier": "watch",
     "firstSeen": 1795728533952,
     "lastAlertedAt": 1795936969353,
     "issueNumber": 2678
@@ -13,222 +13,12 @@
     "lastAlertedAt": 1795851904086,
     "issueNumber": 2737
   },
-  "WAQI|-559777": {
-    "region": "Street Academy AS, null",
-    "tier": "watch",
-    "firstSeen": 1795895943381,
-    "lastAlertedAt": 1795895943381,
-    "issueNumber": 2743
-  },
-  "US|GA|Atlanta": {
-    "region": "Atlanta, GA",
-    "tier": "alert",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2749
-  },
-  "US|CA|Bakersfield": {
-    "region": "Bakersfield, CA",
-    "tier": "alert",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2750
-  },
-  "US|CA|Border Area": {
-    "region": "Border Area, CA",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2751
-  },
-  "US|CA|Fresno": {
-    "region": "Fresno, CA",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2752
-  },
-  "US|NV|Las Vegas": {
-    "region": "Las Vegas, NV",
-    "tier": "alert",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2753
-  },
-  "US|CA|Metro Riverside CO": {
-    "region": "Metro Riverside CO, CA",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2754
-  },
-  "US|AZ|Nogales": {
-    "region": "Nogales, AZ",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2755
-  },
-  "US|AZ|Phoenix": {
-    "region": "Phoenix, AZ",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2756
-  },
-  "US|CA|Portola": {
-    "region": "Portola, CA",
-    "tier": "alert",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2757
-  },
-  "US|CA|S Central LA CO": {
-    "region": "S Central LA CO, CA",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2758
-  },
-  "US|IL|St. Louis (Metro-east)": {
-    "region": "St. Louis (Metro-east), IL",
-    "tier": "alert",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2759
-  },
-  "WAQI|-399112": {
-    "region": "Stagg ES (6890), null",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2760
-  },
-  "WAQI|4207": {
-    "region": "Burns Lake Fire Centre, British Comlumbia, Canada, CA",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2761
-  },
-  "WAQI|276": {
-    "region": "Fresno - Garland, Fresno, California, CA",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2762
-  },
-  "WAQI|-1364728": {
-    "region": "Beacon Ave, null",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2763
-  },
-  "WAQI|-506236": {
-    "region": "South Escondido Boulevard, null",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2764
-  },
-  "WAQI|-662017": {
-    "region": "Richmond Street West, null",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2765
-  },
-  "WAQI|-2606233": {
-    "region": "Black Urban Farmers Association-BUFA, null",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2766
-  },
-  "WAQI|274": {
-    "region": "Clovis-N Villa Avenue, Fresno, California, CA",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2767
-  },
-  "WAQI|-399034": {
-    "region": "Graham ES (4219), null",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2768
-  },
-  "WAQI|-398455": {
-    "region": "Saint Augustine, null",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2769
-  },
   "WAQI|-399166": {
     "region": "Rio Linda & Grand, null",
     "tier": "watch",
     "firstSeen": 1795936969353,
     "lastAlertedAt": 1795936969353,
     "issueNumber": 2770
-  },
-  "WAQI|5358": {
-    "region": "Portola - Gulling Street, Plumas, California, null",
-    "tier": "alert",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2771
-  },
-  "WAQI|6295": {
-    "region": "Tallahassee Community College, Leon, Florida, USA, US",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2772
-  },
-  "WAQI|252": {
-    "region": "Rubidoux - Mission Blvd, Riverside, null",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2773
-  },
-  "WAQI|-219883": {
-    "region": "Edgewater, null",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2774
-  },
-  "WAQI|3915": {
-    "region": "Gwinnett Tech, Georgia, USA, US",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2775
-  },
-  "WAQI|8592": {
-    "region": "Otay Mesa - Donovan Correctional Facility, San Diego, California, null",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2776
-  },
-  "WAQI|6426": {
-    "region": "Glassport High Street, Allegheny, Pennsylvania, USA, US",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2777
-  },
-  "WAQI|-1882396": {
-    "region": "UACJ_IIT, null",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2778
   },
   "FORECAST|US|CA|Madera": {
     "region": "Madera, CA",
@@ -238,17 +28,80 @@
     "issueNumber": 2779
   },
   "US-IL-Chicago": {
-    "region": "Chicago, IL",
+    "region": "Chicago metro area, IL",
     "tier": "watch",
     "firstSeen": 1795936969353,
     "lastAlertedAt": 1795936969353,
     "issueNumber": 2780
   },
-  "US-TX-Austin": {
-    "region": "Austin/San Antonio, TX",
+  "WAQI|-2853991": {
+    "region": "Sainte-Anne Boulevard, null",
     "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2781
+    "firstSeen": 1795984144116,
+    "lastAlertedAt": 1795984144116,
+    "issueNumber": 2782
+  },
+  "WAQI|-1984750": {
+    "region": "West Beacon, null",
+    "tier": "watch",
+    "firstSeen": 1795984144116,
+    "lastAlertedAt": 1795984144116,
+    "issueNumber": 2783
+  },
+  "WAQI|-548659": {
+    "region": "Breckenridge, null",
+    "tier": "watch",
+    "firstSeen": 1795984144116,
+    "lastAlertedAt": 1795984144116,
+    "issueNumber": 2784
+  },
+  "WAQI|-417733": {
+    "region": "Inverhuron, null",
+    "tier": "alert",
+    "firstSeen": 1795984144116,
+    "lastAlertedAt": 1795984144116,
+    "issueNumber": 2785
+  },
+  "FORECAST|US|CA|Bakersfield": {
+    "region": "Bakersfield, CA",
+    "tier": "watch",
+    "firstSeen": 1795984144116,
+    "lastAlertedAt": 1795984144116,
+    "issueNumber": 2786
+  },
+  "FORECAST|US|CA|Fresno": {
+    "region": "Fresno, CA",
+    "tier": "watch",
+    "firstSeen": 1795984144116,
+    "lastAlertedAt": 1795984144116,
+    "issueNumber": 2787
+  },
+  "US-AZ-Phoenix": {
+    "region": "Phoenix metro (Maricopa County), AZ",
+    "tier": "watch",
+    "firstSeen": 1795984144116,
+    "lastAlertedAt": 1795984144116,
+    "issueNumber": 2788
+  },
+  "CA-BC-Vancouver": {
+    "region": "Metro Vancouver, BC",
+    "tier": "alert",
+    "firstSeen": 1795984144116,
+    "lastAlertedAt": 1795984144116,
+    "issueNumber": 2789
+  },
+  "CA-QC-Montreal": {
+    "region": "Greater Montreal, QC",
+    "tier": "alert",
+    "firstSeen": 1795984144116,
+    "lastAlertedAt": 1795984144116,
+    "issueNumber": 2790
+  },
+  "US-CO-Denver": {
+    "region": "Denver/Front Range metro, CO",
+    "tier": "watch",
+    "firstSeen": 1795984144116,
+    "lastAlertedAt": 1795984144116,
+    "issueNumber": 2791
   }
 }
