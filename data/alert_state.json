@@ -1,63 +1,7 @@
 {
-  "WAQI|-565105": {
-    "region": "Bakersfield, CA",
-    "tier": "watch",
-    "firstSeen": 1795728533952,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2678
-  },
-  "WAQI|-565120": {
-    "region": "Fresno, CA",
-    "tier": "watch",
-    "firstSeen": 1795851904086,
-    "lastAlertedAt": 1795851904086,
-    "issueNumber": 2737
-  },
-  "WAQI|-399166": {
-    "region": "Rio Linda & Grand, null",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2770
-  },
-  "FORECAST|US|CA|Madera": {
-    "region": "Madera, CA",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2779
-  },
-  "US-IL-Chicago": {
-    "region": "Chicago metro area, IL",
-    "tier": "watch",
-    "firstSeen": 1795936969353,
-    "lastAlertedAt": 1795936969353,
-    "issueNumber": 2780
-  },
-  "WAQI|-2853991": {
-    "region": "Sainte-Anne Boulevard, null",
-    "tier": "watch",
-    "firstSeen": 1795984144116,
-    "lastAlertedAt": 1795984144116,
-    "issueNumber": 2782
-  },
-  "WAQI|-1984750": {
-    "region": "West Beacon, null",
-    "tier": "watch",
-    "firstSeen": 1795984144116,
-    "lastAlertedAt": 1795984144116,
-    "issueNumber": 2783
-  },
-  "WAQI|-548659": {
-    "region": "Breckenridge, null",
-    "tier": "watch",
-    "firstSeen": 1795984144116,
-    "lastAlertedAt": 1795984144116,
-    "issueNumber": 2784
-  },
   "WAQI|-417733": {
     "region": "Inverhuron, null",
-    "tier": "alert",
+    "tier": "watch",
     "firstSeen": 1795984144116,
     "lastAlertedAt": 1795984144116,
     "issueNumber": 2785
@@ -69,39 +13,81 @@
     "lastAlertedAt": 1795984144116,
     "issueNumber": 2786
   },
-  "FORECAST|US|CA|Fresno": {
-    "region": "Fresno, CA",
-    "tier": "watch",
-    "firstSeen": 1795984144116,
-    "lastAlertedAt": 1795984144116,
-    "issueNumber": 2787
-  },
-  "US-AZ-Phoenix": {
-    "region": "Phoenix metro (Maricopa County), AZ",
-    "tier": "watch",
-    "firstSeen": 1795984144116,
-    "lastAlertedAt": 1795984144116,
-    "issueNumber": 2788
-  },
-  "CA-BC-Vancouver": {
-    "region": "Metro Vancouver, BC",
-    "tier": "alert",
-    "firstSeen": 1795984144116,
-    "lastAlertedAt": 1795984144116,
-    "issueNumber": 2789
-  },
-  "CA-QC-Montreal": {
-    "region": "Greater Montreal, QC",
-    "tier": "alert",
-    "firstSeen": 1795984144116,
-    "lastAlertedAt": 1795984144116,
-    "issueNumber": 2790
-  },
   "US-CO-Denver": {
-    "region": "Denver/Front Range metro, CO",
+    "region": "Denver, CO",
     "tier": "watch",
     "firstSeen": 1795984144116,
     "lastAlertedAt": 1795984144116,
     "issueNumber": 2791
+  },
+  "US|AZ|Nogales": {
+    "region": "Nogales, AZ",
+    "tier": "watch",
+    "firstSeen": 1796026575694,
+    "lastAlertedAt": 1796026575694,
+    "issueNumber": 2792
+  },
+  "WAQI|-1882396": {
+    "region": "UACJ_IIT, null",
+    "tier": "alert",
+    "firstSeen": 1796026575694,
+    "lastAlertedAt": 1796026575694,
+    "issueNumber": 2793
+  },
+  "WAQI|-470440": {
+    "region": "Clínica de Nutrición, null",
+    "tier": "alert",
+    "firstSeen": 1796026575694,
+    "lastAlertedAt": 1796026575694,
+    "issueNumber": 2794
+  },
+  "WAQI|8391": {
+    "region": "Nogales Post Office, Arizona, USA, US",
+    "tier": "watch",
+    "firstSeen": 1796026575694,
+    "lastAlertedAt": 1796026575694,
+    "issueNumber": 2795
+  },
+  "WAQI|3897": {
+    "region": "San Pablo-Rumrill, Contra Costa, California, CA",
+    "tier": "alert",
+    "firstSeen": 1796026575694,
+    "lastAlertedAt": 1796026575694,
+    "issueNumber": 2796
+  },
+  "WAQI|4249": {
+    "region": "Valemount Firehall, British Comlumbia, Canada, CA",
+    "tier": "alert",
+    "firstSeen": 1796026575694,
+    "lastAlertedAt": 1796026575694,
+    "issueNumber": 2797
+  },
+  "WAQI|-526951": {
+    "region": "Sierra Madre Boulevard, null",
+    "tier": "watch",
+    "firstSeen": 1796026575694,
+    "lastAlertedAt": 1796026575694,
+    "issueNumber": 2798
+  },
+  "WAQI|-409114": {
+    "region": "Montréal, Ahuntsic Live Meteo Station, null",
+    "tier": "watch",
+    "firstSeen": 1796026575694,
+    "lastAlertedAt": 1796026575694,
+    "issueNumber": 2799
+  },
+  "US-CA-Los Angeles": {
+    "region": "Los Angeles, CA",
+    "tier": "watch",
+    "firstSeen": 1796026575694,
+    "lastAlertedAt": 1796026575694,
+    "issueNumber": 2800
+  },
+  "CA-ON-Toronto": {
+    "region": "Toronto, ON",
+    "tier": "watch",
+    "firstSeen": 1796026575694,
+    "lastAlertedAt": 1796026575694,
+    "issueNumber": 2801
   }
 }
