@@ -1,35 +1,7 @@
 {
-  "WAQI|-417733": {
-    "region": "Inverhuron, null",
-    "tier": "watch",
-    "firstSeen": 1795984144116,
-    "lastAlertedAt": 1795984144116,
-    "issueNumber": 2785
-  },
-  "FORECAST|US|CA|Bakersfield": {
-    "region": "Bakersfield, CA",
-    "tier": "watch",
-    "firstSeen": 1795984144116,
-    "lastAlertedAt": 1795984144116,
-    "issueNumber": 2786
-  },
-  "US-CO-Denver": {
-    "region": "Denver, CO",
-    "tier": "watch",
-    "firstSeen": 1795984144116,
-    "lastAlertedAt": 1795984144116,
-    "issueNumber": 2791
-  },
-  "US|AZ|Nogales": {
-    "region": "Nogales, AZ",
-    "tier": "watch",
-    "firstSeen": 1796026575694,
-    "lastAlertedAt": 1796026575694,
-    "issueNumber": 2792
-  },
   "WAQI|-1882396": {
     "region": "UACJ_IIT, null",
-    "tier": "alert",
+    "tier": "watch",
     "firstSeen": 1796026575694,
     "lastAlertedAt": 1796026575694,
     "issueNumber": 2793
@@ -41,53 +13,60 @@
     "lastAlertedAt": 1796026575694,
     "issueNumber": 2794
   },
-  "WAQI|8391": {
-    "region": "Nogales Post Office, Arizona, USA, US",
+  "US|AZ|West Pinal": {
+    "region": "West Pinal, AZ",
     "tier": "watch",
-    "firstSeen": 1796026575694,
-    "lastAlertedAt": 1796026575694,
-    "issueNumber": 2795
+    "firstSeen": 1796090269763,
+    "lastAlertedAt": 1796090269763,
+    "issueNumber": 2802
   },
-  "WAQI|3897": {
-    "region": "San Pablo-Rumrill, Contra Costa, California, CA",
-    "tier": "alert",
-    "firstSeen": 1796026575694,
-    "lastAlertedAt": 1796026575694,
-    "issueNumber": 2796
-  },
-  "WAQI|4249": {
-    "region": "Valemount Firehall, British Comlumbia, Canada, CA",
-    "tier": "alert",
-    "firstSeen": 1796026575694,
-    "lastAlertedAt": 1796026575694,
-    "issueNumber": 2797
-  },
-  "WAQI|-526951": {
-    "region": "Sierra Madre Boulevard, null",
+  "WAQI|-524455": {
+    "region": "Leduc Sensor, Alberta, null",
     "tier": "watch",
-    "firstSeen": 1796026575694,
-    "lastAlertedAt": 1796026575694,
-    "issueNumber": 2798
+    "firstSeen": 1796090269763,
+    "lastAlertedAt": 1796090269763,
+    "issueNumber": 2803
   },
-  "WAQI|-409114": {
-    "region": "Montréal, Ahuntsic Live Meteo Station, null",
+  "WAQI|7358": {
+    "region": "Branch Street, Missouri, USA, US",
     "tier": "watch",
-    "firstSeen": 1796026575694,
-    "lastAlertedAt": 1796026575694,
-    "issueNumber": 2799
+    "firstSeen": 1796090269763,
+    "lastAlertedAt": 1796090269763,
+    "issueNumber": 2804
   },
-  "US-CA-Los Angeles": {
-    "region": "Los Angeles, CA",
+  "WAQI|-399475": {
+    "region": "Hart St ES (4445), null",
     "tier": "watch",
-    "firstSeen": 1796026575694,
-    "lastAlertedAt": 1796026575694,
-    "issueNumber": 2800
+    "firstSeen": 1796090269763,
+    "lastAlertedAt": 1796090269763,
+    "issueNumber": 2805
   },
-  "CA-ON-Toronto": {
-    "region": "Toronto, ON",
+  "WAQI|-662017": {
+    "region": "Richmond Street West, null",
     "tier": "watch",
-    "firstSeen": 1796026575694,
-    "lastAlertedAt": 1796026575694,
-    "issueNumber": 2801
+    "firstSeen": 1796090269763,
+    "lastAlertedAt": 1796090269763,
+    "issueNumber": 2806
+  },
+  "WAQI|11964": {
+    "region": "Clavet, Saskatchewan, Canada, CA",
+    "tier": "watch",
+    "firstSeen": 1796090269763,
+    "lastAlertedAt": 1796090269763,
+    "issueNumber": 2807
+  },
+  "WAQI|-574129": {
+    "region": "Whitefish Yard, null",
+    "tier": "watch",
+    "firstSeen": 1796090269763,
+    "lastAlertedAt": 1796090269763,
+    "issueNumber": 2808
+  },
+  "FORECAST|US|AZ|Yuma": {
+    "region": "Yuma, AZ",
+    "tier": "watch",
+    "firstSeen": 1796090269763,
+    "lastAlertedAt": 1796090269763,
+    "issueNumber": 2809
   }
 }
