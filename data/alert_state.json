@@ -1,81 +1,4 @@
 {
-  "WAQI|-1882396": {
-    "region": "UACJ_IIT, null",
-    "tier": "alert",
-    "firstSeen": 1796026575694,
-    "lastAlertedAt": 1796178081344,
-    "issueNumber": 2793
-  },
-  "WAQI|-470440": {
-    "region": "Clínica de Nutrición, null",
-    "tier": "alert",
-    "firstSeen": 1796026575694,
-    "lastAlertedAt": 1796178081344,
-    "issueNumber": 2794
-  },
-  "US|AZ|West Pinal": {
-    "region": "West Pinal, AZ",
-    "tier": "watch",
-    "firstSeen": 1796090269763,
-    "lastAlertedAt": 1796090269763,
-    "issueNumber": 2802
-  },
-  "WAQI|-524455": {
-    "region": "Leduc Sensor, Alberta, null",
-    "tier": "watch",
-    "firstSeen": 1796090269763,
-    "lastAlertedAt": 1796090269763,
-    "issueNumber": 2803
-  },
-  "US|MO|Alba": {
-    "region": "Alba, MO",
-    "tier": "alert",
-    "firstSeen": 1796178081344,
-    "lastAlertedAt": 1796178081344,
-    "issueNumber": 2810
-  },
-  "US|CA|Brawley": {
-    "region": "Brawley, CA",
-    "tier": "watch",
-    "firstSeen": 1796178081344,
-    "lastAlertedAt": 1796178081344,
-    "issueNumber": 2811
-  },
-  "US|CA|Imperial Valley": {
-    "region": "Imperial Valley, CA",
-    "tier": "alert",
-    "firstSeen": 1796178081344,
-    "lastAlertedAt": 1796178081344,
-    "issueNumber": 2812
-  },
-  "US|CA|Niland": {
-    "region": "Niland, CA",
-    "tier": "alert",
-    "firstSeen": 1796178081344,
-    "lastAlertedAt": 1796178081344,
-    "issueNumber": 2813
-  },
-  "US|AZ|Rillito": {
-    "region": "Rillito, AZ",
-    "tier": "alert",
-    "firstSeen": 1796178081344,
-    "lastAlertedAt": 1796178081344,
-    "issueNumber": 2814
-  },
-  "US|AZ|Yuma": {
-    "region": "Yuma, AZ",
-    "tier": "alert",
-    "firstSeen": 1796178081344,
-    "lastAlertedAt": 1796178081344,
-    "issueNumber": 2815
-  },
-  "WAQI|-2725612": {
-    "region": "Red Mtn Rd, null",
-    "tier": "watch",
-    "firstSeen": 1796178081344,
-    "lastAlertedAt": 1796178081344,
-    "issueNumber": 2816
-  },
   "WAQI|72": {
     "region": "Burns, Oregon, USA, US",
     "tier": "watch",
@@ -83,53 +6,165 @@
     "lastAlertedAt": 1796178081344,
     "issueNumber": 2817
   },
-  "WAQI|9624": {
-    "region": "South Valley, New Mexico, USA, NM",
-    "tier": "watch",
-    "firstSeen": 1796178081344,
-    "lastAlertedAt": 1796178081344,
-    "issueNumber": 2818
-  },
-  "WAQI|8395": {
-    "region": "Yuma Supersite, Arizona, USA, US",
-    "tier": "alert",
-    "firstSeen": 1796178081344,
-    "lastAlertedAt": 1796178081344,
-    "issueNumber": 2819
-  },
-  "WAQI|4249": {
-    "region": "Valemount Firehall, British Comlumbia, Canada, CA",
-    "tier": "watch",
-    "firstSeen": 1796178081344,
-    "lastAlertedAt": 1796178081344,
-    "issueNumber": 2820
-  },
   "WAQI|-503584": {
     "region": "Mill City, null",
     "tier": "alert",
     "firstSeen": 1796178081344,
-    "lastAlertedAt": 1796178081344,
+    "lastAlertedAt": 1796281944777,
     "issueNumber": 2821
   },
-  "WAQI|8863": {
-    "region": "Niland-English Road, Imperial, California, null",
-    "tier": "alert",
-    "firstSeen": 1796178081344,
-    "lastAlertedAt": 1796178081344,
-    "issueNumber": 2822
-  },
-  "US-AZ-Phoenix": {
-    "region": "Phoenix/Maricopa County, AZ",
-    "tier": "alert",
-    "firstSeen": 1796178081344,
-    "lastAlertedAt": 1796178081344,
-    "issueNumber": 2823
-  },
-  "CA-AB-Edmonton": {
-    "region": "Edmonton, AB",
+  "US|OR|Baker City": {
+    "region": "Baker City, OR",
     "tier": "watch",
-    "firstSeen": 1796178081344,
-    "lastAlertedAt": 1796178081344,
-    "issueNumber": 2824
+    "firstSeen": 1796281944777,
+    "lastAlertedAt": 1796281944777,
+    "issueNumber": 2825
+  },
+  "US|SC|Catawba Indian Nation": {
+    "region": "Catawba Indian Nation, SC",
+    "tier": "watch",
+    "firstSeen": 1796281944777,
+    "lastAlertedAt": 1796281944777,
+    "issueNumber": 2826
+  },
+  "US|NC|Forsyth County-Winston-Salem-Greensboro-High Point": {
+    "region": "Forsyth County-Winston-Salem-Greensboro-High Point, NC",
+    "tier": "watch",
+    "firstSeen": 1796281944777,
+    "lastAlertedAt": 1796281944777,
+    "issueNumber": 2827
+  },
+  "US|OR|Klamath Falls": {
+    "region": "Klamath Falls, OR",
+    "tier": "watch",
+    "firstSeen": 1796281944777,
+    "lastAlertedAt": 1796281944777,
+    "issueNumber": 2828
+  },
+  "US|NC|Mecklenburg County": {
+    "region": "Mecklenburg County, NC",
+    "tier": "watch",
+    "firstSeen": 1796281944777,
+    "lastAlertedAt": 1796281944777,
+    "issueNumber": 2829
+  },
+  "US|PA|Mon Valley Area": {
+    "region": "Mon Valley Area, PA",
+    "tier": "watch",
+    "firstSeen": 1796281944777,
+    "lastAlertedAt": 1796281944777,
+    "issueNumber": 2830
+  },
+  "US|PA|Philadelphia": {
+    "region": "Philadelphia, PA",
+    "tier": "watch",
+    "firstSeen": 1796281944777,
+    "lastAlertedAt": 1796281944777,
+    "issueNumber": 2831
+  },
+  "US|CA|Portola": {
+    "region": "Portola, CA",
+    "tier": "watch",
+    "firstSeen": 1796281944777,
+    "lastAlertedAt": 1796281944777,
+    "issueNumber": 2832
+  },
+  "WAQI|5358": {
+    "region": "Portola - Gulling Street, Plumas, California, null",
+    "tier": "alert",
+    "firstSeen": 1796281944777,
+    "lastAlertedAt": 1796281944777,
+    "issueNumber": 2833
+  },
+  "WAQI|-405916": {
+    "region": "Bushview Crescent Waterloo, null",
+    "tier": "watch",
+    "firstSeen": 1796281944777,
+    "lastAlertedAt": 1796281944777,
+    "issueNumber": 2834
+  },
+  "WAQI|7436": {
+    "region": "Clemmons Middle, North Carolina, USA, US",
+    "tier": "watch",
+    "firstSeen": 1796281944777,
+    "lastAlertedAt": 1796281944777,
+    "issueNumber": 2835
+  },
+  "WAQI|-548659": {
+    "region": "Breckenridge, null",
+    "tier": "watch",
+    "firstSeen": 1796281944777,
+    "lastAlertedAt": 1796281944777,
+    "issueNumber": 2836
+  },
+  "WAQI|-219883": {
+    "region": "Edgewater, null",
+    "tier": "watch",
+    "firstSeen": 1796281944777,
+    "lastAlertedAt": 1796281944777,
+    "issueNumber": 2837
+  },
+  "WAQI|-2626660": {
+    "region": "Sand Point Weather, null",
+    "tier": "watch",
+    "firstSeen": 1796281944777,
+    "lastAlertedAt": 1796281944777,
+    "issueNumber": 2838
+  },
+  "WAQI|-3133225": {
+    "region": "Rue Provancher, null",
+    "tier": "alert",
+    "firstSeen": 1796281944777,
+    "lastAlertedAt": 1796281944777,
+    "issueNumber": 2839
+  },
+  "WAQI|7361": {
+    "region": "Garinger, North Carolina, USA, US",
+    "tier": "watch",
+    "firstSeen": 1796281944777,
+    "lastAlertedAt": 1796281944777,
+    "issueNumber": 2840
+  },
+  "WAQI|80": {
+    "region": "Klamath Falls, Oregon, USA, OR",
+    "tier": "watch",
+    "firstSeen": 1796281944777,
+    "lastAlertedAt": 1796281944777,
+    "issueNumber": 2841
+  },
+  "WAQI|87": {
+    "region": "Prineville, Oregon, USA, US",
+    "tier": "watch",
+    "firstSeen": 1796281944777,
+    "lastAlertedAt": 1796281944777,
+    "issueNumber": 2842
+  },
+  "WAQI|-1882399": {
+    "region": "UACJ_Babicora, null",
+    "tier": "watch",
+    "firstSeen": 1796281944777,
+    "lastAlertedAt": 1796281944777,
+    "issueNumber": 2843
+  },
+  "WAQI|-417733": {
+    "region": "Inverhuron, null",
+    "tier": "watch",
+    "firstSeen": 1796281944777,
+    "lastAlertedAt": 1796281944777,
+    "issueNumber": 2844
+  },
+  "WAQI|69": {
+    "region": "Baker City, Oregon, USA, US",
+    "tier": "watch",
+    "firstSeen": 1796281944777,
+    "lastAlertedAt": 1796281944777,
+    "issueNumber": 2845
+  },
+  "WAQI|-555415": {
+    "region": "Frankford Ave, null",
+    "tier": "watch",
+    "firstSeen": 1796281944777,
+    "lastAlertedAt": 1796281944777,
+    "issueNumber": 2846
   }
 }
