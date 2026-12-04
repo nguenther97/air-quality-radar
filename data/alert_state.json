@@ -1,24 +1,10 @@
 {
-  "WAQI|72": {
-    "region": "Burns, Oregon, USA, US",
-    "tier": "watch",
-    "firstSeen": 1796178081344,
-    "lastAlertedAt": 1796178081344,
-    "issueNumber": 2817
-  },
   "WAQI|-503584": {
     "region": "Mill City, null",
     "tier": "alert",
     "firstSeen": 1796178081344,
-    "lastAlertedAt": 1796281944777,
+    "lastAlertedAt": 1796370837504,
     "issueNumber": 2821
-  },
-  "US|OR|Baker City": {
-    "region": "Baker City, OR",
-    "tier": "watch",
-    "firstSeen": 1796281944777,
-    "lastAlertedAt": 1796281944777,
-    "issueNumber": 2825
   },
   "US|SC|Catawba Indian Nation": {
     "region": "Catawba Indian Nation, SC",
@@ -27,68 +13,12 @@
     "lastAlertedAt": 1796281944777,
     "issueNumber": 2826
   },
-  "US|NC|Forsyth County-Winston-Salem-Greensboro-High Point": {
-    "region": "Forsyth County-Winston-Salem-Greensboro-High Point, NC",
-    "tier": "watch",
-    "firstSeen": 1796281944777,
-    "lastAlertedAt": 1796281944777,
-    "issueNumber": 2827
-  },
-  "US|OR|Klamath Falls": {
-    "region": "Klamath Falls, OR",
-    "tier": "watch",
-    "firstSeen": 1796281944777,
-    "lastAlertedAt": 1796281944777,
-    "issueNumber": 2828
-  },
-  "US|NC|Mecklenburg County": {
-    "region": "Mecklenburg County, NC",
-    "tier": "watch",
-    "firstSeen": 1796281944777,
-    "lastAlertedAt": 1796281944777,
-    "issueNumber": 2829
-  },
   "US|PA|Mon Valley Area": {
     "region": "Mon Valley Area, PA",
     "tier": "watch",
     "firstSeen": 1796281944777,
     "lastAlertedAt": 1796281944777,
     "issueNumber": 2830
-  },
-  "US|PA|Philadelphia": {
-    "region": "Philadelphia, PA",
-    "tier": "watch",
-    "firstSeen": 1796281944777,
-    "lastAlertedAt": 1796281944777,
-    "issueNumber": 2831
-  },
-  "US|CA|Portola": {
-    "region": "Portola, CA",
-    "tier": "watch",
-    "firstSeen": 1796281944777,
-    "lastAlertedAt": 1796281944777,
-    "issueNumber": 2832
-  },
-  "WAQI|5358": {
-    "region": "Portola - Gulling Street, Plumas, California, null",
-    "tier": "alert",
-    "firstSeen": 1796281944777,
-    "lastAlertedAt": 1796281944777,
-    "issueNumber": 2833
-  },
-  "WAQI|-405916": {
-    "region": "Bushview Crescent Waterloo, null",
-    "tier": "watch",
-    "firstSeen": 1796281944777,
-    "lastAlertedAt": 1796281944777,
-    "issueNumber": 2834
-  },
-  "WAQI|7436": {
-    "region": "Clemmons Middle, North Carolina, USA, US",
-    "tier": "watch",
-    "firstSeen": 1796281944777,
-    "lastAlertedAt": 1796281944777,
-    "issueNumber": 2835
   },
   "WAQI|-548659": {
     "region": "Breckenridge, null",
@@ -97,13 +27,6 @@
     "lastAlertedAt": 1796281944777,
     "issueNumber": 2836
   },
-  "WAQI|-219883": {
-    "region": "Edgewater, null",
-    "tier": "watch",
-    "firstSeen": 1796281944777,
-    "lastAlertedAt": 1796281944777,
-    "issueNumber": 2837
-  },
   "WAQI|-2626660": {
     "region": "Sand Point Weather, null",
     "tier": "watch",
@@ -111,60 +34,158 @@
     "lastAlertedAt": 1796281944777,
     "issueNumber": 2838
   },
-  "WAQI|-3133225": {
-    "region": "Rue Provancher, null",
+  "US|NJ|Central": {
+    "region": "Central, NJ",
+    "tier": "watch",
+    "firstSeen": 1796370837504,
+    "lastAlertedAt": 1796370837504,
+    "issueNumber": 2847
+  },
+  "US|OR|John Day": {
+    "region": "John Day, OR",
+    "tier": "watch",
+    "firstSeen": 1796370837504,
+    "lastAlertedAt": 1796370837504,
+    "issueNumber": 2848
+  },
+  "US|OR|La Pine": {
+    "region": "La Pine, OR",
+    "tier": "watch",
+    "firstSeen": 1796370837504,
+    "lastAlertedAt": 1796370837504,
+    "issueNumber": 2849
+  },
+  "WAQI|7503": {
+    "region": "Elkhart-Prairie St., Indiana, USA, IN",
     "tier": "alert",
-    "firstSeen": 1796281944777,
-    "lastAlertedAt": 1796281944777,
-    "issueNumber": 2839
+    "firstSeen": 1796370837504,
+    "lastAlertedAt": 1796370837504,
+    "issueNumber": 2850
   },
-  "WAQI|7361": {
-    "region": "Garinger, North Carolina, USA, US",
+  "WAQI|-408889": {
+    "region": "Huntingdon Air Quality, null",
     "tier": "watch",
-    "firstSeen": 1796281944777,
-    "lastAlertedAt": 1796281944777,
-    "issueNumber": 2840
+    "firstSeen": 1796370837504,
+    "lastAlertedAt": 1796370837504,
+    "issueNumber": 2851
   },
-  "WAQI|80": {
-    "region": "Klamath Falls, Oregon, USA, OR",
-    "tier": "watch",
-    "firstSeen": 1796281944777,
-    "lastAlertedAt": 1796281944777,
-    "issueNumber": 2841
+  "WAQI|7453": {
+    "region": "Sycamore, Ohio, USA, US",
+    "tier": "alert",
+    "firstSeen": 1796370837504,
+    "lastAlertedAt": 1796370837504,
+    "issueNumber": 2852
   },
-  "WAQI|87": {
-    "region": "Prineville, Oregon, USA, US",
+  "WAQI|5889": {
+    "region": "Carlisle, Pennsylvania, USA, PA",
     "tier": "watch",
-    "firstSeen": 1796281944777,
-    "lastAlertedAt": 1796281944777,
-    "issueNumber": 2842
+    "firstSeen": 1796370837504,
+    "lastAlertedAt": 1796370837504,
+    "issueNumber": 2853
   },
-  "WAQI|-1882399": {
-    "region": "UACJ_Babicora, null",
+  "WAQI|5459": {
+    "region": "Saint-Jean-Baptiste, Montreal, Canada, CA",
     "tier": "watch",
-    "firstSeen": 1796281944777,
-    "lastAlertedAt": 1796281944777,
-    "issueNumber": 2843
+    "firstSeen": 1796370837504,
+    "lastAlertedAt": 1796370837504,
+    "issueNumber": 2854
   },
-  "WAQI|-417733": {
-    "region": "Inverhuron, null",
+  "WAQI|-470908": {
+    "region": "Republic, null",
     "tier": "watch",
-    "firstSeen": 1796281944777,
-    "lastAlertedAt": 1796281944777,
-    "issueNumber": 2844
+    "firstSeen": 1796370837504,
+    "lastAlertedAt": 1796370837504,
+    "issueNumber": 2855
   },
-  "WAQI|69": {
-    "region": "Baker City, Oregon, USA, US",
+  "WAQI|-1666030": {
+    "region": "Tiwa Blvd, null",
     "tier": "watch",
-    "firstSeen": 1796281944777,
-    "lastAlertedAt": 1796281944777,
-    "issueNumber": 2845
+    "firstSeen": 1796370837504,
+    "lastAlertedAt": 1796370837504,
+    "issueNumber": 2856
   },
-  "WAQI|-555415": {
-    "region": "Frankford Ave, null",
+  "WAQI|10154": {
+    "region": "Oakridge, Oregon, USA, US",
     "tier": "watch",
-    "firstSeen": 1796281944777,
-    "lastAlertedAt": 1796281944777,
-    "issueNumber": 2846
+    "firstSeen": 1796370837504,
+    "lastAlertedAt": 1796370837504,
+    "issueNumber": 2857
+  },
+  "WAQI|-2064079": {
+    "region": "Keddie, null",
+    "tier": "alert",
+    "firstSeen": 1796370837504,
+    "lastAlertedAt": 1796370837504,
+    "issueNumber": 2858
+  },
+  "WAQI|-405484": {
+    "region": "Halton Hills Air Sensor, null",
+    "tier": "watch",
+    "firstSeen": 1796370837504,
+    "lastAlertedAt": 1796370837504,
+    "issueNumber": 2859
+  },
+  "WAQI|-516028": {
+    "region": "Easton, Pennsylvania, PA",
+    "tier": "watch",
+    "firstSeen": 1796370837504,
+    "lastAlertedAt": 1796370837504,
+    "issueNumber": 2860
+  },
+  "WAQI|8530": {
+    "region": "Rider University, NewJersey, USA, US",
+    "tier": "watch",
+    "firstSeen": 1796370837504,
+    "lastAlertedAt": 1796370837504,
+    "issueNumber": 2861
+  },
+  "WAQI|-558118": {
+    "region": "Hanes, null",
+    "tier": "alert",
+    "firstSeen": 1796370837504,
+    "lastAlertedAt": 1796370837504,
+    "issueNumber": 2862
+  },
+  "WAQI|13142": {
+    "region": "Pocomoke City, Maryland, USA, US",
+    "tier": "watch",
+    "firstSeen": 1796370837504,
+    "lastAlertedAt": 1796370837504,
+    "issueNumber": 2863
+  },
+  "WAQI|13134": {
+    "region": "Catawba Indian Nation, South Carolina, USA, US",
+    "tier": "watch",
+    "firstSeen": 1796370837504,
+    "lastAlertedAt": 1796370837504,
+    "issueNumber": 2864
+  },
+  "US-OH-Columbus": {
+    "region": "Columbus, OH",
+    "tier": "watch",
+    "firstSeen": 1796370837504,
+    "lastAlertedAt": 1796370837504,
+    "issueNumber": 2865
+  },
+  "US-IN-Indianapolis": {
+    "region": "Indianapolis, IN",
+    "tier": "watch",
+    "firstSeen": 1796370837504,
+    "lastAlertedAt": 1796370837504,
+    "issueNumber": 2866
+  },
+  "US-WA-Seattle": {
+    "region": "Seattle, WA",
+    "tier": "watch",
+    "firstSeen": 1796370837504,
+    "lastAlertedAt": 1796370837504,
+    "issueNumber": 2867
+  },
+  "US-WA-Spokane": {
+    "region": "Spokane, WA",
+    "tier": "alert",
+    "firstSeen": 1796370837504,
+    "lastAlertedAt": 1796370837504,
+    "issueNumber": 2868
   }
 }
