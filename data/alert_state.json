@@ -6,67 +6,67 @@
     "lastAlertedAt": 1796370837504,
     "issueNumber": 2821
   },
-  "US|NJ|Central": {
-    "region": "Central, NJ",
-    "tier": "alert",
-    "firstSeen": 1796370837504,
-    "lastAlertedAt": 1796417257505,
-    "issueNumber": 2847
-  },
-  "US|OR|La Pine": {
-    "region": "La Pine, OR",
-    "tier": "watch",
-    "firstSeen": 1796370837504,
-    "lastAlertedAt": 1796370837504,
-    "issueNumber": 2849
-  },
   "WAQI|8530": {
     "region": "Rider University, NewJersey, USA, US",
-    "tier": "alert",
+    "tier": "watch",
     "firstSeen": 1796370837504,
     "lastAlertedAt": 1796417257505,
     "issueNumber": 2861
   },
-  "US|OR|Toledo": {
-    "region": "Toledo, OR",
-    "tier": "watch",
-    "firstSeen": 1796417257505,
-    "lastAlertedAt": 1796417257505,
-    "issueNumber": 2869
-  },
-  "WAQI|6328": {
-    "region": "Welby, Colorado, USA, US",
-    "tier": "watch",
-    "firstSeen": 1796417257505,
-    "lastAlertedAt": 1796417257505,
-    "issueNumber": 2870
-  },
-  "WAQI|-3334960": {
-    "region": "UACJ_IIT, null",
-    "tier": "watch",
-    "firstSeen": 1796417257505,
-    "lastAlertedAt": 1796417257505,
-    "issueNumber": 2871
-  },
-  "WAQI|-503566": {
-    "region": "Sunriver Three Rivers Elementary School, null",
-    "tier": "watch",
-    "firstSeen": 1796417257505,
-    "lastAlertedAt": 1796417257505,
-    "issueNumber": 2872
-  },
-  "WAQI|-503539": {
-    "region": "Toledo NE HWY20 & NW A St, null",
+  "WAQI|-398251": {
+    "region": "Gladys Valley Bldg, null",
     "tier": "alert",
-    "firstSeen": 1796417257505,
-    "lastAlertedAt": 1796417257505,
-    "issueNumber": 2873
+    "firstSeen": 1796456523313,
+    "lastAlertedAt": 1796456523313,
+    "issueNumber": 2875
   },
-  "US-AZ-Phoenix": {
-    "region": "Phoenix metro / Maricopa County, AZ",
+  "WAQI|-399241": {
+    "region": "Boulder Creek Fire Station, null",
     "tier": "watch",
-    "firstSeen": 1796417257505,
-    "lastAlertedAt": 1796417257505,
-    "issueNumber": 2874
+    "firstSeen": 1796456523313,
+    "lastAlertedAt": 1796456523313,
+    "issueNumber": 2876
+  },
+  "WAQI|-406096": {
+    "region": "Annin Street, Philadlephia, null",
+    "tier": "watch",
+    "firstSeen": 1796456523313,
+    "lastAlertedAt": 1796456523313,
+    "issueNumber": 2877
+  },
+  "WAQI|9281": {
+    "region": "Meadow Lake, Saskatchewan, Canada, CA",
+    "tier": "watch",
+    "firstSeen": 1796456523313,
+    "lastAlertedAt": 1796456523313,
+    "issueNumber": 2878
+  },
+  "WAQI|-555655": {
+    "region": "Hartsdale, New York, null",
+    "tier": "watch",
+    "firstSeen": 1796456523313,
+    "lastAlertedAt": 1796456523313,
+    "issueNumber": 2879
+  },
+  "WAQI|-1882396": {
+    "region": "UACJ_IIT, null",
+    "tier": "alert",
+    "firstSeen": 1796456523313,
+    "lastAlertedAt": 1796456523313,
+    "issueNumber": 2880
+  },
+  "WAQI|-1882399": {
+    "region": "UACJ_Babicora, null",
+    "tier": "alert",
+    "firstSeen": 1796456523313,
+    "lastAlertedAt": 1796456523313,
+    "issueNumber": 2881
+  },
+  "WAQI|5358": {
+    "region": "Portola - Gulling Street, Plumas, California, null",
+    "tier": "watch",
+    "firstSeen": 1796456523313,
+    "lastAlertedAt": 1796456523313,
+    "issueNumber": 2882
   }
 }
