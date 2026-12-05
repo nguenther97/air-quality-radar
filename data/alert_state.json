@@ -3,70 +3,49 @@
     "region": "Mill City, null",
     "tier": "alert",
     "firstSeen": 1796178081344,
-    "lastAlertedAt": 1796370837504,
+    "lastAlertedAt": 1796502422665,
     "issueNumber": 2821
   },
   "WAQI|8530": {
     "region": "Rider University, NewJersey, USA, US",
-    "tier": "watch",
-    "firstSeen": 1796370837504,
-    "lastAlertedAt": 1796417257505,
-    "issueNumber": 2861
-  },
-  "WAQI|-398251": {
-    "region": "Gladys Valley Bldg, null",
     "tier": "alert",
-    "firstSeen": 1796456523313,
-    "lastAlertedAt": 1796456523313,
-    "issueNumber": 2875
-  },
-  "WAQI|-399241": {
-    "region": "Boulder Creek Fire Station, null",
-    "tier": "watch",
-    "firstSeen": 1796456523313,
-    "lastAlertedAt": 1796456523313,
-    "issueNumber": 2876
-  },
-  "WAQI|-406096": {
-    "region": "Annin Street, Philadlephia, null",
-    "tier": "watch",
-    "firstSeen": 1796456523313,
-    "lastAlertedAt": 1796456523313,
-    "issueNumber": 2877
-  },
-  "WAQI|9281": {
-    "region": "Meadow Lake, Saskatchewan, Canada, CA",
-    "tier": "watch",
-    "firstSeen": 1796456523313,
-    "lastAlertedAt": 1796456523313,
-    "issueNumber": 2878
-  },
-  "WAQI|-555655": {
-    "region": "Hartsdale, New York, null",
-    "tier": "watch",
-    "firstSeen": 1796456523313,
-    "lastAlertedAt": 1796456523313,
-    "issueNumber": 2879
+    "firstSeen": 1796370837504,
+    "lastAlertedAt": 1796502422665,
+    "issueNumber": 2861
   },
   "WAQI|-1882396": {
     "region": "UACJ_IIT, null",
-    "tier": "alert",
+    "tier": "watch",
     "firstSeen": 1796456523313,
     "lastAlertedAt": 1796456523313,
     "issueNumber": 2880
   },
-  "WAQI|-1882399": {
-    "region": "UACJ_Babicora, null",
-    "tier": "alert",
-    "firstSeen": 1796456523313,
-    "lastAlertedAt": 1796456523313,
-    "issueNumber": 2881
-  },
-  "WAQI|5358": {
-    "region": "Portola - Gulling Street, Plumas, California, null",
+  "WAQI|-662017": {
+    "region": "Richmond Street West, null",
     "tier": "watch",
-    "firstSeen": 1796456523313,
-    "lastAlertedAt": 1796456523313,
-    "issueNumber": 2882
+    "firstSeen": 1796502422665,
+    "lastAlertedAt": 1796502422665,
+    "issueNumber": 2883
+  },
+  "WAQI|5437": {
+    "region": "Rouyn-Noranda - secteur du centre-ville, Quebec, Canada, CA",
+    "tier": "alert",
+    "firstSeen": 1796502422665,
+    "lastAlertedAt": 1796502422665,
+    "issueNumber": 2884
+  },
+  "WAQI|-1666024": {
+    "region": "Southside Rd., null",
+    "tier": "watch",
+    "firstSeen": 1796502422665,
+    "lastAlertedAt": 1796502422665,
+    "issueNumber": 2885
+  },
+  "WAQI|-2064079": {
+    "region": "Keddie, null",
+    "tier": "alert",
+    "firstSeen": 1796502422665,
+    "lastAlertedAt": 1796502422665,
+    "issueNumber": 2886
   }
 }
