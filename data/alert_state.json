@@ -6,13 +6,6 @@
     "lastAlertedAt": 1796502422665,
     "issueNumber": 2821
   },
-  "WAQI|8530": {
-    "region": "Rider University, NewJersey, USA, US",
-    "tier": "alert",
-    "firstSeen": 1796370837504,
-    "lastAlertedAt": 1796502422665,
-    "issueNumber": 2861
-  },
   "WAQI|-1882396": {
     "region": "UACJ_IIT, null",
     "tier": "watch",
@@ -27,25 +20,158 @@
     "lastAlertedAt": 1796502422665,
     "issueNumber": 2883
   },
-  "WAQI|5437": {
-    "region": "Rouyn-Noranda - secteur du centre-ville, Quebec, Canada, CA",
-    "tier": "alert",
-    "firstSeen": 1796502422665,
-    "lastAlertedAt": 1796502422665,
-    "issueNumber": 2884
-  },
-  "WAQI|-1666024": {
-    "region": "Southside Rd., null",
+  "WAQI|-2064079": {
+    "region": "Keddie, null",
     "tier": "watch",
     "firstSeen": 1796502422665,
     "lastAlertedAt": 1796502422665,
-    "issueNumber": 2885
-  },
-  "WAQI|-2064079": {
-    "region": "Keddie, null",
-    "tier": "alert",
-    "firstSeen": 1796502422665,
-    "lastAlertedAt": 1796502422665,
     "issueNumber": 2886
+  },
+  "US|OR|Bend and Redmond": {
+    "region": "Bend and Redmond, OR",
+    "tier": "alert",
+    "firstSeen": 1796542082057,
+    "lastAlertedAt": 1796542082057,
+    "issueNumber": 2887
+  },
+  "US|CA|Big Bear Lake": {
+    "region": "Big Bear Lake, CA",
+    "tier": "watch",
+    "firstSeen": 1796542082057,
+    "lastAlertedAt": 1796542082057,
+    "issueNumber": 2888
+  },
+  "US|WA|Clarkston": {
+    "region": "Clarkston, WA",
+    "tier": "alert",
+    "firstSeen": 1796542082057,
+    "lastAlertedAt": 1796542082057,
+    "issueNumber": 2889
+  },
+  "US|OR|Klamath Falls": {
+    "region": "Klamath Falls, OR",
+    "tier": "watch",
+    "firstSeen": 1796542082057,
+    "lastAlertedAt": 1796542082057,
+    "issueNumber": 2890
+  },
+  "US|OR|La Pine": {
+    "region": "La Pine, OR",
+    "tier": "watch",
+    "firstSeen": 1796542082057,
+    "lastAlertedAt": 1796542082057,
+    "issueNumber": 2891
+  },
+  "US|CA|Portola": {
+    "region": "Portola, CA",
+    "tier": "watch",
+    "firstSeen": 1796542082057,
+    "lastAlertedAt": 1796542082057,
+    "issueNumber": 2892
+  },
+  "US|OR|Prineville": {
+    "region": "Prineville, OR",
+    "tier": "watch",
+    "firstSeen": 1796542082057,
+    "lastAlertedAt": 1796542082057,
+    "issueNumber": 2893
+  },
+  "WAQI|-503563": {
+    "region": "Bend Pine Ridge Elementary School, null",
+    "tier": "alert",
+    "firstSeen": 1796542082057,
+    "lastAlertedAt": 1796542082057,
+    "issueNumber": 2894
+  },
+  "WAQI|80": {
+    "region": "Klamath Falls, Oregon, USA, OR",
+    "tier": "watch",
+    "firstSeen": 1796542082057,
+    "lastAlertedAt": 1796542082057,
+    "issueNumber": 2895
+  },
+  "WAQI|-503554": {
+    "region": "La Pine Rural Fire Dept 103, null",
+    "tier": "alert",
+    "firstSeen": 1796542082057,
+    "lastAlertedAt": 1796542082057,
+    "issueNumber": 2896
+  },
+  "WAQI|-398764": {
+    "region": "Big Sur Ranger Station, null",
+    "tier": "watch",
+    "firstSeen": 1796542082057,
+    "lastAlertedAt": 1796542082057,
+    "issueNumber": 2897
+  },
+  "WAQI|105": {
+    "region": "13th St, Clarkston, Washington, USA, US",
+    "tier": "alert",
+    "firstSeen": 1796542082057,
+    "lastAlertedAt": 1796542082057,
+    "issueNumber": 2898
+  },
+  "WAQI|-1364728": {
+    "region": "Beacon Ave, null",
+    "tier": "watch",
+    "firstSeen": 1796542082057,
+    "lastAlertedAt": 1796542082057,
+    "issueNumber": 2899
+  },
+  "WAQI|5358": {
+    "region": "Portola - Gulling Street, Plumas, California, null",
+    "tier": "watch",
+    "firstSeen": 1796542082057,
+    "lastAlertedAt": 1796542082057,
+    "issueNumber": 2900
+  },
+  "US-OR-Portland": {
+    "region": "Portland, OR",
+    "tier": "alert",
+    "firstSeen": 1796542082057,
+    "lastAlertedAt": 1796542082057,
+    "issueNumber": 2901
+  },
+  "US-CA-San Francisco": {
+    "region": "Bay Area, CA",
+    "tier": "alert",
+    "firstSeen": 1796542082057,
+    "lastAlertedAt": 1796542082057,
+    "issueNumber": 2902
+  },
+  "US-WA-Wenatchee": {
+    "region": "Wenatchee / East Wenatchee (Chelan-Douglas counties), WA",
+    "tier": "alert",
+    "firstSeen": 1796542082057,
+    "lastAlertedAt": 1796542082057,
+    "issueNumber": 2903
+  },
+  "US-WA-Spokane": {
+    "region": "Spokane, WA",
+    "tier": "alert",
+    "firstSeen": 1796542082057,
+    "lastAlertedAt": 1796542082057,
+    "issueNumber": 2904
+  },
+  "US-OR-Medford": {
+    "region": "Medford / Rogue Valley (Jackson County), OR",
+    "tier": "watch",
+    "firstSeen": 1796542082057,
+    "lastAlertedAt": 1796542082057,
+    "issueNumber": 2905
+  },
+  "CA-BC-Vancouver": {
+    "region": "Metro Vancouver, BC",
+    "tier": "watch",
+    "firstSeen": 1796542082057,
+    "lastAlertedAt": 1796542082057,
+    "issueNumber": 2906
+  },
+  "CA-BC-Abbotsford": {
+    "region": "Eastern Fraser Valley (Abbotsford), BC",
+    "tier": "alert",
+    "firstSeen": 1796542082057,
+    "lastAlertedAt": 1796542082057,
+    "issueNumber": 2907
   }
 }
