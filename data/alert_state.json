@@ -6,25 +6,81 @@
     "lastAlertedAt": 1796588904357,
     "issueNumber": 2821
   },
-  "WAQI|-2064079": {
-    "region": "Keddie, null",
-    "tier": "alert",
-    "firstSeen": 1796502422665,
-    "lastAlertedAt": 1796588904357,
-    "issueNumber": 2886
-  },
-  "WAQI|-3029236": {
-    "region": "4e Rue, null",
-    "tier": "alert",
-    "firstSeen": 1796588904357,
-    "lastAlertedAt": 1796588904357,
-    "issueNumber": 2908
-  },
-  "WAQI|-419824": {
-    "region": "NW Fairway Heights Dr, null",
+  "US|CA|Chico": {
+    "region": "Chico, CA",
     "tier": "watch",
-    "firstSeen": 1796588904357,
-    "lastAlertedAt": 1796588904357,
-    "issueNumber": 2909
+    "firstSeen": 1796630595745,
+    "lastAlertedAt": 1796630595745,
+    "issueNumber": 2910
+  },
+  "US|OR|Klamath Falls": {
+    "region": "Klamath Falls, OR",
+    "tier": "watch",
+    "firstSeen": 1796630595745,
+    "lastAlertedAt": 1796630595745,
+    "issueNumber": 2911
+  },
+  "US|AZ|Phoenix": {
+    "region": "Phoenix, AZ",
+    "tier": "watch",
+    "firstSeen": 1796630595745,
+    "lastAlertedAt": 1796630595745,
+    "issueNumber": 2912
+  },
+  "US|CA|Quincy": {
+    "region": "Quincy, CA",
+    "tier": "watch",
+    "firstSeen": 1796630595745,
+    "lastAlertedAt": 1796630595745,
+    "issueNumber": 2913
+  },
+  "WAQI|-569110": {
+    "region": "Stockton, CA",
+    "tier": "watch",
+    "firstSeen": 1796630595745,
+    "lastAlertedAt": 1796630595745,
+    "issueNumber": 2914
+  },
+  "WAQI|-1882399": {
+    "region": "UACJ_Babicora, null",
+    "tier": "watch",
+    "firstSeen": 1796630595745,
+    "lastAlertedAt": 1796630595745,
+    "issueNumber": 2915
+  },
+  "WAQI|296": {
+    "region": "Chico - East Avenue, Butte, California, CA",
+    "tier": "alert",
+    "firstSeen": 1796630595745,
+    "lastAlertedAt": 1796630595745,
+    "issueNumber": 2916
+  },
+  "WAQI|-497224": {
+    "region": "Klamath Falls - Peterson School Collocation 2, OR",
+    "tier": "watch",
+    "firstSeen": 1796630595745,
+    "lastAlertedAt": 1796630595745,
+    "issueNumber": 2917
+  },
+  "WAQI|-1882396": {
+    "region": "UACJ_IIT, null",
+    "tier": "watch",
+    "firstSeen": 1796630595745,
+    "lastAlertedAt": 1796630595745,
+    "issueNumber": 2918
+  },
+  "CA-BC-Vancouver": {
+    "region": "Metro Vancouver, BC",
+    "tier": "watch",
+    "firstSeen": 1796630595745,
+    "lastAlertedAt": 1796630595745,
+    "issueNumber": 2919
+  },
+  "CA-BC-Abbotsford": {
+    "region": "Eastern Fraser Valley (Abbotsford), BC",
+    "tier": "alert",
+    "firstSeen": 1796630595745,
+    "lastAlertedAt": 1796630595745,
+    "issueNumber": 2920
   }
 }
