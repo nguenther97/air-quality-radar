@@ -1,37 +1,51 @@
 {
-  "WAQI|-503584": {
-    "region": "Mill City, null",
-    "tier": "alert",
-    "firstSeen": 1796178081344,
-    "lastAlertedAt": 1796695048625,
-    "issueNumber": 2821
-  },
-  "US|CA|Weaverville": {
-    "region": "Weaverville, CA",
-    "tier": "alert",
-    "firstSeen": 1796695048625,
-    "lastAlertedAt": 1796695048625,
-    "issueNumber": 2921
-  },
-  "US|CA|Yreka": {
-    "region": "Yreka, CA",
+  "US|CA|Quincy": {
+    "region": "Quincy, CA",
     "tier": "watch",
-    "firstSeen": 1796695048625,
-    "lastAlertedAt": 1796695048625,
-    "issueNumber": 2922
+    "firstSeen": 1796753962824,
+    "lastAlertedAt": 1796753962824,
+    "issueNumber": 2925
   },
-  "WAQI|-2463805": {
-    "region": "Big White, null",
-    "tier": "alert",
-    "firstSeen": 1796695048625,
-    "lastAlertedAt": 1796695048625,
-    "issueNumber": 2923
+  "WAQI|-515179": {
+    "region": "South Overton, null",
+    "tier": "watch",
+    "firstSeen": 1796753962824,
+    "lastAlertedAt": 1796753962824,
+    "issueNumber": 2926
   },
-  "WAQI|-543814": {
-    "region": "Avenue Plante, null",
+  "WAQI|-1666030": {
+    "region": "Tiwa Blvd, null",
     "tier": "alert",
-    "firstSeen": 1796695048625,
-    "lastAlertedAt": 1796695048625,
-    "issueNumber": 2924
+    "firstSeen": 1796753962824,
+    "lastAlertedAt": 1796753962824,
+    "issueNumber": 2927
+  },
+  "WAQI|-1666027": {
+    "region": "I-10 W, null",
+    "tier": "watch",
+    "firstSeen": 1796753962824,
+    "lastAlertedAt": 1796753962824,
+    "issueNumber": 2928
+  },
+  "WAQI|-2064079": {
+    "region": "Keddie, null",
+    "tier": "watch",
+    "firstSeen": 1796753962824,
+    "lastAlertedAt": 1796753962824,
+    "issueNumber": 2929
+  },
+  "WAQI|-2436382": {
+    "region": "The Center, null",
+    "tier": "alert",
+    "firstSeen": 1796753962824,
+    "lastAlertedAt": 1796753962824,
+    "issueNumber": 2930
+  },
+  "WAQI|-3049465": {
+    "region": "Outside Air Quality, null",
+    "tier": "alert",
+    "firstSeen": 1796753962824,
+    "lastAlertedAt": 1796753962824,
+    "issueNumber": 2931
   }
 }
