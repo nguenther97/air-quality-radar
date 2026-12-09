@@ -1,31 +1,17 @@
 {
   "US|CA|Quincy": {
     "region": "Quincy, CA",
-    "tier": "watch",
+    "tier": "alert",
     "firstSeen": 1796753962824,
-    "lastAlertedAt": 1796753962824,
+    "lastAlertedAt": 1796814948726,
     "issueNumber": 2925
-  },
-  "WAQI|-515179": {
-    "region": "South Overton, null",
-    "tier": "watch",
-    "firstSeen": 1796753962824,
-    "lastAlertedAt": 1796753962824,
-    "issueNumber": 2926
   },
   "WAQI|-1666030": {
     "region": "Tiwa Blvd, null",
-    "tier": "alert",
-    "firstSeen": 1796753962824,
-    "lastAlertedAt": 1796753962824,
-    "issueNumber": 2927
-  },
-  "WAQI|-1666027": {
-    "region": "I-10 W, null",
     "tier": "watch",
     "firstSeen": 1796753962824,
     "lastAlertedAt": 1796753962824,
-    "issueNumber": 2928
+    "issueNumber": 2927
   },
   "WAQI|-2064079": {
     "region": "Keddie, null",
@@ -34,18 +20,81 @@
     "lastAlertedAt": 1796753962824,
     "issueNumber": 2929
   },
-  "WAQI|-2436382": {
-    "region": "The Center, null",
-    "tier": "alert",
-    "firstSeen": 1796753962824,
-    "lastAlertedAt": 1796753962824,
-    "issueNumber": 2930
+  "US|PA|Mon Valley Area": {
+    "region": "Mon Valley Area, PA",
+    "tier": "watch",
+    "firstSeen": 1796814948726,
+    "lastAlertedAt": 1796814948726,
+    "issueNumber": 2932
   },
-  "WAQI|-3049465": {
-    "region": "Outside Air Quality, null",
+  "US|CA|Portola": {
+    "region": "Portola, CA",
+    "tier": "watch",
+    "firstSeen": 1796814948726,
+    "lastAlertedAt": 1796814948726,
+    "issueNumber": 2933
+  },
+  "US|IN|Terre Haute": {
+    "region": "Terre Haute, IN",
+    "tier": "watch",
+    "firstSeen": 1796814948726,
+    "lastAlertedAt": 1796814948726,
+    "issueNumber": 2934
+  },
+  "WAQI|307": {
+    "region": "Yuba City, Sutter, California, CA",
+    "tier": "watch",
+    "firstSeen": 1796814948726,
+    "lastAlertedAt": 1796814948726,
+    "issueNumber": 2935
+  },
+  "WAQI|-2216566": {
+    "region": "Calle Inglaterra, null",
+    "tier": "watch",
+    "firstSeen": 1796814948726,
+    "lastAlertedAt": 1796814948726,
+    "issueNumber": 2936
+  },
+  "WAQI|-565120": {
+    "region": "Fresno, CA",
+    "tier": "watch",
+    "firstSeen": 1796814948726,
+    "lastAlertedAt": 1796814948726,
+    "issueNumber": 2937
+  },
+  "WAQI|6426": {
+    "region": "Glassport High Street, Allegheny, Pennsylvania, USA, US",
+    "tier": "watch",
+    "firstSeen": 1796814948726,
+    "lastAlertedAt": 1796814948726,
+    "issueNumber": 2938
+  },
+  "WAQI|-2854909": {
+    "region": "52nd Avenue, null",
+    "tier": "watch",
+    "firstSeen": 1796814948726,
+    "lastAlertedAt": 1796814948726,
+    "issueNumber": 2939
+  },
+  "WAQI|-561025": {
+    "region": "Rue Main, null",
     "tier": "alert",
-    "firstSeen": 1796753962824,
-    "lastAlertedAt": 1796753962824,
-    "issueNumber": 2931
+    "firstSeen": 1796814948726,
+    "lastAlertedAt": 1796814948726,
+    "issueNumber": 2940
+  },
+  "WAQI|-558118": {
+    "region": "Hanes, null",
+    "tier": "alert",
+    "firstSeen": 1796814948726,
+    "lastAlertedAt": 1796814948726,
+    "issueNumber": 2941
+  },
+  "WAQI|-2216860": {
+    "region": "Fire HQ, null",
+    "tier": "watch",
+    "firstSeen": 1796814948726,
+    "lastAlertedAt": 1796814948726,
+    "issueNumber": 2942
   }
 }
