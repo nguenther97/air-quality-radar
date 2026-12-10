@@ -1,31 +1,10 @@
 {
   "US|CA|Quincy": {
     "region": "Quincy, CA",
-    "tier": "alert",
+    "tier": "watch",
     "firstSeen": 1796753962824,
     "lastAlertedAt": 1796814948726,
     "issueNumber": 2925
-  },
-  "WAQI|-1666030": {
-    "region": "Tiwa Blvd, null",
-    "tier": "watch",
-    "firstSeen": 1796753962824,
-    "lastAlertedAt": 1796753962824,
-    "issueNumber": 2927
-  },
-  "WAQI|-2064079": {
-    "region": "Keddie, null",
-    "tier": "watch",
-    "firstSeen": 1796753962824,
-    "lastAlertedAt": 1796753962824,
-    "issueNumber": 2929
-  },
-  "US|PA|Mon Valley Area": {
-    "region": "Mon Valley Area, PA",
-    "tier": "watch",
-    "firstSeen": 1796814948726,
-    "lastAlertedAt": 1796814948726,
-    "issueNumber": 2932
   },
   "US|CA|Portola": {
     "region": "Portola, CA",
@@ -34,20 +13,6 @@
     "lastAlertedAt": 1796814948726,
     "issueNumber": 2933
   },
-  "US|IN|Terre Haute": {
-    "region": "Terre Haute, IN",
-    "tier": "watch",
-    "firstSeen": 1796814948726,
-    "lastAlertedAt": 1796814948726,
-    "issueNumber": 2934
-  },
-  "WAQI|307": {
-    "region": "Yuba City, Sutter, California, CA",
-    "tier": "watch",
-    "firstSeen": 1796814948726,
-    "lastAlertedAt": 1796814948726,
-    "issueNumber": 2935
-  },
   "WAQI|-2216566": {
     "region": "Calle Inglaterra, null",
     "tier": "watch",
@@ -55,46 +20,74 @@
     "lastAlertedAt": 1796814948726,
     "issueNumber": 2936
   },
-  "WAQI|-565120": {
-    "region": "Fresno, CA",
+  "US|AR|Little Rock-North Little Rock": {
+    "region": "Little Rock-North Little Rock, AR",
     "tier": "watch",
-    "firstSeen": 1796814948726,
-    "lastAlertedAt": 1796814948726,
-    "issueNumber": 2937
+    "firstSeen": 1796871496535,
+    "lastAlertedAt": 1796871496535,
+    "issueNumber": 2943
   },
-  "WAQI|6426": {
-    "region": "Glassport High Street, Allegheny, Pennsylvania, USA, US",
-    "tier": "watch",
-    "firstSeen": 1796814948726,
-    "lastAlertedAt": 1796814948726,
-    "issueNumber": 2938
-  },
-  "WAQI|-2854909": {
-    "region": "52nd Avenue, null",
-    "tier": "watch",
-    "firstSeen": 1796814948726,
-    "lastAlertedAt": 1796814948726,
-    "issueNumber": 2939
-  },
-  "WAQI|-561025": {
-    "region": "Rue Main, null",
+  "US|CA|Weaverville": {
+    "region": "Weaverville, CA",
     "tier": "alert",
-    "firstSeen": 1796814948726,
-    "lastAlertedAt": 1796814948726,
-    "issueNumber": 2940
+    "firstSeen": 1796871496535,
+    "lastAlertedAt": 1796871496535,
+    "issueNumber": 2944
   },
-  "WAQI|-558118": {
-    "region": "Hanes, null",
+  "WAQI|-1882396": {
+    "region": "UACJ_IIT, null",
     "tier": "alert",
-    "firstSeen": 1796814948726,
-    "lastAlertedAt": 1796814948726,
-    "issueNumber": 2941
+    "firstSeen": 1796871496535,
+    "lastAlertedAt": 1796871496535,
+    "issueNumber": 2945
   },
-  "WAQI|-2216860": {
-    "region": "Fire HQ, null",
+  "WAQI|-503584": {
+    "region": "Mill City, null",
+    "tier": "alert",
+    "firstSeen": 1796871496535,
+    "lastAlertedAt": 1796871496535,
+    "issueNumber": 2946
+  },
+  "WAQI|-398833": {
+    "region": "Raymond Case ES, null",
     "tier": "watch",
-    "firstSeen": 1796814948726,
-    "lastAlertedAt": 1796814948726,
-    "issueNumber": 2942
+    "firstSeen": 1796871496535,
+    "lastAlertedAt": 1796871496535,
+    "issueNumber": 2947
+  },
+  "WAQI|-470440": {
+    "region": "Clínica de Nutrición, null",
+    "tier": "alert",
+    "firstSeen": 1796871496535,
+    "lastAlertedAt": 1796871496535,
+    "issueNumber": 2948
+  },
+  "WAQI|5901": {
+    "region": "Lebanon, Pennsylvania, USA, PA",
+    "tier": "watch",
+    "firstSeen": 1796871496535,
+    "lastAlertedAt": 1796871496535,
+    "issueNumber": 2949
+  },
+  "WAQI|12853": {
+    "region": "Arnold West, Missouri, USA, US",
+    "tier": "watch",
+    "firstSeen": 1796871496535,
+    "lastAlertedAt": 1796871496535,
+    "issueNumber": 2950
+  },
+  "WAQI|-398101": {
+    "region": "Brownsville, null",
+    "tier": "watch",
+    "firstSeen": 1796871496535,
+    "lastAlertedAt": 1796871496535,
+    "issueNumber": 2951
+  },
+  "WAQI|7503": {
+    "region": "Elkhart-Prairie St., Indiana, USA, IN",
+    "tier": "watch",
+    "firstSeen": 1796871496535,
+    "lastAlertedAt": 1796871496535,
+    "issueNumber": 2952
   }
 }
