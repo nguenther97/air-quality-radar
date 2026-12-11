@@ -1,107 +1,86 @@
 {
-  "US|CA|Quincy": {
-    "region": "Quincy, CA",
-    "tier": "watch",
-    "firstSeen": 1796753962824,
-    "lastAlertedAt": 1796814948726,
-    "issueNumber": 2925
-  },
-  "WAQI|-503584": {
-    "region": "Mill City, null",
-    "tier": "alert",
-    "firstSeen": 1796871496535,
-    "lastAlertedAt": 1796871496535,
-    "issueNumber": 2946
-  },
-  "US|CA|Redding": {
-    "region": "Redding, CA",
-    "tier": "watch",
-    "firstSeen": 1796942218591,
-    "lastAlertedAt": 1796942218591,
-    "issueNumber": 2953
-  },
-  "WAQI|-2655481": {
-    "region": "Rue Rene-lafond, null",
-    "tier": "alert",
-    "firstSeen": 1796942218591,
-    "lastAlertedAt": 1796942218591,
-    "issueNumber": 2954
-  },
-  "WAQI|-2064079": {
-    "region": "Keddie, null",
-    "tier": "watch",
-    "firstSeen": 1796942218591,
-    "lastAlertedAt": 1796942218591,
-    "issueNumber": 2955
-  },
-  "WAQI|-1438234": {
-    "region": "Rue Saint-germain, null",
-    "tier": "watch",
-    "firstSeen": 1796942218591,
-    "lastAlertedAt": 1796942218591,
-    "issueNumber": 2956
-  },
-  "WAQI|-548659": {
-    "region": "Breckenridge, null",
-    "tier": "watch",
-    "firstSeen": 1796942218591,
-    "lastAlertedAt": 1796942218591,
-    "issueNumber": 2957
-  },
-  "WAQI|5469": {
-    "region": "Prince Albert, Saskatchewan, Canada, SK",
-    "tier": "watch",
-    "firstSeen": 1796942218591,
-    "lastAlertedAt": 1796942218591,
-    "issueNumber": 2958
-  },
-  "WAQI|13979": {
-    "region": "Edmonton McCauley, Alberta, Canada, CA",
-    "tier": "watch",
-    "firstSeen": 1796942218591,
-    "lastAlertedAt": 1796942218591,
-    "issueNumber": 2959
-  },
-  "WAQI|-2463805": {
-    "region": "Big White, null",
-    "tier": "watch",
-    "firstSeen": 1796942218591,
-    "lastAlertedAt": 1796942218591,
-    "issueNumber": 2960
-  },
-  "WAQI|10154": {
-    "region": "Oakridge, Oregon, USA, US",
-    "tier": "alert",
-    "firstSeen": 1796942218591,
-    "lastAlertedAt": 1796942218591,
-    "issueNumber": 2961
-  },
-  "WAQI|-2626660": {
-    "region": "Sand Point Weather, null",
-    "tier": "watch",
-    "firstSeen": 1796942218591,
-    "lastAlertedAt": 1796942218591,
-    "issueNumber": 2962
-  },
   "WAQI|-662017": {
     "region": "Richmond Street West, null",
-    "tier": "alert",
+    "tier": "watch",
     "firstSeen": 1796942218591,
     "lastAlertedAt": 1796942218591,
     "issueNumber": 2963
   },
-  "WAQI|-1882402": {
-    "region": "Doniphan 1 , null",
-    "tier": "alert",
-    "firstSeen": 1796942218591,
-    "lastAlertedAt": 1796942218591,
-    "issueNumber": 2964
-  },
-  "WAQI|-555655": {
-    "region": "Hartsdale, New York, null",
+  "WAQI|-1364728": {
+    "region": "Beacon Ave, null",
     "tier": "watch",
-    "firstSeen": 1796942218591,
-    "lastAlertedAt": 1796942218591,
-    "issueNumber": 2965
+    "firstSeen": 1797001259369,
+    "lastAlertedAt": 1797001259369,
+    "issueNumber": 2966
+  },
+  "WAQI|5459": {
+    "region": "Saint-Jean-Baptiste, Montreal, Canada, CA",
+    "tier": "alert",
+    "firstSeen": 1797001259369,
+    "lastAlertedAt": 1797001259369,
+    "issueNumber": 2967
+  },
+  "WAQI|-1882396": {
+    "region": "UACJ_IIT, null",
+    "tier": "alert",
+    "firstSeen": 1797001259369,
+    "lastAlertedAt": 1797001259369,
+    "issueNumber": 2968
+  },
+  "WAQI|-3334957": {
+    "region": "UACJ_Centro Comunitario, null",
+    "tier": "alert",
+    "firstSeen": 1797001259369,
+    "lastAlertedAt": 1797001259369,
+    "issueNumber": 2969
+  },
+  "WAQI|6517": {
+    "region": "Monroe Airport site, Louisiana, USA, US",
+    "tier": "watch",
+    "firstSeen": 1797001259369,
+    "lastAlertedAt": 1797001259369,
+    "issueNumber": 2970
+  },
+  "WAQI|-2216566": {
+    "region": "Calle Inglaterra, null",
+    "tier": "watch",
+    "firstSeen": 1797001259369,
+    "lastAlertedAt": 1797001259369,
+    "issueNumber": 2971
+  },
+  "WAQI|-407215": {
+    "region": "Galetta, null",
+    "tier": "watch",
+    "firstSeen": 1797001259369,
+    "lastAlertedAt": 1797001259369,
+    "issueNumber": 2972
+  },
+  "WAQI|-526510": {
+    "region": "Saint-Anicet, Quebec, null",
+    "tier": "watch",
+    "firstSeen": 1797001259369,
+    "lastAlertedAt": 1797001259369,
+    "issueNumber": 2973
+  },
+  "WAQI|-408889": {
+    "region": "Huntingdon Air Quality, null",
+    "tier": "watch",
+    "firstSeen": 1797001259369,
+    "lastAlertedAt": 1797001259369,
+    "issueNumber": 2974
+  },
+  "CA-ON-Ottawa": {
+    "region": "Ottawa-Gatineau, ON",
+    "tier": "watch",
+    "firstSeen": 1797001259369,
+    "lastAlertedAt": 1797001259369,
+    "issueNumber": 2975
+  },
+  "US-TX-El Paso": {
+    "region": "El Paso, TX",
+    "tier": "watch",
+    "firstSeen": 1797001259369,
+    "lastAlertedAt": 1797001259369,
+    "issueNumber": 2976
   }
 }
