@@ -1,37 +1,58 @@
 {
-  "US|CA|Portola": {
-    "region": "Portola, CA",
+  "US|SC|Greenville-Spartanburg": {
+    "region": "Greenville-Spartanburg, SC",
     "tier": "watch",
-    "firstSeen": 1797067833463,
-    "lastAlertedAt": 1797067833463,
-    "issueNumber": 2977
+    "firstSeen": 1797135726019,
+    "lastAlertedAt": 1797135726019,
+    "issueNumber": 2982
   },
-  "WAQI|-398455": {
-    "region": "Saint Augustine, null",
-    "tier": "watch",
-    "firstSeen": 1797067833463,
-    "lastAlertedAt": 1797067833463,
-    "issueNumber": 2978
-  },
-  "WAQI|-1666030": {
-    "region": "Tiwa Blvd, null",
+  "US|CA|Weaverville": {
+    "region": "Weaverville, CA",
     "tier": "alert",
-    "firstSeen": 1797067833463,
-    "lastAlertedAt": 1797067833463,
-    "issueNumber": 2979
+    "firstSeen": 1797135726019,
+    "lastAlertedAt": 1797135726019,
+    "issueNumber": 2983
   },
-  "WAQI|5358": {
-    "region": "Portola - Gulling Street, Plumas, California, null",
+  "WAQI|4213": {
+    "region": "Golden Helipad, British Comlumbia, Canada, CA",
     "tier": "watch",
-    "firstSeen": 1797067833463,
-    "lastAlertedAt": 1797067833463,
-    "issueNumber": 2980
+    "firstSeen": 1797135726019,
+    "lastAlertedAt": 1797135726019,
+    "issueNumber": 2984
   },
-  "US-CA-Keddie": {
-    "region": "Keddie, CA",
+  "WAQI|-1984750": {
+    "region": "West Beacon, null",
     "tier": "watch",
-    "firstSeen": 1797067833463,
-    "lastAlertedAt": 1797067833463,
-    "issueNumber": 2981
+    "firstSeen": 1797135726019,
+    "lastAlertedAt": 1797135726019,
+    "issueNumber": 2985
+  },
+  "WAQI|-1666027": {
+    "region": "I-10 W, null",
+    "tier": "alert",
+    "firstSeen": 1797135726019,
+    "lastAlertedAt": 1797135726019,
+    "issueNumber": 2986
+  },
+  "WAQI|-503554": {
+    "region": "La Pine Rural Fire Dept 103, null",
+    "tier": "watch",
+    "firstSeen": 1797135726019,
+    "lastAlertedAt": 1797135726019,
+    "issueNumber": 2987
+  },
+  "WAQI|-419824": {
+    "region": "NW Fairway Heights Dr, null",
+    "tier": "watch",
+    "firstSeen": 1797135726019,
+    "lastAlertedAt": 1797135726019,
+    "issueNumber": 2988
+  },
+  "WAQI|-470440": {
+    "region": "Clínica de Nutrición, null",
+    "tier": "alert",
+    "firstSeen": 1797135726019,
+    "lastAlertedAt": 1797135726019,
+    "issueNumber": 2989
   }
 }
