@@ -1,58 +1,16 @@
 {
-  "US|SC|Greenville-Spartanburg": {
-    "region": "Greenville-Spartanburg, SC",
+  "WAQI|-526510": {
+    "region": "Saint-Anicet, Quebec, null",
     "tier": "watch",
-    "firstSeen": 1797135726019,
-    "lastAlertedAt": 1797135726019,
-    "issueNumber": 2982
+    "firstSeen": 1797197379494,
+    "lastAlertedAt": 1797197379494,
+    "issueNumber": 2990
   },
-  "US|CA|Weaverville": {
-    "region": "Weaverville, CA",
-    "tier": "alert",
-    "firstSeen": 1797135726019,
-    "lastAlertedAt": 1797135726019,
-    "issueNumber": 2983
-  },
-  "WAQI|4213": {
-    "region": "Golden Helipad, British Comlumbia, Canada, CA",
+  "US-CA-San Francisco Bay Area": {
+    "region": "San Francisco Bay Area, California",
     "tier": "watch",
-    "firstSeen": 1797135726019,
-    "lastAlertedAt": 1797135726019,
-    "issueNumber": 2984
-  },
-  "WAQI|-1984750": {
-    "region": "West Beacon, null",
-    "tier": "watch",
-    "firstSeen": 1797135726019,
-    "lastAlertedAt": 1797135726019,
-    "issueNumber": 2985
-  },
-  "WAQI|-1666027": {
-    "region": "I-10 W, null",
-    "tier": "alert",
-    "firstSeen": 1797135726019,
-    "lastAlertedAt": 1797135726019,
-    "issueNumber": 2986
-  },
-  "WAQI|-503554": {
-    "region": "La Pine Rural Fire Dept 103, null",
-    "tier": "watch",
-    "firstSeen": 1797135726019,
-    "lastAlertedAt": 1797135726019,
-    "issueNumber": 2987
-  },
-  "WAQI|-419824": {
-    "region": "NW Fairway Heights Dr, null",
-    "tier": "watch",
-    "firstSeen": 1797135726019,
-    "lastAlertedAt": 1797135726019,
-    "issueNumber": 2988
-  },
-  "WAQI|-470440": {
-    "region": "Clínica de Nutrición, null",
-    "tier": "alert",
-    "firstSeen": 1797135726019,
-    "lastAlertedAt": 1797135726019,
-    "issueNumber": 2989
+    "firstSeen": 1797197379494,
+    "lastAlertedAt": 1797197379494,
+    "issueNumber": 2991
   }
 }
