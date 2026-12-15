@@ -1,81 +1,4 @@
 {
-  "US|CA|Arden Arcade-Del Paso Manor": {
-    "region": "Arden Arcade-Del Paso Manor, CA",
-    "tier": "watch",
-    "firstSeen": 1797256768430,
-    "lastAlertedAt": 1797256768430,
-    "issueNumber": 2992
-  },
-  "US|CA|Modesto": {
-    "region": "Modesto, CA",
-    "tier": "watch",
-    "firstSeen": 1797256768430,
-    "lastAlertedAt": 1797256768430,
-    "issueNumber": 2993
-  },
-  "US|CA|Natomas": {
-    "region": "Natomas, CA",
-    "tier": "watch",
-    "firstSeen": 1797256768430,
-    "lastAlertedAt": 1797256768430,
-    "issueNumber": 2994
-  },
-  "US|CA|North Highlands": {
-    "region": "North Highlands, CA",
-    "tier": "watch",
-    "firstSeen": 1797256768430,
-    "lastAlertedAt": 1797256768430,
-    "issueNumber": 2995
-  },
-  "US|CA|Sacramento": {
-    "region": "Sacramento, CA",
-    "tier": "watch",
-    "firstSeen": 1797256768430,
-    "lastAlertedAt": 1797256768430,
-    "issueNumber": 2996
-  },
-  "WAQI|5732": {
-    "region": "Corner Brook, NewFoundland, Canada, NL",
-    "tier": "alert",
-    "firstSeen": 1797256768430,
-    "lastAlertedAt": 1797256768430,
-    "issueNumber": 2997
-  },
-  "WAQI|-2606230": {
-    "region": "The Edible Schoolyard Community Farm, null",
-    "tier": "watch",
-    "firstSeen": 1797256768430,
-    "lastAlertedAt": 1797256768430,
-    "issueNumber": 2998
-  },
-  "WAQI|-3133225": {
-    "region": "Rue Provancher, null",
-    "tier": "watch",
-    "firstSeen": 1797256768430,
-    "lastAlertedAt": 1797256768430,
-    "issueNumber": 2999
-  },
-  "WAQI|-559771": {
-    "region": "Hoover ES, null",
-    "tier": "alert",
-    "firstSeen": 1797256768430,
-    "lastAlertedAt": 1797256768430,
-    "issueNumber": 3000
-  },
-  "WAQI|287": {
-    "region": "Modesto-14th Street, Stanislaus, California, CA",
-    "tier": "watch",
-    "firstSeen": 1797256768430,
-    "lastAlertedAt": 1797256768430,
-    "issueNumber": 3001
-  },
-  "WAQI|-1666024": {
-    "region": "Southside Rd., null",
-    "tier": "watch",
-    "firstSeen": 1797256768430,
-    "lastAlertedAt": 1797256768430,
-    "issueNumber": 3002
-  },
   "WAQI|-565105": {
     "region": "Bakersfield, CA",
     "tier": "watch",
@@ -83,39 +6,60 @@
     "lastAlertedAt": 1797256768430,
     "issueNumber": 3003
   },
-  "WAQI|14110": {
-    "region": "Sparwood Centennial Square, British Comlumbia, Canada, CA",
-    "tier": "watch",
-    "firstSeen": 1797256768430,
-    "lastAlertedAt": 1797256768430,
-    "issueNumber": 3004
-  },
-  "WAQI|306": {
-    "region": "Vacaville-Ulatis Drive, Solano, California, CA",
-    "tier": "watch",
-    "firstSeen": 1797256768430,
-    "lastAlertedAt": 1797256768430,
-    "issueNumber": 3005
-  },
-  "WAQI|-398716": {
-    "region": "22nd Ave & Martin Luther King, null",
+  "US|CA|Portola": {
+    "region": "Portola, CA",
     "tier": "alert",
-    "firstSeen": 1797256768430,
-    "lastAlertedAt": 1797256768430,
-    "issueNumber": 3006
+    "firstSeen": 1797342831792,
+    "lastAlertedAt": 1797342831792,
+    "issueNumber": 3009
   },
-  "WAQI|-219883": {
-    "region": "Edgewater, null",
-    "tier": "watch",
-    "firstSeen": 1797256768430,
-    "lastAlertedAt": 1797256768430,
-    "issueNumber": 3007
+  "WAQI|-662017": {
+    "region": "Richmond Street West, null",
+    "tier": "alert",
+    "firstSeen": 1797342831792,
+    "lastAlertedAt": 1797342831792,
+    "issueNumber": 3010
   },
-  "US-CA-San Francisco": {
-    "region": "San Francisco Bay Area, CA",
+  "WAQI|-3133327": {
+    "region": "Rue Morin, null",
     "tier": "watch",
-    "firstSeen": 1797256768430,
-    "lastAlertedAt": 1797256768430,
-    "issueNumber": 3008
+    "firstSeen": 1797342831792,
+    "lastAlertedAt": 1797342831792,
+    "issueNumber": 3011
+  },
+  "WAQI|-400060": {
+    "region": "Big Pine, null",
+    "tier": "watch",
+    "firstSeen": 1797342831792,
+    "lastAlertedAt": 1797342831792,
+    "issueNumber": 3012
+  },
+  "WAQI|-1364725": {
+    "region": "Palo Verde ES, null",
+    "tier": "watch",
+    "firstSeen": 1797342831792,
+    "lastAlertedAt": 1797342831792,
+    "issueNumber": 3013
+  },
+  "WAQI|5437": {
+    "region": "Rouyn-Noranda - secteur du centre-ville, Quebec, Canada, CA",
+    "tier": "alert",
+    "firstSeen": 1797342831792,
+    "lastAlertedAt": 1797342831792,
+    "issueNumber": 3014
+  },
+  "WAQI|-3334957": {
+    "region": "UACJ_Centro Comunitario, null",
+    "tier": "watch",
+    "firstSeen": 1797342831792,
+    "lastAlertedAt": 1797342831792,
+    "issueNumber": 3015
+  },
+  "WAQI|5358": {
+    "region": "Portola - Gulling Street, Plumas, California, null",
+    "tier": "alert",
+    "firstSeen": 1797342831792,
+    "lastAlertedAt": 1797342831792,
+    "issueNumber": 3016
   }
 }
