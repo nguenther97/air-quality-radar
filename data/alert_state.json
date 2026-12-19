@@ -6,26 +6,12 @@
     "lastAlertedAt": 1797681599156,
     "issueNumber": 3030
   },
-  "US|CA|Fresno": {
-    "region": "Fresno, CA",
-    "tier": "alert",
-    "firstSeen": 1797486532855,
-    "lastAlertedAt": 1797681599156,
-    "issueNumber": 3070
-  },
   "WAQI|-565105": {
     "region": "Bakersfield, CA",
     "tier": "alert",
     "firstSeen": 1797486532855,
-    "lastAlertedAt": 1797597659768,
+    "lastAlertedAt": 1797699659429,
     "issueNumber": 3080
-  },
-  "US|CA|Visalia": {
-    "region": "Visalia, CA",
-    "tier": "watch",
-    "firstSeen": 1797544938857,
-    "lastAlertedAt": 1797656839850,
-    "issueNumber": 3109
   },
   "US|CA|Bakersfield": {
     "region": "Bakersfield, CA",
@@ -41,61 +27,12 @@
     "lastAlertedAt": 1797597659768,
     "issueNumber": 3167
   },
-  "US|CA|Merced": {
-    "region": "Merced, CA",
-    "tier": "watch",
-    "firstSeen": 1797631026421,
-    "lastAlertedAt": 1797631026421,
-    "issueNumber": 3170
-  },
-  "WAQI|274": {
-    "region": "Clovis-N Villa Avenue, Fresno, California, CA",
-    "tier": "watch",
-    "firstSeen": 1797631026421,
-    "lastAlertedAt": 1797631026421,
-    "issueNumber": 3173
-  },
-  "US|CA|Modesto": {
-    "region": "Modesto, CA",
-    "tier": "watch",
-    "firstSeen": 1797656839850,
-    "lastAlertedAt": 1797656839850,
-    "issueNumber": 3187
-  },
   "US|AZ|Phoenix": {
     "region": "Phoenix, AZ",
     "tier": "watch",
     "firstSeen": 1797656839850,
     "lastAlertedAt": 1797656839850,
     "issueNumber": 3188
-  },
-  "US|CA|Portola": {
-    "region": "Portola, CA",
-    "tier": "alert",
-    "firstSeen": 1797656839850,
-    "lastAlertedAt": 1797681599156,
-    "issueNumber": 3189
-  },
-  "US|CA|Yuba City and Marysville": {
-    "region": "Yuba City and Marysville, CA",
-    "tier": "watch",
-    "firstSeen": 1797656839850,
-    "lastAlertedAt": 1797656839850,
-    "issueNumber": 3191
-  },
-  "WAQI|-569110": {
-    "region": "Stockton, CA",
-    "tier": "alert",
-    "firstSeen": 1797656839850,
-    "lastAlertedAt": 1797681599156,
-    "issueNumber": 3195
-  },
-  "WAQI|276": {
-    "region": "Fresno - Garland, Fresno, California, CA",
-    "tier": "watch",
-    "firstSeen": 1797656839850,
-    "lastAlertedAt": 1797656839850,
-    "issueNumber": 3196
   },
   "WAQI|-399100": {
     "region": "Del Paso & El Camino, null",
@@ -104,26 +41,12 @@
     "lastAlertedAt": 1797656839850,
     "issueNumber": 3197
   },
-  "WAQI|287": {
-    "region": "Modesto-14th Street, Stanislaus, California, CA",
-    "tier": "watch",
-    "firstSeen": 1797656839850,
-    "lastAlertedAt": 1797656839850,
-    "issueNumber": 3199
-  },
   "WAQI|-399253": {
     "region": "Linda, CA",
     "tier": "watch",
     "firstSeen": 1797656839850,
     "lastAlertedAt": 1797656839850,
     "issueNumber": 3200
-  },
-  "WAQI|5358": {
-    "region": "Portola - Gulling Street, Plumas, California, null",
-    "tier": "watch",
-    "firstSeen": 1797656839850,
-    "lastAlertedAt": 1797656839850,
-    "issueNumber": 3202
   },
   "US|CA|Arden Arcade-Del Paso Manor": {
     "region": "Arden Arcade-Del Paso Manor, CA",
@@ -134,31 +57,10 @@
   },
   "US|PR|Catano": {
     "region": "Catano, PR",
-    "tier": "alert",
+    "tier": "watch",
     "firstSeen": 1797681599156,
     "lastAlertedAt": 1797681599156,
     "issueNumber": 3211
-  },
-  "US|CA|Chico": {
-    "region": "Chico, CA",
-    "tier": "watch",
-    "firstSeen": 1797681599156,
-    "lastAlertedAt": 1797681599156,
-    "issueNumber": 3212
-  },
-  "US|CA|Gridley": {
-    "region": "Gridley, CA",
-    "tier": "watch",
-    "firstSeen": 1797681599156,
-    "lastAlertedAt": 1797681599156,
-    "issueNumber": 3213
-  },
-  "US|NV|Las Vegas": {
-    "region": "Las Vegas, NV",
-    "tier": "watch",
-    "firstSeen": 1797681599156,
-    "lastAlertedAt": 1797681599156,
-    "issueNumber": 3214
   },
   "US|CA|Natomas": {
     "region": "Natomas, CA",
@@ -188,89 +90,12 @@
     "lastAlertedAt": 1797681599156,
     "issueNumber": 3218
   },
-  "US|CA|Stockton": {
-    "region": "Stockton, CA",
-    "tier": "alert",
-    "firstSeen": 1797681599156,
-    "lastAlertedAt": 1797681599156,
-    "issueNumber": 3219
-  },
-  "US|CA|Weaverville": {
-    "region": "Weaverville, CA",
-    "tier": "watch",
-    "firstSeen": 1797681599156,
-    "lastAlertedAt": 1797681599156,
-    "issueNumber": 3220
-  },
   "WAQI|-414151": {
     "region": "Berkeley-Stockton1, null",
     "tier": "watch",
     "firstSeen": 1797681599156,
     "lastAlertedAt": 1797681599156,
     "issueNumber": 3221
-  },
-  "WAQI|-398455": {
-    "region": "Saint Augustine, null",
-    "tier": "watch",
-    "firstSeen": 1797681599156,
-    "lastAlertedAt": 1797681599156,
-    "issueNumber": 3222
-  },
-  "WAQI|297": {
-    "region": "Gridley, Butte, California, null",
-    "tier": "watch",
-    "firstSeen": 1797681599156,
-    "lastAlertedAt": 1797681599156,
-    "issueNumber": 3223
-  },
-  "WAQI|-524674": {
-    "region": "Boul Johnny-parent, null",
-    "tier": "watch",
-    "firstSeen": 1797681599156,
-    "lastAlertedAt": 1797681599156,
-    "issueNumber": 3224
-  },
-  "WAQI|-1882399": {
-    "region": "UACJ_Babicora, null",
-    "tier": "alert",
-    "firstSeen": 1797681599156,
-    "lastAlertedAt": 1797681599156,
-    "issueNumber": 3225
-  },
-  "WAQI|-470581": {
-    "region": "La Mesa, CA",
-    "tier": "watch",
-    "firstSeen": 1797681599156,
-    "lastAlertedAt": 1797681599156,
-    "issueNumber": 3226
-  },
-  "WAQI|-1364725": {
-    "region": "Palo Verde ES, null",
-    "tier": "alert",
-    "firstSeen": 1797681599156,
-    "lastAlertedAt": 1797681599156,
-    "issueNumber": 3227
-  },
-  "WAQI|7370": {
-    "region": "Lawton North, Oklahoma, USA, US",
-    "tier": "watch",
-    "firstSeen": 1797681599156,
-    "lastAlertedAt": 1797681599156,
-    "issueNumber": 3228
-  },
-  "WAQI|-555655": {
-    "region": "Hartsdale, New York, null",
-    "tier": "alert",
-    "firstSeen": 1797681599156,
-    "lastAlertedAt": 1797681599156,
-    "issueNumber": 3229
-  },
-  "WAQI|-495055": {
-    "region": "Chico - East Avenue Collocation 2, CA",
-    "tier": "watch",
-    "firstSeen": 1797681599156,
-    "lastAlertedAt": 1797681599156,
-    "issueNumber": 3230
   },
   "WAQI|-498970": {
     "region": "ACTS003.4, null",
@@ -292,5 +117,159 @@
     "firstSeen": 1797681599156,
     "lastAlertedAt": 1797681599156,
     "issueNumber": 3233
+  },
+  "US|CA|Border Area": {
+    "region": "Border Area, CA",
+    "tier": "watch",
+    "firstSeen": 1797699659429,
+    "lastAlertedAt": 1797699659429,
+    "issueNumber": 3234
+  },
+  "WAQI|-470440": {
+    "region": "Clínica de Nutrición, null",
+    "tier": "alert",
+    "firstSeen": 1797699659429,
+    "lastAlertedAt": 1797699659429,
+    "issueNumber": 3235
+  },
+  "WAQI|-512518": {
+    "region": "California and Hawthorn Pl, null",
+    "tier": "alert",
+    "firstSeen": 1797699659429,
+    "lastAlertedAt": 1797699659429,
+    "issueNumber": 3236
+  },
+  "WAQI|-907285": {
+    "region": "Emperor Norden, null",
+    "tier": "watch",
+    "firstSeen": 1797699659429,
+    "lastAlertedAt": 1797699659429,
+    "issueNumber": 3237
+  },
+  "WAQI|-1984750": {
+    "region": "West Beacon, null",
+    "tier": "alert",
+    "firstSeen": 1797699659429,
+    "lastAlertedAt": 1797699659429,
+    "issueNumber": 3238
+  },
+  "WAQI|291": {
+    "region": "Calexico-Ethel Street, Imperial, California, CA",
+    "tier": "watch",
+    "firstSeen": 1797699659429,
+    "lastAlertedAt": 1797699659429,
+    "issueNumber": 3239
+  },
+  "WAQI|-2606233": {
+    "region": "Black Urban Farmers Association-BUFA, null",
+    "tier": "alert",
+    "firstSeen": 1797699659429,
+    "lastAlertedAt": 1797699659429,
+    "issueNumber": 3240
+  },
+  "FORECAST|US|CA|Brawley": {
+    "region": "Brawley, CA",
+    "tier": "watch",
+    "firstSeen": 1797699659429,
+    "lastAlertedAt": 1797699659429,
+    "issueNumber": 3241
+  },
+  "FORECAST|US|CA|Calexico": {
+    "region": "Calexico, CA",
+    "tier": "watch",
+    "firstSeen": 1797699659429,
+    "lastAlertedAt": 1797699659429,
+    "issueNumber": 3242
+  },
+  "FORECAST|US|CA|El Centro": {
+    "region": "El Centro, CA",
+    "tier": "watch",
+    "firstSeen": 1797699659429,
+    "lastAlertedAt": 1797699659429,
+    "issueNumber": 3243
+  },
+  "FORECAST|US|CA|Fresno": {
+    "region": "Fresno, CA",
+    "tier": "watch",
+    "firstSeen": 1797699659429,
+    "lastAlertedAt": 1797699659429,
+    "issueNumber": 3244
+  },
+  "FORECAST|US|CA|Imperial Valley": {
+    "region": "Imperial Valley, CA",
+    "tier": "watch",
+    "firstSeen": 1797699659429,
+    "lastAlertedAt": 1797699659429,
+    "issueNumber": 3245
+  },
+  "FORECAST|US|CA|Merced": {
+    "region": "Merced, CA",
+    "tier": "watch",
+    "firstSeen": 1797699659429,
+    "lastAlertedAt": 1797699659429,
+    "issueNumber": 3246
+  },
+  "FORECAST|US|CA|Modesto": {
+    "region": "Modesto, CA",
+    "tier": "watch",
+    "firstSeen": 1797699659429,
+    "lastAlertedAt": 1797699659429,
+    "issueNumber": 3247
+  },
+  "FORECAST|US|CA|Niland": {
+    "region": "Niland, CA",
+    "tier": "watch",
+    "firstSeen": 1797699659429,
+    "lastAlertedAt": 1797699659429,
+    "issueNumber": 3248
+  },
+  "FORECAST|US|CA|Stockton": {
+    "region": "Stockton, CA",
+    "tier": "watch",
+    "firstSeen": 1797699659429,
+    "lastAlertedAt": 1797699659429,
+    "issueNumber": 3249
+  },
+  "FORECAST|US|CA|Visalia": {
+    "region": "Visalia, CA",
+    "tier": "watch",
+    "firstSeen": 1797699659429,
+    "lastAlertedAt": 1797699659429,
+    "issueNumber": 3250
+  },
+  "FORECAST|US|CA|Westmorland": {
+    "region": "Westmorland, CA",
+    "tier": "watch",
+    "firstSeen": 1797699659429,
+    "lastAlertedAt": 1797699659429,
+    "issueNumber": 3251
+  },
+  "CA-ON-Toronto": {
+    "region": "Greater Toronto Area, ON",
+    "tier": "alert",
+    "firstSeen": 1797699659429,
+    "lastAlertedAt": 1797699659429,
+    "issueNumber": 3252
+  },
+  "CA-QC-Montreal": {
+    "region": "Greater Montreal, QC",
+    "tier": "alert",
+    "firstSeen": 1797699659429,
+    "lastAlertedAt": 1797699659429,
+    "issueNumber": 3253
+  },
+  "CA-MB-Winnipeg": {
+    "region": "Winnipeg, MB",
+    "tier": "watch",
+    "firstSeen": 1797699659429,
+    "lastAlertedAt": 1797699659429,
+    "issueNumber": 3254
+  },
+  "CA-SK-Saskatoon": {
+    "region": "Saskatoon, SK",
+    "tier": "alert",
+    "firstSeen": 1797699659429,
+    "lastAlertedAt": 1797699659429,
+    "issueNumber": 3255
   }
 }
