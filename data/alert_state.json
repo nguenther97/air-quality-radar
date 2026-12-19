@@ -1,7 +1,7 @@
 {
   "WAQI|-565120": {
     "region": "Fresno, CA",
-    "tier": "alert",
+    "tier": "watch",
     "firstSeen": 1797409859238,
     "lastAlertedAt": 1797597659768,
     "issueNumber": 3030
@@ -22,9 +22,9 @@
   },
   "US|CA|Visalia": {
     "region": "Visalia, CA",
-    "tier": "watch",
+    "tier": "alert",
     "firstSeen": 1797544938857,
-    "lastAlertedAt": 1797544938857,
+    "lastAlertedAt": 1797656839850,
     "issueNumber": 3109
   },
   "US|CA|Bakersfield": {
@@ -33,20 +33,6 @@
     "firstSeen": 1797571075269,
     "lastAlertedAt": 1797571075269,
     "issueNumber": 3119
-  },
-  "WAQI|-414151": {
-    "region": "Berkeley-Stockton1, null",
-    "tier": "watch",
-    "firstSeen": 1797597659768,
-    "lastAlertedAt": 1797597659768,
-    "issueNumber": 3160
-  },
-  "WAQI|-2606233": {
-    "region": "Black Urban Farmers Association-BUFA, null",
-    "tier": "watch",
-    "firstSeen": 1797597659768,
-    "lastAlertedAt": 1797597659768,
-    "issueNumber": 3163
   },
   "FORECAST|US|CA|Hanford": {
     "region": "Hanford, CA",
@@ -57,7 +43,7 @@
   },
   "US|CA|Madera": {
     "region": "Madera, CA",
-    "tier": "alert",
+    "tier": "watch",
     "firstSeen": 1797631026421,
     "lastAlertedAt": 1797631026421,
     "issueNumber": 3169
@@ -69,20 +55,6 @@
     "lastAlertedAt": 1797631026421,
     "issueNumber": 3170
   },
-  "US|CA|Stockton": {
-    "region": "Stockton, CA",
-    "tier": "watch",
-    "firstSeen": 1797631026421,
-    "lastAlertedAt": 1797631026421,
-    "issueNumber": 3171
-  },
-  "WAQI|-1364725": {
-    "region": "Palo Verde ES, null",
-    "tier": "watch",
-    "firstSeen": 1797631026421,
-    "lastAlertedAt": 1797631026421,
-    "issueNumber": 3172
-  },
   "WAQI|274": {
     "region": "Clovis-N Villa Avenue, Fresno, California, CA",
     "tier": "watch",
@@ -90,95 +62,179 @@
     "lastAlertedAt": 1797631026421,
     "issueNumber": 3173
   },
-  "WAQI|-3158896": {
-    "region": "Rue Armand, null",
-    "tier": "alert",
-    "firstSeen": 1797631026421,
-    "lastAlertedAt": 1797631026421,
-    "issueNumber": 3174
-  },
-  "WAQI|-1891231": {
-    "region": "Rue Tardivel, null",
-    "tier": "alert",
-    "firstSeen": 1797631026421,
-    "lastAlertedAt": 1797631026421,
-    "issueNumber": 3175
-  },
-  "WAQI|-570067": {
-    "region": "Lifers 98th, null",
-    "tier": "alert",
-    "firstSeen": 1797631026421,
-    "lastAlertedAt": 1797631026421,
-    "issueNumber": 3176
-  },
-  "WAQI|-398665": {
-    "region": "Robbins, null",
-    "tier": "watch",
-    "firstSeen": 1797631026421,
-    "lastAlertedAt": 1797631026421,
-    "issueNumber": 3177
-  },
-  "WAQI|-662017": {
-    "region": "Richmond Street West, null",
-    "tier": "alert",
-    "firstSeen": 1797631026421,
-    "lastAlertedAt": 1797631026421,
-    "issueNumber": 3178
-  },
   "WAQI|6518": {
     "region": "Thibodaux site, Louisiana, USA, US",
-    "tier": "watch",
-    "firstSeen": 1797631026421,
-    "lastAlertedAt": 1797631026421,
-    "issueNumber": 3179
-  },
-  "WAQI|4613": {
-    "region": "Madera City, Madera, California, null",
     "tier": "alert",
     "firstSeen": 1797631026421,
-    "lastAlertedAt": 1797631026421,
-    "issueNumber": 3180
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3179
   },
   "WAQI|288": {
     "region": "Porterville, Tulare, California, CA",
-    "tier": "watch",
-    "firstSeen": 1797631026421,
-    "lastAlertedAt": 1797631026421,
-    "issueNumber": 3181
-  },
-  "WAQI|-398833": {
-    "region": "Raymond Case ES, null",
-    "tier": "watch",
-    "firstSeen": 1797631026421,
-    "lastAlertedAt": 1797631026421,
-    "issueNumber": 3182
-  },
-  "FORECAST|US|CA|Modesto": {
-    "region": "Modesto, CA",
-    "tier": "watch",
-    "firstSeen": 1797631026421,
-    "lastAlertedAt": 1797631026421,
-    "issueNumber": 3183
-  },
-  "FORECAST|US|AZ|Phoenix": {
-    "region": "Phoenix, AZ",
-    "tier": "watch",
-    "firstSeen": 1797631026421,
-    "lastAlertedAt": 1797631026421,
-    "issueNumber": 3184
-  },
-  "US-UT-Salt Lake City": {
-    "region": "Salt Lake City, UT",
     "tier": "alert",
     "firstSeen": 1797631026421,
-    "lastAlertedAt": 1797631026421,
-    "issueNumber": 3185
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3181
   },
-  "CA-BC-Vancouver": {
-    "region": "Vancouver, BC",
+  "US|CA|Modesto": {
+    "region": "Modesto, CA",
     "tier": "watch",
-    "firstSeen": 1797631026421,
-    "lastAlertedAt": 1797631026421,
-    "issueNumber": 3186
+    "firstSeen": 1797656839850,
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3187
+  },
+  "US|AZ|Phoenix": {
+    "region": "Phoenix, AZ",
+    "tier": "watch",
+    "firstSeen": 1797656839850,
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3188
+  },
+  "US|CA|Portola": {
+    "region": "Portola, CA",
+    "tier": "watch",
+    "firstSeen": 1797656839850,
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3189
+  },
+  "US|LA|Thibodaux": {
+    "region": "Thibodaux, LA",
+    "tier": "alert",
+    "firstSeen": 1797656839850,
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3190
+  },
+  "US|CA|Yuba City and Marysville": {
+    "region": "Yuba City and Marysville, CA",
+    "tier": "watch",
+    "firstSeen": 1797656839850,
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3191
+  },
+  "WAQI|284": {
+    "region": "Manteca AMS, San Joaquin, California, null",
+    "tier": "watch",
+    "firstSeen": 1797656839850,
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3192
+  },
+  "WAQI|-470440": {
+    "region": "Clínica de Nutrición, null",
+    "tier": "alert",
+    "firstSeen": 1797656839850,
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3193
+  },
+  "WAQI|4214": {
+    "region": "Grand Forks City Hall, British Comlumbia, Canada, CA",
+    "tier": "watch",
+    "firstSeen": 1797656839850,
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3194
+  },
+  "WAQI|-569110": {
+    "region": "Stockton, CA",
+    "tier": "watch",
+    "firstSeen": 1797656839850,
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3195
+  },
+  "WAQI|276": {
+    "region": "Fresno - Garland, Fresno, California, CA",
+    "tier": "watch",
+    "firstSeen": 1797656839850,
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3196
+  },
+  "WAQI|-399100": {
+    "region": "Del Paso & El Camino, null",
+    "tier": "alert",
+    "firstSeen": 1797656839850,
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3197
+  },
+  "WAQI|-515209": {
+    "region": "Rush, null",
+    "tier": "alert",
+    "firstSeen": 1797656839850,
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3198
+  },
+  "WAQI|287": {
+    "region": "Modesto-14th Street, Stanislaus, California, CA",
+    "tier": "watch",
+    "firstSeen": 1797656839850,
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3199
+  },
+  "WAQI|-399253": {
+    "region": "Linda, CA",
+    "tier": "alert",
+    "firstSeen": 1797656839850,
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3200
+  },
+  "WAQI|-1666027": {
+    "region": "I-10 W, null",
+    "tier": "alert",
+    "firstSeen": 1797656839850,
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3201
+  },
+  "WAQI|5358": {
+    "region": "Portola - Gulling Street, Plumas, California, null",
+    "tier": "watch",
+    "firstSeen": 1797656839850,
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3202
+  },
+  "WAQI|3920": {
+    "region": "Lathrop, Georgia, USA, US",
+    "tier": "watch",
+    "firstSeen": 1797656839850,
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3203
+  },
+  "WAQI|296": {
+    "region": "Chico - East Avenue, Butte, California, CA",
+    "tier": "watch",
+    "firstSeen": 1797656839850,
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3204
+  },
+  "WAQI|-524581": {
+    "region": "Notre-Dame Rue O, null",
+    "tier": "watch",
+    "firstSeen": 1797656839850,
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3205
+  },
+  "WAQI|8391": {
+    "region": "Nogales Post Office, Arizona, USA, US",
+    "tier": "watch",
+    "firstSeen": 1797656839850,
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3206
+  },
+  "WAQI|-1364728": {
+    "region": "Beacon Ave, null",
+    "tier": "alert",
+    "firstSeen": 1797656839850,
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3207
+  },
+  "FORECAST|US|CA|Stockton": {
+    "region": "Stockton, CA",
+    "tier": "watch",
+    "firstSeen": 1797656839850,
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3208
+  },
+  "CA-BC-Quesnel": {
+    "region": "Quesnel, BC",
+    "tier": "watch",
+    "firstSeen": 1797656839850,
+    "lastAlertedAt": 1797656839850,
+    "issueNumber": 3209
   }
 }
