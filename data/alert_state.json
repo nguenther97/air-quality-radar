@@ -13,13 +13,6 @@
     "lastAlertedAt": 1797699659429,
     "issueNumber": 3080
   },
-  "WAQI|-414151": {
-    "region": "Berkeley-Stockton1, null",
-    "tier": "watch",
-    "firstSeen": 1797681599156,
-    "lastAlertedAt": 1797768623933,
-    "issueNumber": 3221
-  },
   "FORECAST|US|CA|Brawley": {
     "region": "Brawley, CA",
     "tier": "watch",
@@ -62,186 +55,95 @@
     "lastAlertedAt": 1797699659429,
     "issueNumber": 3251
   },
-  "US|CA|Natomas": {
-    "region": "Natomas, CA",
+  "US|CA|Red Bluff": {
+    "region": "Red Bluff, CA",
     "tier": "watch",
-    "firstSeen": 1797742579734,
-    "lastAlertedAt": 1797742579734,
-    "issueNumber": 3279
+    "firstSeen": 1797802451253,
+    "lastAlertedAt": 1797802451253,
+    "issueNumber": 3365
   },
-  "US|CA|Sacramento": {
-    "region": "Sacramento, CA",
+  "US|NV|Reno-Sparks": {
+    "region": "Reno-Sparks, NV",
     "tier": "watch",
-    "firstSeen": 1797742579734,
-    "lastAlertedAt": 1797742579734,
-    "issueNumber": 3283
+    "firstSeen": 1797802451253,
+    "lastAlertedAt": 1797802451253,
+    "issueNumber": 3366
   },
-  "US|CA|Yuba City and Marysville": {
-    "region": "Yuba City and Marysville, CA",
+  "WAQI|-1882399": {
+    "region": "UACJ_Babicora, null",
     "tier": "watch",
-    "firstSeen": 1797742579734,
-    "lastAlertedAt": 1797742579734,
-    "issueNumber": 3289
+    "firstSeen": 1797802451253,
+    "lastAlertedAt": 1797802451253,
+    "issueNumber": 3367
   },
-  "WAQI|-512518": {
-    "region": "California and Hawthorn Pl, null",
+  "WAQI|13062": {
+    "region": "Redding - Health Department, Shasta, California, CA",
+    "tier": "watch",
+    "firstSeen": 1797802451253,
+    "lastAlertedAt": 1797802451253,
+    "issueNumber": 3368
+  },
+  "WAQI|-503623": {
+    "region": "Portland Roosevelt High School, null",
     "tier": "alert",
-    "firstSeen": 1797742579734,
-    "lastAlertedAt": 1797768623933,
-    "issueNumber": 3301
+    "firstSeen": 1797802451253,
+    "lastAlertedAt": 1797802451253,
+    "issueNumber": 3369
   },
-  "US|AZ|Nogales": {
-    "region": "Nogales, AZ",
+  "WAQI|6280": {
+    "region": "Desert View, New Mexico, USA, US",
     "tier": "watch",
-    "firstSeen": 1797768623933,
-    "lastAlertedAt": 1797768623933,
-    "issueNumber": 3323
+    "firstSeen": 1797802451253,
+    "lastAlertedAt": 1797802451253,
+    "issueNumber": 3370
   },
-  "WAQI|-400060": {
-    "region": "Big Pine, null",
-    "tier": "alert",
-    "firstSeen": 1797768623933,
-    "lastAlertedAt": 1797768623933,
-    "issueNumber": 3327
-  },
-  "WAQI|-508909": {
-    "region": "Berkeley-Martinez 1, null",
-    "tier": "alert",
-    "firstSeen": 1797768623933,
-    "lastAlertedAt": 1797768623933,
-    "issueNumber": 3331
-  },
-  "FORECAST|US|CA|Fresno": {
-    "region": "Fresno, CA",
+  "WAQI|-398833": {
+    "region": "Raymond Case ES, null",
     "tier": "watch",
-    "firstSeen": 1797768623933,
-    "lastAlertedAt": 1797768623933,
-    "issueNumber": 3345
+    "firstSeen": 1797802451253,
+    "lastAlertedAt": 1797802451253,
+    "issueNumber": 3371
   },
-  "US-CA-Merced": {
-    "region": "Merced, CA",
-    "tier": "alert",
-    "firstSeen": 1797768623933,
-    "lastAlertedAt": 1797768623933,
-    "issueNumber": 3346
-  },
-  "US|WA|Clarkston": {
-    "region": "Clarkston, WA",
+  "WAQI|4248": {
+    "region": "Vanderhoof, British Comlumbia, Canada, CA",
     "tier": "watch",
-    "firstSeen": 1797787129697,
-    "lastAlertedAt": 1797787129697,
-    "issueNumber": 3348
+    "firstSeen": 1797802451253,
+    "lastAlertedAt": 1797802451253,
+    "issueNumber": 3372
   },
-  "US|CA|Redding": {
-    "region": "Redding, CA",
+  "WAQI|-1364725": {
+    "region": "Palo Verde ES, null",
     "tier": "watch",
-    "firstSeen": 1797787129697,
-    "lastAlertedAt": 1797787129697,
-    "issueNumber": 3349
+    "firstSeen": 1797802451253,
+    "lastAlertedAt": 1797802451253,
+    "issueNumber": 3373
   },
-  "US|CA|San Francisco": {
-    "region": "San Francisco, CA",
+  "WAQI|-512482": {
+    "region": " Rise South City Office, null",
     "tier": "watch",
-    "firstSeen": 1797787129697,
-    "lastAlertedAt": 1797787129697,
-    "issueNumber": 3350
+    "firstSeen": 1797802451253,
+    "lastAlertedAt": 1797802451253,
+    "issueNumber": 3374
   },
-  "WAQI|-1381432": {
-    "region": "10-3 Stockton Boulevard, null",
-    "tier": "alert",
-    "firstSeen": 1797787129697,
-    "lastAlertedAt": 1797787129697,
-    "issueNumber": 3351
-  },
-  "WAQI|-1666030": {
-    "region": "Tiwa Blvd, null",
-    "tier": "alert",
-    "firstSeen": 1797787129697,
-    "lastAlertedAt": 1797787129697,
-    "issueNumber": 3352
-  },
-  "WAQI|-3502753": {
-    "region": "Creekside, null",
+  "WAQI|8356": {
+    "region": "Red Bluff - Walnut St, Tehama, California, null",
     "tier": "watch",
-    "firstSeen": 1797787129697,
-    "lastAlertedAt": 1797787129697,
-    "issueNumber": 3353
+    "firstSeen": 1797802451253,
+    "lastAlertedAt": 1797802451253,
+    "issueNumber": 3375
   },
-  "WAQI|299": {
-    "region": "Willows-Colusa, Glenn, California, null",
+  "US-CA-Salton City": {
+    "region": "Salton City, CA",
     "tier": "watch",
-    "firstSeen": 1797787129697,
-    "lastAlertedAt": 1797787129697,
-    "issueNumber": 3354
+    "firstSeen": 1797802451253,
+    "lastAlertedAt": 1797802451253,
+    "issueNumber": 3376
   },
-  "WAQI|-2606233": {
-    "region": "Black Urban Farmers Association-BUFA, null",
+  "US-CA-Palm Springs": {
+    "region": "Coachella Valley (Palm Springs), CA",
     "tier": "watch",
-    "firstSeen": 1797787129697,
-    "lastAlertedAt": 1797787129697,
-    "issueNumber": 3355
-  },
-  "WAQI|-398665": {
-    "region": "Robbins, null",
-    "tier": "alert",
-    "firstSeen": 1797787129697,
-    "lastAlertedAt": 1797787129697,
-    "issueNumber": 3356
-  },
-  "WAQI|-399232": {
-    "region": "UCSF Mission Bay, null",
-    "tier": "watch",
-    "firstSeen": 1797787129697,
-    "lastAlertedAt": 1797787129697,
-    "issueNumber": 3357
-  },
-  "WAQI|8391": {
-    "region": "Nogales Post Office, Arizona, USA, US",
-    "tier": "watch",
-    "firstSeen": 1797787129697,
-    "lastAlertedAt": 1797787129697,
-    "issueNumber": 3358
-  },
-  "WAQI|-1984750": {
-    "region": "West Beacon, null",
-    "tier": "watch",
-    "firstSeen": 1797787129697,
-    "lastAlertedAt": 1797787129697,
-    "issueNumber": 3359
-  },
-  "WAQI|-495052": {
-    "region": "Chico - East Avenue Collocation 1, CA",
-    "tier": "watch",
-    "firstSeen": 1797787129697,
-    "lastAlertedAt": 1797787129697,
-    "issueNumber": 3360
-  },
-  "FORECAST|US|CA|Bakersfield": {
-    "region": "Bakersfield, CA",
-    "tier": "watch",
-    "firstSeen": 1797787129697,
-    "lastAlertedAt": 1797787129697,
-    "issueNumber": 3361
-  },
-  "FORECAST|US|CA|Modesto": {
-    "region": "Modesto, CA",
-    "tier": "watch",
-    "firstSeen": 1797787129697,
-    "lastAlertedAt": 1797787129697,
-    "issueNumber": 3362
-  },
-  "FORECAST|US|CA|Stockton": {
-    "region": "Stockton, CA",
-    "tier": "watch",
-    "firstSeen": 1797787129697,
-    "lastAlertedAt": 1797787129697,
-    "issueNumber": 3363
-  },
-  "US-CA-Oakland": {
-    "region": "Oakland, CA",
-    "tier": "watch",
-    "firstSeen": 1797787129697,
-    "lastAlertedAt": 1797787129697,
-    "issueNumber": 3364
+    "firstSeen": 1797802451253,
+    "lastAlertedAt": 1797802451253,
+    "issueNumber": 3377
   }
 }
