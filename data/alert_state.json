@@ -1,11 +1,4 @@
 {
-  "WAQI|-565120": {
-    "region": "Fresno, CA",
-    "tier": "watch",
-    "firstSeen": 1797409859238,
-    "lastAlertedAt": 1797768623933,
-    "issueNumber": 3030
-  },
   "WAQI|-565105": {
     "region": "Bakersfield, CA",
     "tier": "watch",
@@ -20,26 +13,12 @@
     "lastAlertedAt": 1797699659429,
     "issueNumber": 3241
   },
-  "FORECAST|US|CA|Calexico": {
-    "region": "Calexico, CA",
-    "tier": "watch",
-    "firstSeen": 1797699659429,
-    "lastAlertedAt": 1797699659429,
-    "issueNumber": 3242
-  },
   "FORECAST|US|CA|El Centro": {
     "region": "El Centro, CA",
     "tier": "watch",
     "firstSeen": 1797699659429,
     "lastAlertedAt": 1797699659429,
     "issueNumber": 3243
-  },
-  "FORECAST|US|CA|Imperial Valley": {
-    "region": "Imperial Valley, CA",
-    "tier": "watch",
-    "firstSeen": 1797699659429,
-    "lastAlertedAt": 1797699659429,
-    "issueNumber": 3245
   },
   "FORECAST|US|CA|Niland": {
     "region": "Niland, CA",
@@ -55,34 +34,6 @@
     "lastAlertedAt": 1797699659429,
     "issueNumber": 3251
   },
-  "US|CA|Red Bluff": {
-    "region": "Red Bluff, CA",
-    "tier": "watch",
-    "firstSeen": 1797802451253,
-    "lastAlertedAt": 1797802451253,
-    "issueNumber": 3365
-  },
-  "US|NV|Reno-Sparks": {
-    "region": "Reno-Sparks, NV",
-    "tier": "watch",
-    "firstSeen": 1797802451253,
-    "lastAlertedAt": 1797802451253,
-    "issueNumber": 3366
-  },
-  "WAQI|-1882399": {
-    "region": "UACJ_Babicora, null",
-    "tier": "watch",
-    "firstSeen": 1797802451253,
-    "lastAlertedAt": 1797802451253,
-    "issueNumber": 3367
-  },
-  "WAQI|13062": {
-    "region": "Redding - Health Department, Shasta, California, CA",
-    "tier": "watch",
-    "firstSeen": 1797802451253,
-    "lastAlertedAt": 1797802451253,
-    "issueNumber": 3368
-  },
   "WAQI|-503623": {
     "region": "Portland Roosevelt High School, null",
     "tier": "alert",
@@ -90,60 +41,123 @@
     "lastAlertedAt": 1797802451253,
     "issueNumber": 3369
   },
-  "WAQI|6280": {
-    "region": "Desert View, New Mexico, USA, US",
-    "tier": "watch",
-    "firstSeen": 1797802451253,
-    "lastAlertedAt": 1797802451253,
-    "issueNumber": 3370
-  },
-  "WAQI|-398833": {
-    "region": "Raymond Case ES, null",
-    "tier": "watch",
-    "firstSeen": 1797802451253,
-    "lastAlertedAt": 1797802451253,
-    "issueNumber": 3371
-  },
-  "WAQI|4248": {
-    "region": "Vanderhoof, British Comlumbia, Canada, CA",
-    "tier": "watch",
-    "firstSeen": 1797802451253,
-    "lastAlertedAt": 1797802451253,
-    "issueNumber": 3372
-  },
-  "WAQI|-1364725": {
-    "region": "Palo Verde ES, null",
-    "tier": "watch",
-    "firstSeen": 1797802451253,
-    "lastAlertedAt": 1797802451253,
-    "issueNumber": 3373
-  },
-  "WAQI|-512482": {
-    "region": " Rise South City Office, null",
-    "tier": "watch",
-    "firstSeen": 1797802451253,
-    "lastAlertedAt": 1797802451253,
-    "issueNumber": 3374
-  },
-  "WAQI|8356": {
-    "region": "Red Bluff - Walnut St, Tehama, California, null",
-    "tier": "watch",
-    "firstSeen": 1797802451253,
-    "lastAlertedAt": 1797802451253,
-    "issueNumber": 3375
-  },
   "US-CA-Salton City": {
     "region": "Salton City, CA",
-    "tier": "watch",
+    "tier": "alert",
     "firstSeen": 1797802451253,
-    "lastAlertedAt": 1797802451253,
+    "lastAlertedAt": 1797831352546,
     "issueNumber": 3376
   },
-  "US-CA-Palm Springs": {
-    "region": "Coachella Valley (Palm Springs), CA",
+  "US|NM|Albuquerque": {
+    "region": "Albuquerque, NM",
     "tier": "watch",
-    "firstSeen": 1797802451253,
-    "lastAlertedAt": 1797802451253,
-    "issueNumber": 3377
+    "firstSeen": 1797831352546,
+    "lastAlertedAt": 1797831352546,
+    "issueNumber": 3378
+  },
+  "US|CA|Bakersfield": {
+    "region": "Bakersfield, CA",
+    "tier": "watch",
+    "firstSeen": 1797831352546,
+    "lastAlertedAt": 1797831352546,
+    "issueNumber": 3379
+  },
+  "US|CA|Calexico": {
+    "region": "Calexico, CA",
+    "tier": "watch",
+    "firstSeen": 1797831352546,
+    "lastAlertedAt": 1797831352546,
+    "issueNumber": 3380
+  },
+  "US|CA|Imperial Valley": {
+    "region": "Imperial Valley, CA",
+    "tier": "watch",
+    "firstSeen": 1797831352546,
+    "lastAlertedAt": 1797831352546,
+    "issueNumber": 3381
+  },
+  "US|GA|Macon": {
+    "region": "Macon, GA",
+    "tier": "watch",
+    "firstSeen": 1797831352546,
+    "lastAlertedAt": 1797831352546,
+    "issueNumber": 3382
+  },
+  "US|CA|Madera": {
+    "region": "Madera, CA",
+    "tier": "watch",
+    "firstSeen": 1797831352546,
+    "lastAlertedAt": 1797831352546,
+    "issueNumber": 3383
+  },
+  "WAQI|-408889": {
+    "region": "Huntingdon Air Quality, null",
+    "tier": "watch",
+    "firstSeen": 1797831352546,
+    "lastAlertedAt": 1797831352546,
+    "issueNumber": 3384
+  },
+  "WAQI|4249": {
+    "region": "Valemount Firehall, British Comlumbia, Canada, CA",
+    "tier": "alert",
+    "firstSeen": 1797831352546,
+    "lastAlertedAt": 1797831352546,
+    "issueNumber": 3385
+  },
+  "WAQI|-470440": {
+    "region": "Clínica de Nutrición, null",
+    "tier": "alert",
+    "firstSeen": 1797831352546,
+    "lastAlertedAt": 1797831352546,
+    "issueNumber": 3386
+  },
+  "WAQI|-1882396": {
+    "region": "UACJ_IIT, null",
+    "tier": "alert",
+    "firstSeen": 1797831352546,
+    "lastAlertedAt": 1797831352546,
+    "issueNumber": 3387
+  },
+  "WAQI|4613": {
+    "region": "Madera City, Madera, California, null",
+    "tier": "watch",
+    "firstSeen": 1797831352546,
+    "lastAlertedAt": 1797831352546,
+    "issueNumber": 3388
+  },
+  "WAQI|-405484": {
+    "region": "Halton Hills Air Sensor, null",
+    "tier": "watch",
+    "firstSeen": 1797831352546,
+    "lastAlertedAt": 1797831352546,
+    "issueNumber": 3389
+  },
+  "WAQI|13975": {
+    "region": "Smithers Muheim Memorial, British Comlumbia, Canada, CA",
+    "tier": "watch",
+    "firstSeen": 1797831352546,
+    "lastAlertedAt": 1797831352546,
+    "issueNumber": 3390
+  },
+  "WAQI|4208": {
+    "region": "Houston Firehall, British Comlumbia, Canada, CA",
+    "tier": "watch",
+    "firstSeen": 1797831352546,
+    "lastAlertedAt": 1797831352546,
+    "issueNumber": 3391
+  },
+  "US-CO-Denver": {
+    "region": "Denver Metro / Front Range, CO",
+    "tier": "watch",
+    "firstSeen": 1797831352546,
+    "lastAlertedAt": 1797831352546,
+    "issueNumber": 3392
+  },
+  "US-MI-Detroit": {
+    "region": "Metro Detroit, MI",
+    "tier": "watch",
+    "firstSeen": 1797831352546,
+    "lastAlertedAt": 1797831352546,
+    "issueNumber": 3393
   }
 }
