@@ -1,11 +1,4 @@
 {
-  "WAQI|-565105": {
-    "region": "Bakersfield, CA",
-    "tier": "watch",
-    "firstSeen": 1797486532855,
-    "lastAlertedAt": 1797699659429,
-    "issueNumber": 3080
-  },
   "FORECAST|US|CA|Brawley": {
     "region": "Brawley, CA",
     "tier": "watch",
@@ -43,66 +36,10 @@
   },
   "US-CA-Salton City": {
     "region": "Salton City, CA",
-    "tier": "alert",
+    "tier": "watch",
     "firstSeen": 1797802451253,
     "lastAlertedAt": 1797831352546,
     "issueNumber": 3376
-  },
-  "US|NM|Albuquerque": {
-    "region": "Albuquerque, NM",
-    "tier": "watch",
-    "firstSeen": 1797831352546,
-    "lastAlertedAt": 1797831352546,
-    "issueNumber": 3378
-  },
-  "US|CA|Bakersfield": {
-    "region": "Bakersfield, CA",
-    "tier": "watch",
-    "firstSeen": 1797831352546,
-    "lastAlertedAt": 1797831352546,
-    "issueNumber": 3379
-  },
-  "US|CA|Calexico": {
-    "region": "Calexico, CA",
-    "tier": "watch",
-    "firstSeen": 1797831352546,
-    "lastAlertedAt": 1797831352546,
-    "issueNumber": 3380
-  },
-  "US|CA|Imperial Valley": {
-    "region": "Imperial Valley, CA",
-    "tier": "watch",
-    "firstSeen": 1797831352546,
-    "lastAlertedAt": 1797831352546,
-    "issueNumber": 3381
-  },
-  "US|GA|Macon": {
-    "region": "Macon, GA",
-    "tier": "watch",
-    "firstSeen": 1797831352546,
-    "lastAlertedAt": 1797831352546,
-    "issueNumber": 3382
-  },
-  "US|CA|Madera": {
-    "region": "Madera, CA",
-    "tier": "watch",
-    "firstSeen": 1797831352546,
-    "lastAlertedAt": 1797831352546,
-    "issueNumber": 3383
-  },
-  "WAQI|-408889": {
-    "region": "Huntingdon Air Quality, null",
-    "tier": "watch",
-    "firstSeen": 1797831352546,
-    "lastAlertedAt": 1797831352546,
-    "issueNumber": 3384
-  },
-  "WAQI|4249": {
-    "region": "Valemount Firehall, British Comlumbia, Canada, CA",
-    "tier": "alert",
-    "firstSeen": 1797831352546,
-    "lastAlertedAt": 1797831352546,
-    "issueNumber": 3385
   },
   "WAQI|-470440": {
     "region": "Clínica de Nutrición, null",
@@ -118,46 +55,53 @@
     "lastAlertedAt": 1797831352546,
     "issueNumber": 3387
   },
-  "WAQI|4613": {
-    "region": "Madera City, Madera, California, null",
+  "US|GA|Rome": {
+    "region": "Rome, GA",
     "tier": "watch",
-    "firstSeen": 1797831352546,
-    "lastAlertedAt": 1797831352546,
-    "issueNumber": 3388
+    "firstSeen": 1797865957824,
+    "lastAlertedAt": 1797865957824,
+    "issueNumber": 3394
   },
-  "WAQI|-405484": {
-    "region": "Halton Hills Air Sensor, null",
+  "US|IA|Southeast Iowa": {
+    "region": "Southeast Iowa, IA",
     "tier": "watch",
-    "firstSeen": 1797831352546,
-    "lastAlertedAt": 1797831352546,
-    "issueNumber": 3389
+    "firstSeen": 1797865957824,
+    "lastAlertedAt": 1797865957824,
+    "issueNumber": 3395
   },
-  "WAQI|13975": {
-    "region": "Smithers Muheim Memorial, British Comlumbia, Canada, CA",
+  "WAQI|3911": {
+    "region": "Rome, Georgia, USA, GA",
     "tier": "watch",
-    "firstSeen": 1797831352546,
-    "lastAlertedAt": 1797831352546,
-    "issueNumber": 3390
+    "firstSeen": 1797865957824,
+    "lastAlertedAt": 1797865957824,
+    "issueNumber": 3396
   },
-  "WAQI|4208": {
-    "region": "Houston Firehall, British Comlumbia, Canada, CA",
+  "WAQI|-575128": {
+    "region": "Tulsa, OK",
     "tier": "watch",
-    "firstSeen": 1797831352546,
-    "lastAlertedAt": 1797831352546,
-    "issueNumber": 3391
+    "firstSeen": 1797865957824,
+    "lastAlertedAt": 1797865957824,
+    "issueNumber": 3397
   },
-  "US-CO-Denver": {
-    "region": "Denver Metro / Front Range, CO",
-    "tier": "watch",
-    "firstSeen": 1797831352546,
-    "lastAlertedAt": 1797831352546,
-    "issueNumber": 3392
+  "WAQI|-503548": {
+    "region": "Chiloquin Duke Drive, null",
+    "tier": "alert",
+    "firstSeen": 1797865957824,
+    "lastAlertedAt": 1797865957824,
+    "issueNumber": 3398
   },
-  "US-MI-Detroit": {
-    "region": "Metro Detroit, MI",
+  "FORECAST|US|CA|Calexico": {
+    "region": "Calexico, CA",
     "tier": "watch",
-    "firstSeen": 1797831352546,
-    "lastAlertedAt": 1797831352546,
-    "issueNumber": 3393
+    "firstSeen": 1797865957824,
+    "lastAlertedAt": 1797865957824,
+    "issueNumber": 3399
+  },
+  "FORECAST|US|CA|Imperial Valley": {
+    "region": "Imperial Valley, CA",
+    "tier": "watch",
+    "firstSeen": 1797865957824,
+    "lastAlertedAt": 1797865957824,
+    "issueNumber": 3400
   }
 }
