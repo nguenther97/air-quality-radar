@@ -1,45 +1,10 @@
 {
-  "FORECAST|US|CA|Brawley": {
-    "region": "Brawley, CA",
-    "tier": "watch",
-    "firstSeen": 1797699659429,
-    "lastAlertedAt": 1797699659429,
-    "issueNumber": 3241
-  },
-  "FORECAST|US|CA|El Centro": {
-    "region": "El Centro, CA",
-    "tier": "watch",
-    "firstSeen": 1797699659429,
-    "lastAlertedAt": 1797699659429,
-    "issueNumber": 3243
-  },
-  "FORECAST|US|CA|Niland": {
-    "region": "Niland, CA",
-    "tier": "watch",
-    "firstSeen": 1797699659429,
-    "lastAlertedAt": 1797699659429,
-    "issueNumber": 3248
-  },
-  "FORECAST|US|CA|Westmorland": {
-    "region": "Westmorland, CA",
-    "tier": "watch",
-    "firstSeen": 1797699659429,
-    "lastAlertedAt": 1797699659429,
-    "issueNumber": 3251
-  },
   "WAQI|-503623": {
     "region": "Portland Roosevelt High School, null",
     "tier": "alert",
     "firstSeen": 1797802451253,
-    "lastAlertedAt": 1797802451253,
+    "lastAlertedAt": 1797899467387,
     "issueNumber": 3369
-  },
-  "US-CA-Salton City": {
-    "region": "Salton City, CA",
-    "tier": "watch",
-    "firstSeen": 1797802451253,
-    "lastAlertedAt": 1797831352546,
-    "issueNumber": 3376
   },
   "WAQI|-470440": {
     "region": "Clínica de Nutrición, null",
@@ -48,20 +13,6 @@
     "lastAlertedAt": 1797831352546,
     "issueNumber": 3386
   },
-  "WAQI|-1882396": {
-    "region": "UACJ_IIT, null",
-    "tier": "alert",
-    "firstSeen": 1797831352546,
-    "lastAlertedAt": 1797831352546,
-    "issueNumber": 3387
-  },
-  "US|GA|Rome": {
-    "region": "Rome, GA",
-    "tier": "watch",
-    "firstSeen": 1797865957824,
-    "lastAlertedAt": 1797865957824,
-    "issueNumber": 3394
-  },
   "US|IA|Southeast Iowa": {
     "region": "Southeast Iowa, IA",
     "tier": "watch",
@@ -69,39 +20,137 @@
     "lastAlertedAt": 1797865957824,
     "issueNumber": 3395
   },
-  "WAQI|3911": {
-    "region": "Rome, Georgia, USA, GA",
-    "tier": "watch",
-    "firstSeen": 1797865957824,
-    "lastAlertedAt": 1797865957824,
-    "issueNumber": 3396
-  },
-  "WAQI|-575128": {
-    "region": "Tulsa, OK",
-    "tier": "watch",
-    "firstSeen": 1797865957824,
-    "lastAlertedAt": 1797865957824,
-    "issueNumber": 3397
-  },
   "WAQI|-503548": {
     "region": "Chiloquin Duke Drive, null",
-    "tier": "alert",
+    "tier": "watch",
     "firstSeen": 1797865957824,
     "lastAlertedAt": 1797865957824,
     "issueNumber": 3398
   },
-  "FORECAST|US|CA|Calexico": {
+  "US|CA|Brawley": {
+    "region": "Brawley, CA",
+    "tier": "alert",
+    "firstSeen": 1797899467387,
+    "lastAlertedAt": 1797899467387,
+    "issueNumber": 3401
+  },
+  "US|CA|Calexico": {
     "region": "Calexico, CA",
     "tier": "watch",
-    "firstSeen": 1797865957824,
-    "lastAlertedAt": 1797865957824,
-    "issueNumber": 3399
+    "firstSeen": 1797899467387,
+    "lastAlertedAt": 1797899467387,
+    "issueNumber": 3402
   },
-  "FORECAST|US|CA|Imperial Valley": {
-    "region": "Imperial Valley, CA",
+  "US|PR|Catano": {
+    "region": "Catano, PR",
+    "tier": "alert",
+    "firstSeen": 1797899467387,
+    "lastAlertedAt": 1797899467387,
+    "issueNumber": 3403
+  },
+  "US|NM|Dona Ana County": {
+    "region": "Dona Ana County, NM",
     "tier": "watch",
-    "firstSeen": 1797865957824,
-    "lastAlertedAt": 1797865957824,
-    "issueNumber": 3400
+    "firstSeen": 1797899467387,
+    "lastAlertedAt": 1797899467387,
+    "issueNumber": 3404
+  },
+  "US|CA|Imperial Valley": {
+    "region": "Imperial Valley, CA",
+    "tier": "alert",
+    "firstSeen": 1797899467387,
+    "lastAlertedAt": 1797899467387,
+    "issueNumber": 3405
+  },
+  "US|CA|Niland": {
+    "region": "Niland, CA",
+    "tier": "alert",
+    "firstSeen": 1797899467387,
+    "lastAlertedAt": 1797899467387,
+    "issueNumber": 3406
+  },
+  "US|CA|Westmorland": {
+    "region": "Westmorland, CA",
+    "tier": "alert",
+    "firstSeen": 1797899467387,
+    "lastAlertedAt": 1797899467387,
+    "issueNumber": 3407
+  },
+  "WAQI|3908": {
+    "region": "Augusta, Georgia, USA, GA",
+    "tier": "watch",
+    "firstSeen": 1797899467387,
+    "lastAlertedAt": 1797899467387,
+    "issueNumber": 3408
+  },
+  "WAQI|13068": {
+    "region": "Westmorland, Imperial, California, null",
+    "tier": "alert",
+    "firstSeen": 1797899467387,
+    "lastAlertedAt": 1797899467387,
+    "issueNumber": 3409
+  },
+  "WAQI|6328": {
+    "region": "Welby, Colorado, USA, US",
+    "tier": "watch",
+    "firstSeen": 1797899467387,
+    "lastAlertedAt": 1797899467387,
+    "issueNumber": 3410
+  },
+  "WAQI|6277": {
+    "region": "Santa Teresa, New Mexico, USA, US",
+    "tier": "watch",
+    "firstSeen": 1797899467387,
+    "lastAlertedAt": 1797899467387,
+    "issueNumber": 3411
+  },
+  "WAQI|-3029236": {
+    "region": "4e Rue, null",
+    "tier": "alert",
+    "firstSeen": 1797899467387,
+    "lastAlertedAt": 1797899467387,
+    "issueNumber": 3412
+  },
+  "WAQI|6913": {
+    "region": "Jefferson School, Davenport, Iowa, USA, US",
+    "tier": "watch",
+    "firstSeen": 1797899467387,
+    "lastAlertedAt": 1797899467387,
+    "issueNumber": 3413
+  },
+  "WAQI|-882595": {
+    "region": "West Englewood 1, null",
+    "tier": "watch",
+    "firstSeen": 1797899467387,
+    "lastAlertedAt": 1797899467387,
+    "issueNumber": 3414
+  },
+  "FORECAST|US|AZ|Nogales": {
+    "region": "Nogales, AZ",
+    "tier": "watch",
+    "firstSeen": 1797899467387,
+    "lastAlertedAt": 1797899467387,
+    "issueNumber": 3415
+  },
+  "FORECAST|US|AZ|Phoenix": {
+    "region": "Phoenix, AZ",
+    "tier": "watch",
+    "firstSeen": 1797899467387,
+    "lastAlertedAt": 1797899467387,
+    "issueNumber": 3416
+  },
+  "US-MN-Minneapolis": {
+    "region": "Minneapolis-St. Paul, MN",
+    "tier": "watch",
+    "firstSeen": 1797899467387,
+    "lastAlertedAt": 1797899467387,
+    "issueNumber": 3417
+  },
+  "CA-ON-Toronto": {
+    "region": "Toronto, ON",
+    "tier": "watch",
+    "firstSeen": 1797899467387,
+    "lastAlertedAt": 1797899467387,
+    "issueNumber": 3418
   }
 }
