@@ -1,130 +1,4 @@
 {
-  "WAQI|-503623": {
-    "region": "Portland Roosevelt High School, null",
-    "tier": "alert",
-    "firstSeen": 1797802451253,
-    "lastAlertedAt": 1797899467387,
-    "issueNumber": 3369
-  },
-  "WAQI|-470440": {
-    "region": "Clínica de Nutrición, null",
-    "tier": "alert",
-    "firstSeen": 1797831352546,
-    "lastAlertedAt": 1797831352546,
-    "issueNumber": 3386
-  },
-  "US|IA|Southeast Iowa": {
-    "region": "Southeast Iowa, IA",
-    "tier": "watch",
-    "firstSeen": 1797865957824,
-    "lastAlertedAt": 1797865957824,
-    "issueNumber": 3395
-  },
-  "WAQI|-503548": {
-    "region": "Chiloquin Duke Drive, null",
-    "tier": "watch",
-    "firstSeen": 1797865957824,
-    "lastAlertedAt": 1797865957824,
-    "issueNumber": 3398
-  },
-  "US|CA|Brawley": {
-    "region": "Brawley, CA",
-    "tier": "alert",
-    "firstSeen": 1797899467387,
-    "lastAlertedAt": 1797899467387,
-    "issueNumber": 3401
-  },
-  "US|CA|Calexico": {
-    "region": "Calexico, CA",
-    "tier": "watch",
-    "firstSeen": 1797899467387,
-    "lastAlertedAt": 1797899467387,
-    "issueNumber": 3402
-  },
-  "US|PR|Catano": {
-    "region": "Catano, PR",
-    "tier": "alert",
-    "firstSeen": 1797899467387,
-    "lastAlertedAt": 1797899467387,
-    "issueNumber": 3403
-  },
-  "US|NM|Dona Ana County": {
-    "region": "Dona Ana County, NM",
-    "tier": "watch",
-    "firstSeen": 1797899467387,
-    "lastAlertedAt": 1797899467387,
-    "issueNumber": 3404
-  },
-  "US|CA|Imperial Valley": {
-    "region": "Imperial Valley, CA",
-    "tier": "alert",
-    "firstSeen": 1797899467387,
-    "lastAlertedAt": 1797899467387,
-    "issueNumber": 3405
-  },
-  "US|CA|Niland": {
-    "region": "Niland, CA",
-    "tier": "alert",
-    "firstSeen": 1797899467387,
-    "lastAlertedAt": 1797899467387,
-    "issueNumber": 3406
-  },
-  "US|CA|Westmorland": {
-    "region": "Westmorland, CA",
-    "tier": "alert",
-    "firstSeen": 1797899467387,
-    "lastAlertedAt": 1797899467387,
-    "issueNumber": 3407
-  },
-  "WAQI|3908": {
-    "region": "Augusta, Georgia, USA, GA",
-    "tier": "watch",
-    "firstSeen": 1797899467387,
-    "lastAlertedAt": 1797899467387,
-    "issueNumber": 3408
-  },
-  "WAQI|13068": {
-    "region": "Westmorland, Imperial, California, null",
-    "tier": "alert",
-    "firstSeen": 1797899467387,
-    "lastAlertedAt": 1797899467387,
-    "issueNumber": 3409
-  },
-  "WAQI|6328": {
-    "region": "Welby, Colorado, USA, US",
-    "tier": "watch",
-    "firstSeen": 1797899467387,
-    "lastAlertedAt": 1797899467387,
-    "issueNumber": 3410
-  },
-  "WAQI|6277": {
-    "region": "Santa Teresa, New Mexico, USA, US",
-    "tier": "watch",
-    "firstSeen": 1797899467387,
-    "lastAlertedAt": 1797899467387,
-    "issueNumber": 3411
-  },
-  "WAQI|-3029236": {
-    "region": "4e Rue, null",
-    "tier": "alert",
-    "firstSeen": 1797899467387,
-    "lastAlertedAt": 1797899467387,
-    "issueNumber": 3412
-  },
-  "WAQI|6913": {
-    "region": "Jefferson School, Davenport, Iowa, USA, US",
-    "tier": "watch",
-    "firstSeen": 1797899467387,
-    "lastAlertedAt": 1797899467387,
-    "issueNumber": 3413
-  },
-  "WAQI|-882595": {
-    "region": "West Englewood 1, null",
-    "tier": "watch",
-    "firstSeen": 1797899467387,
-    "lastAlertedAt": 1797899467387,
-    "issueNumber": 3414
-  },
   "FORECAST|US|AZ|Nogales": {
     "region": "Nogales, AZ",
     "tier": "watch",
@@ -139,18 +13,74 @@
     "lastAlertedAt": 1797899467387,
     "issueNumber": 3416
   },
-  "US-MN-Minneapolis": {
-    "region": "Minneapolis-St. Paul, MN",
+  "US|CA|Arden Arcade-Del Paso Manor": {
+    "region": "Arden Arcade-Del Paso Manor, CA",
     "tier": "watch",
-    "firstSeen": 1797899467387,
-    "lastAlertedAt": 1797899467387,
-    "issueNumber": 3417
+    "firstSeen": 1797947832021,
+    "lastAlertedAt": 1797947832021,
+    "issueNumber": 3419
   },
-  "CA-ON-Toronto": {
-    "region": "Toronto, ON",
+  "US|AZ|Douglas": {
+    "region": "Douglas, AZ",
     "tier": "watch",
-    "firstSeen": 1797899467387,
-    "lastAlertedAt": 1797899467387,
-    "issueNumber": 3418
+    "firstSeen": 1797947832021,
+    "lastAlertedAt": 1797947832021,
+    "issueNumber": 3420
+  },
+  "US|CA|North Highlands": {
+    "region": "North Highlands, CA",
+    "tier": "watch",
+    "firstSeen": 1797947832021,
+    "lastAlertedAt": 1797947832021,
+    "issueNumber": 3421
+  },
+  "CA|IACMP|Edmonton": {
+    "region": "Edmonton, AB",
+    "tier": "watch",
+    "firstSeen": 1797947832021,
+    "lastAlertedAt": 1797947832021,
+    "issueNumber": 3422
+  },
+  "WAQI|-1438282": {
+    "region": "Rue De L' De L'alliance, null",
+    "tier": "watch",
+    "firstSeen": 1797947832021,
+    "lastAlertedAt": 1797947832021,
+    "issueNumber": 3423
+  },
+  "WAQI|8390": {
+    "region": "Douglas Red Cross, Arizona, USA, US",
+    "tier": "alert",
+    "firstSeen": 1797947832021,
+    "lastAlertedAt": 1797947832021,
+    "issueNumber": 3424
+  },
+  "WAQI|4249": {
+    "region": "Valemount Firehall, British Comlumbia, Canada, CA",
+    "tier": "watch",
+    "firstSeen": 1797947832021,
+    "lastAlertedAt": 1797947832021,
+    "issueNumber": 3425
+  },
+  "WAQI|-399100": {
+    "region": "Del Paso & El Camino, null",
+    "tier": "watch",
+    "firstSeen": 1797947832021,
+    "lastAlertedAt": 1797947832021,
+    "issueNumber": 3426
+  },
+  "US-AZ-Tucson": {
+    "region": "Tucson Metro Area, AZ",
+    "tier": "watch",
+    "firstSeen": 1797947832021,
+    "lastAlertedAt": 1797947832021,
+    "issueNumber": 3427
+  },
+  "US-AZ-Yuma": {
+    "region": "Yuma, AZ",
+    "tier": "alert",
+    "firstSeen": 1797947832021,
+    "lastAlertedAt": 1797947832021,
+    "issueNumber": 3428
   }
 }
