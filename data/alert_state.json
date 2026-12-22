@@ -13,74 +13,67 @@
     "lastAlertedAt": 1797899467387,
     "issueNumber": 3416
   },
-  "US|CA|Arden Arcade-Del Paso Manor": {
-    "region": "Arden Arcade-Del Paso Manor, CA",
-    "tier": "watch",
-    "firstSeen": 1797947832021,
-    "lastAlertedAt": 1797947832021,
-    "issueNumber": 3419
-  },
-  "US|AZ|Douglas": {
-    "region": "Douglas, AZ",
-    "tier": "watch",
-    "firstSeen": 1797947832021,
-    "lastAlertedAt": 1797947832021,
-    "issueNumber": 3420
-  },
-  "US|CA|North Highlands": {
-    "region": "North Highlands, CA",
-    "tier": "watch",
-    "firstSeen": 1797947832021,
-    "lastAlertedAt": 1797947832021,
-    "issueNumber": 3421
-  },
-  "CA|IACMP|Edmonton": {
-    "region": "Edmonton, AB",
-    "tier": "watch",
-    "firstSeen": 1797947832021,
-    "lastAlertedAt": 1797947832021,
-    "issueNumber": 3422
-  },
-  "WAQI|-1438282": {
-    "region": "Rue De L' De L'alliance, null",
-    "tier": "watch",
-    "firstSeen": 1797947832021,
-    "lastAlertedAt": 1797947832021,
-    "issueNumber": 3423
-  },
-  "WAQI|8390": {
-    "region": "Douglas Red Cross, Arizona, USA, US",
+  "US|NM|Dona Ana County": {
+    "region": "Dona Ana County, NM",
     "tier": "alert",
-    "firstSeen": 1797947832021,
-    "lastAlertedAt": 1797947832021,
-    "issueNumber": 3424
+    "firstSeen": 1797980571186,
+    "lastAlertedAt": 1797980571186,
+    "issueNumber": 3429
   },
-  "WAQI|4249": {
-    "region": "Valemount Firehall, British Comlumbia, Canada, CA",
-    "tier": "watch",
-    "firstSeen": 1797947832021,
-    "lastAlertedAt": 1797947832021,
-    "issueNumber": 3425
-  },
-  "WAQI|-399100": {
-    "region": "Del Paso & El Camino, null",
-    "tier": "watch",
-    "firstSeen": 1797947832021,
-    "lastAlertedAt": 1797947832021,
-    "issueNumber": 3426
-  },
-  "US-AZ-Tucson": {
-    "region": "Tucson Metro Area, AZ",
-    "tier": "watch",
-    "firstSeen": 1797947832021,
-    "lastAlertedAt": 1797947832021,
-    "issueNumber": 3427
-  },
-  "US-AZ-Yuma": {
-    "region": "Yuma, AZ",
+  "WAQI|13288": {
+    "region": "United Ave., Georgia, USA, US",
     "tier": "alert",
-    "firstSeen": 1797947832021,
-    "lastAlertedAt": 1797947832021,
-    "issueNumber": 3428
+    "firstSeen": 1797980571186,
+    "lastAlertedAt": 1797980571186,
+    "issueNumber": 3430
+  },
+  "WAQI|-235702": {
+    "region": "Creston Hillside, null",
+    "tier": "watch",
+    "firstSeen": 1797980571186,
+    "lastAlertedAt": 1797980571186,
+    "issueNumber": 3431
+  },
+  "WAQI|6277": {
+    "region": "Santa Teresa, New Mexico, USA, US",
+    "tier": "alert",
+    "firstSeen": 1797980571186,
+    "lastAlertedAt": 1797980571186,
+    "issueNumber": 3432
+  },
+  "WAQI|-498073": {
+    "region": "Alamosa, null",
+    "tier": "watch",
+    "firstSeen": 1797980571186,
+    "lastAlertedAt": 1797980571186,
+    "issueNumber": 3433
+  },
+  "WAQI|-503584": {
+    "region": "Mill City, null",
+    "tier": "alert",
+    "firstSeen": 1797980571186,
+    "lastAlertedAt": 1797980571186,
+    "issueNumber": 3434
+  },
+  "WAQI|-503569": {
+    "region": "Sisters Forest Service SensOR, null",
+    "tier": "alert",
+    "firstSeen": 1797980571186,
+    "lastAlertedAt": 1797980571186,
+    "issueNumber": 3435
+  },
+  "WAQI|-470440": {
+    "region": "Clínica de Nutrición, null",
+    "tier": "alert",
+    "firstSeen": 1797980571186,
+    "lastAlertedAt": 1797980571186,
+    "issueNumber": 3436
+  },
+  "WAQI|-2626660": {
+    "region": "Sand Point Weather, null",
+    "tier": "watch",
+    "firstSeen": 1797980571186,
+    "lastAlertedAt": 1797980571186,
+    "issueNumber": 3437
   }
 }
