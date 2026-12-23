@@ -27,18 +27,74 @@
     "lastAlertedAt": 1797980571186,
     "issueNumber": 3435
   },
-  "US|PR|Catano": {
-    "region": "Catano, PR",
+  "US|RI|Providence": {
+    "region": "Providence, RI",
     "tier": "watch",
-    "firstSeen": 1798005478059,
-    "lastAlertedAt": 1798005478059,
-    "issueNumber": 3438
+    "firstSeen": 1798066450448,
+    "lastAlertedAt": 1798066450448,
+    "issueNumber": 3446
   },
-  "WAQI|-3158881": {
-    "region": "Av Louis-frechette, null",
+  "WAQI|7478": {
+    "region": "E Providence, Rhode Island, USA, US",
     "tier": "alert",
-    "firstSeen": 1798033472720,
-    "lastAlertedAt": 1798033472720,
-    "issueNumber": 3445
+    "firstSeen": 1798066450448,
+    "lastAlertedAt": 1798066450448,
+    "issueNumber": 3447
+  },
+  "WAQI|-406651": {
+    "region": "LDJZKVIX, null",
+    "tier": "alert",
+    "firstSeen": 1798066450448,
+    "lastAlertedAt": 1798066450448,
+    "issueNumber": 3448
+  },
+  "WAQI|-3029236": {
+    "region": "4e Rue, null",
+    "tier": "watch",
+    "firstSeen": 1798066450448,
+    "lastAlertedAt": 1798066450448,
+    "issueNumber": 3449
+  },
+  "WAQI|-399406": {
+    "region": "Sydney Station, null",
+    "tier": "watch",
+    "firstSeen": 1798066450448,
+    "lastAlertedAt": 1798066450448,
+    "issueNumber": 3450
+  },
+  "WAQI|-3049465": {
+    "region": "Outside Air Quality, null",
+    "tier": "alert",
+    "firstSeen": 1798066450448,
+    "lastAlertedAt": 1798066450448,
+    "issueNumber": 3451
+  },
+  "WAQI|-541255": {
+    "region": "Fort St Jhon,106 St and 97 Ave, BC,  Canada, CA",
+    "tier": "watch",
+    "firstSeen": 1798066450448,
+    "lastAlertedAt": 1798066450448,
+    "issueNumber": 3452
+  },
+  "WAQI|-408889": {
+    "region": "Huntingdon Air Quality, null",
+    "tier": "watch",
+    "firstSeen": 1798066450448,
+    "lastAlertedAt": 1798066450448,
+    "issueNumber": 3453
+  },
+  "CA-BC-Vancouver": {
+    "region": "Metro Vancouver, BC",
+    "tier": "watch",
+    "firstSeen": 1798066450448,
+    "lastAlertedAt": 1798066450448,
+    "issueNumber": 3454
+  },
+  "US-MN-Minneapolis": {
+    "region": "Minneapolis-St. Paul, MN",
+    "tier": "watch",
+    "firstSeen": 1798066450448,
+    "lastAlertedAt": 1798066450448,
+    "issueNumber": 3455
   }
 }
