@@ -34,46 +34,11 @@
     "lastAlertedAt": 1798005478059,
     "issueNumber": 3438
   },
-  "US|CA|Portola": {
-    "region": "Portola, CA",
-    "tier": "watch",
-    "firstSeen": 1798005478059,
-    "lastAlertedAt": 1798005478059,
-    "issueNumber": 3439
-  },
-  "WAQI|4249": {
-    "region": "Valemount Firehall, British Comlumbia, Canada, CA",
+  "WAQI|-3158881": {
+    "region": "Av Louis-frechette, null",
     "tier": "alert",
-    "firstSeen": 1798005478059,
-    "lastAlertedAt": 1798005478059,
-    "issueNumber": 3440
-  },
-  "WAQI|-500848": {
-    "region": "Pesquería, null",
-    "tier": "watch",
-    "firstSeen": 1798005478059,
-    "lastAlertedAt": 1798005478059,
-    "issueNumber": 3441
-  },
-  "WAQI|-1984750": {
-    "region": "West Beacon, null",
-    "tier": "alert",
-    "firstSeen": 1798005478059,
-    "lastAlertedAt": 1798005478059,
-    "issueNumber": 3442
-  },
-  "WAQI|5358": {
-    "region": "Portola - Gulling Street, Plumas, California, null",
-    "tier": "watch",
-    "firstSeen": 1798005478059,
-    "lastAlertedAt": 1798005478059,
-    "issueNumber": 3443
-  },
-  "WAQI|-408889": {
-    "region": "Huntingdon Air Quality, null",
-    "tier": "watch",
-    "firstSeen": 1798005478059,
-    "lastAlertedAt": 1798005478059,
-    "issueNumber": 3444
+    "firstSeen": 1798033472720,
+    "lastAlertedAt": 1798033472720,
+    "issueNumber": 3445
   }
 }
