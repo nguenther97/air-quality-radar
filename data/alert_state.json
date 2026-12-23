@@ -13,41 +13,6 @@
     "lastAlertedAt": 1797899467387,
     "issueNumber": 3416
   },
-  "US|NM|Dona Ana County": {
-    "region": "Dona Ana County, NM",
-    "tier": "alert",
-    "firstSeen": 1797980571186,
-    "lastAlertedAt": 1797980571186,
-    "issueNumber": 3429
-  },
-  "WAQI|13288": {
-    "region": "United Ave., Georgia, USA, US",
-    "tier": "alert",
-    "firstSeen": 1797980571186,
-    "lastAlertedAt": 1797980571186,
-    "issueNumber": 3430
-  },
-  "WAQI|-235702": {
-    "region": "Creston Hillside, null",
-    "tier": "watch",
-    "firstSeen": 1797980571186,
-    "lastAlertedAt": 1797980571186,
-    "issueNumber": 3431
-  },
-  "WAQI|6277": {
-    "region": "Santa Teresa, New Mexico, USA, US",
-    "tier": "alert",
-    "firstSeen": 1797980571186,
-    "lastAlertedAt": 1797980571186,
-    "issueNumber": 3432
-  },
-  "WAQI|-498073": {
-    "region": "Alamosa, null",
-    "tier": "watch",
-    "firstSeen": 1797980571186,
-    "lastAlertedAt": 1797980571186,
-    "issueNumber": 3433
-  },
   "WAQI|-503584": {
     "region": "Mill City, null",
     "tier": "alert",
@@ -62,18 +27,53 @@
     "lastAlertedAt": 1797980571186,
     "issueNumber": 3435
   },
-  "WAQI|-470440": {
-    "region": "Clínica de Nutrición, null",
-    "tier": "alert",
-    "firstSeen": 1797980571186,
-    "lastAlertedAt": 1797980571186,
-    "issueNumber": 3436
-  },
-  "WAQI|-2626660": {
-    "region": "Sand Point Weather, null",
+  "US|PR|Catano": {
+    "region": "Catano, PR",
     "tier": "watch",
-    "firstSeen": 1797980571186,
-    "lastAlertedAt": 1797980571186,
-    "issueNumber": 3437
+    "firstSeen": 1798005478059,
+    "lastAlertedAt": 1798005478059,
+    "issueNumber": 3438
+  },
+  "US|CA|Portola": {
+    "region": "Portola, CA",
+    "tier": "watch",
+    "firstSeen": 1798005478059,
+    "lastAlertedAt": 1798005478059,
+    "issueNumber": 3439
+  },
+  "WAQI|4249": {
+    "region": "Valemount Firehall, British Comlumbia, Canada, CA",
+    "tier": "alert",
+    "firstSeen": 1798005478059,
+    "lastAlertedAt": 1798005478059,
+    "issueNumber": 3440
+  },
+  "WAQI|-500848": {
+    "region": "Pesquería, null",
+    "tier": "watch",
+    "firstSeen": 1798005478059,
+    "lastAlertedAt": 1798005478059,
+    "issueNumber": 3441
+  },
+  "WAQI|-1984750": {
+    "region": "West Beacon, null",
+    "tier": "alert",
+    "firstSeen": 1798005478059,
+    "lastAlertedAt": 1798005478059,
+    "issueNumber": 3442
+  },
+  "WAQI|5358": {
+    "region": "Portola - Gulling Street, Plumas, California, null",
+    "tier": "watch",
+    "firstSeen": 1798005478059,
+    "lastAlertedAt": 1798005478059,
+    "issueNumber": 3443
+  },
+  "WAQI|-408889": {
+    "region": "Huntingdon Air Quality, null",
+    "tier": "watch",
+    "firstSeen": 1798005478059,
+    "lastAlertedAt": 1798005478059,
+    "issueNumber": 3444
   }
 }
