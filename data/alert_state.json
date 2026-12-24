@@ -27,27 +27,6 @@
     "lastAlertedAt": 1798091986152,
     "issueNumber": 3435
   },
-  "US|CA|Big Bear Lake": {
-    "region": "Big Bear Lake, CA",
-    "tier": "watch",
-    "firstSeen": 1798091986152,
-    "lastAlertedAt": 1798091986152,
-    "issueNumber": 3456
-  },
-  "US|CA|Chico": {
-    "region": "Chico, CA",
-    "tier": "watch",
-    "firstSeen": 1798091986152,
-    "lastAlertedAt": 1798091986152,
-    "issueNumber": 3457
-  },
-  "US|OR|Lakeview": {
-    "region": "Lakeview, OR",
-    "tier": "watch",
-    "firstSeen": 1798091986152,
-    "lastAlertedAt": 1798091986152,
-    "issueNumber": 3458
-  },
   "US|CA|Natomas": {
     "region": "Natomas, CA",
     "tier": "watch",
@@ -62,95 +41,95 @@
     "lastAlertedAt": 1798091986152,
     "issueNumber": 3460
   },
-  "WAQI|-1882396": {
-    "region": "UACJ_IIT, null",
-    "tier": "alert",
-    "firstSeen": 1798091986152,
-    "lastAlertedAt": 1798091986152,
-    "issueNumber": 3461
-  },
-  "WAQI|276": {
-    "region": "Fresno - Garland, Fresno, California, CA",
-    "tier": "watch",
-    "firstSeen": 1798091986152,
-    "lastAlertedAt": 1798091986152,
-    "issueNumber": 3462
-  },
-  "WAQI|287": {
-    "region": "Modesto-14th Street, Stanislaus, California, CA",
-    "tier": "watch",
-    "firstSeen": 1798091986152,
-    "lastAlertedAt": 1798091986152,
-    "issueNumber": 3463
-  },
-  "WAQI|-235702": {
-    "region": "Creston Hillside, null",
-    "tier": "watch",
-    "firstSeen": 1798091986152,
-    "lastAlertedAt": 1798091986152,
-    "issueNumber": 3464
-  },
-  "WAQI|-398029": {
-    "region": "Virginia ES (7575), null",
-    "tier": "watch",
-    "firstSeen": 1798091986152,
-    "lastAlertedAt": 1798091986152,
-    "issueNumber": 3465
-  },
-  "WAQI|82": {
-    "region": "Lakeview, Oregon, USA, US",
-    "tier": "watch",
-    "firstSeen": 1798091986152,
-    "lastAlertedAt": 1798091986152,
-    "issueNumber": 3466
-  },
   "WAQI|-1984750": {
     "region": "West Beacon, null",
-    "tier": "alert",
+    "tier": "watch",
     "firstSeen": 1798091986152,
     "lastAlertedAt": 1798091986152,
     "issueNumber": 3467
   },
-  "WAQI|-401731": {
-    "region": "Blend Golf Club, null",
+  "US|CA|Calexico": {
+    "region": "Calexico, CA",
     "tier": "watch",
-    "firstSeen": 1798091986152,
-    "lastAlertedAt": 1798091986152,
-    "issueNumber": 3468
+    "firstSeen": 1798120153808,
+    "lastAlertedAt": 1798120153808,
+    "issueNumber": 3474
   },
-  "WAQI|-524626": {
-    "region": "Rue 3e, null",
+  "US|CA|Imperial Valley": {
+    "region": "Imperial Valley, CA",
+    "tier": "watch",
+    "firstSeen": 1798120153808,
+    "lastAlertedAt": 1798120153808,
+    "issueNumber": 3475
+  },
+  "US|CA|Weaverville": {
+    "region": "Weaverville, CA",
+    "tier": "watch",
+    "firstSeen": 1798120153808,
+    "lastAlertedAt": 1798120153808,
+    "issueNumber": 3476
+  },
+  "WAQI|-399100": {
+    "region": "Del Paso & El Camino, null",
     "tier": "alert",
-    "firstSeen": 1798091986152,
-    "lastAlertedAt": 1798091986152,
-    "issueNumber": 3469
+    "firstSeen": 1798120153808,
+    "lastAlertedAt": 1798120153808,
+    "issueNumber": 3477
   },
-  "WAQI|-514123": {
-    "region": "Treehouse Village Ecohousing, Bridgewater, NS, null",
+  "WAQI|-2216566": {
+    "region": "Calle Inglaterra, null",
     "tier": "watch",
-    "firstSeen": 1798091986152,
-    "lastAlertedAt": 1798091986152,
-    "issueNumber": 3470
+    "firstSeen": 1798120153808,
+    "lastAlertedAt": 1798120153808,
+    "issueNumber": 3478
   },
-  "WAQI|296": {
-    "region": "Chico - East Avenue, Butte, California, CA",
+  "WAQI|-1411258": {
+    "region": "North Valley High School, null",
     "tier": "watch",
-    "firstSeen": 1798091986152,
-    "lastAlertedAt": 1798091986152,
-    "issueNumber": 3471
+    "firstSeen": 1798120153808,
+    "lastAlertedAt": 1798120153808,
+    "issueNumber": 3479
   },
-  "US-CA-San Francisco": {
-    "region": "San Francisco Bay Area, CA",
-    "tier": "watch",
-    "firstSeen": 1798091986152,
-    "lastAlertedAt": 1798091986152,
-    "issueNumber": 3472
+  "WAQI|8193": {
+    "region": "Ft Lee Near Road, NewJersey, USA, US",
+    "tier": "alert",
+    "firstSeen": 1798120153808,
+    "lastAlertedAt": 1798120153808,
+    "issueNumber": 3480
   },
-  "US-CA-Stockton": {
-    "region": "Stockton, CA",
+  "WAQI|-398881": {
+    "region": "Nestle ES (5452), null",
     "tier": "watch",
-    "firstSeen": 1798091986152,
-    "lastAlertedAt": 1798091986152,
-    "issueNumber": 3473
+    "firstSeen": 1798120153808,
+    "lastAlertedAt": 1798120153808,
+    "issueNumber": 3481
+  },
+  "WAQI|-1666030": {
+    "region": "Tiwa Blvd, null",
+    "tier": "watch",
+    "firstSeen": 1798120153808,
+    "lastAlertedAt": 1798120153808,
+    "issueNumber": 3482
+  },
+  "US-OR-Portland": {
+    "region": "Portland, OR",
+    "tier": "watch",
+    "firstSeen": 1798120153808,
+    "lastAlertedAt": 1798120153808,
+    "issueNumber": 3483
+  },
+  "US-NY-New York City": {
+    "region": "New York City, NY",
+    "tier": "alert",
+    "firstSeen": 1798120153808,
+    "lastAlertedAt": 1798120153808,
+    "issueNumber": 3484
+  },
+  "US-TX-Houston": {
+    "region": "Houston, TX",
+    "tier": "watch",
+    "firstSeen": 1798120153808,
+    "lastAlertedAt": 1798120153808,
+    "issueNumber": 3485
   }
 }
