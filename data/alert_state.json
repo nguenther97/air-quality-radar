@@ -1,18 +1,4 @@
 {
-  "FORECAST|US|AZ|Nogales": {
-    "region": "Nogales, AZ",
-    "tier": "watch",
-    "firstSeen": 1797899467387,
-    "lastAlertedAt": 1797899467387,
-    "issueNumber": 3415
-  },
-  "FORECAST|US|AZ|Phoenix": {
-    "region": "Phoenix, AZ",
-    "tier": "watch",
-    "firstSeen": 1797899467387,
-    "lastAlertedAt": 1797899467387,
-    "issueNumber": 3416
-  },
   "WAQI|-503569": {
     "region": "Sisters Forest Service SensOR, null",
     "tier": "alert",
@@ -22,37 +8,240 @@
   },
   "US|PR|Catano": {
     "region": "Catano, PR",
-    "tier": "watch",
+    "tier": "alert",
     "firstSeen": 1798152654405,
-    "lastAlertedAt": 1798152654405,
+    "lastAlertedAt": 1798178213035,
     "issueNumber": 3486
   },
-  "WAQI|3897": {
-    "region": "San Pablo-Rumrill, Contra Costa, California, CA",
+  "US|CA|Bakersfield": {
+    "region": "Bakersfield, CA",
     "tier": "watch",
-    "firstSeen": 1798152654405,
-    "lastAlertedAt": 1798152654405,
-    "issueNumber": 3487
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3491
   },
-  "WAQI|-548911": {
-    "region": "Saint-Pierre, null",
+  "US|CA|E San Fernando Vly": {
+    "region": "E San Fernando Vly, CA",
     "tier": "watch",
-    "firstSeen": 1798152654405,
-    "lastAlertedAt": 1798152654405,
-    "issueNumber": 3488
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3492
   },
-  "US-MI-Detroit": {
-    "region": "Metro Detroit, MI",
+  "US|CA|El Centro": {
+    "region": "El Centro, CA",
     "tier": "watch",
-    "firstSeen": 1798152654405,
-    "lastAlertedAt": 1798152654405,
-    "issueNumber": 3489
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3493
   },
-  "US-CO-Denver": {
-    "region": "Denver Metro / Front Range, CO",
+  "US|CA|Fresno": {
+    "region": "Fresno, CA",
+    "tier": "alert",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3494
+  },
+  "US|CA|Imperial Valley": {
+    "region": "Imperial Valley, CA",
     "tier": "watch",
-    "firstSeen": 1798152654405,
-    "lastAlertedAt": 1798152654405,
-    "issueNumber": 3490
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3495
+  },
+  "US|NV|Las Vegas": {
+    "region": "Las Vegas, NV",
+    "tier": "watch",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3496
+  },
+  "US|AZ|Nogales": {
+    "region": "Nogales, AZ",
+    "tier": "alert",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3497
+  },
+  "US|AZ|Phoenix": {
+    "region": "Phoenix, AZ",
+    "tier": "alert",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3498
+  },
+  "US|CA|S Central LA CO": {
+    "region": "S Central LA CO, CA",
+    "tier": "alert",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3499
+  },
+  "WAQI|276": {
+    "region": "Fresno - Garland, Fresno, California, CA",
+    "tier": "alert",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3500
+  },
+  "WAQI|-397999": {
+    "region": "Dyer ES (3493), null",
+    "tier": "watch",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3501
+  },
+  "WAQI|-2216566": {
+    "region": "Calle Inglaterra, null",
+    "tier": "watch",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3502
+  },
+  "WAQI|279": {
+    "region": "Bakersfield-California Avenue, Kern, California, CA",
+    "tier": "watch",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3503
+  },
+  "WAQI|-1882396": {
+    "region": "UACJ_IIT, null",
+    "tier": "alert",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3504
+  },
+  "WAQI|281": {
+    "region": "Hanford-S Irwin Street, Kings, California, CA",
+    "tier": "watch",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3505
+  },
+  "WAQI|-409015": {
+    "region": "Jordan HS (8721), null",
+    "tier": "watch",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3506
+  },
+  "WAQI|-491353": {
+    "region": "Pinetree Lane, null",
+    "tier": "watch",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3507
+  },
+  "WAQI|-3049465": {
+    "region": "Outside Air Quality, null",
+    "tier": "watch",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3508
+  },
+  "WAQI|-2890150": {
+    "region": "Brownsville Sensor #11, null",
+    "tier": "alert",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3509
+  },
+  "WAQI|-1666030": {
+    "region": "Tiwa Blvd, null",
+    "tier": "alert",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3510
+  },
+  "WAQI|8391": {
+    "region": "Nogales Post Office, Arizona, USA, US",
+    "tier": "alert",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3511
+  },
+  "WAQI|-398455": {
+    "region": "Saint Augustine, null",
+    "tier": "alert",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3512
+  },
+  "WAQI|-503584": {
+    "region": "Mill City, null",
+    "tier": "alert",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3513
+  },
+  "WAQI|-529093": {
+    "region": "Moody Neighborhood Library, null",
+    "tier": "alert",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3514
+  },
+  "WAQI|-506236": {
+    "region": "South Escondido Boulevard, null",
+    "tier": "watch",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3515
+  },
+  "WAQI|-398113": {
+    "region": "Estrella ES (2942), null",
+    "tier": "alert",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3516
+  },
+  "WAQI|277": {
+    "region": "Huron - 4th Street, Fresno, California, null",
+    "tier": "watch",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3517
+  },
+  "WAQI|-399739": {
+    "region": "ACTS004.1, null",
+    "tier": "watch",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3518
+  },
+  "WAQI|252": {
+    "region": "Rubidoux - Mission Blvd, Riverside, null",
+    "tier": "watch",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3519
+  },
+  "WAQI|-512152": {
+    "region": "Pepperwood Hill 1524, null",
+    "tier": "watch",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3520
+  },
+  "US-CA-Modesto": {
+    "region": "Modesto, Modesto",
+    "tier": "watch",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3521
+  },
+  "US-CA-San Bernardino": {
+    "region": "San Bernardino, CA",
+    "tier": "watch",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3522
+  },
+  "US-OR-Bend": {
+    "region": "Bend, OR",
+    "tier": "watch",
+    "firstSeen": 1798178213035,
+    "lastAlertedAt": 1798178213035,
+    "issueNumber": 3523
   }
 }
