@@ -3,56 +3,14 @@
     "region": "Sisters Forest Service SensOR, null",
     "tier": "alert",
     "firstSeen": 1797980571186,
-    "lastAlertedAt": 1798091986152,
+    "lastAlertedAt": 1798206158741,
     "issueNumber": 3435
-  },
-  "US|PR|Catano": {
-    "region": "Catano, PR",
-    "tier": "alert",
-    "firstSeen": 1798152654405,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3486
-  },
-  "US|CA|Bakersfield": {
-    "region": "Bakersfield, CA",
-    "tier": "watch",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3491
-  },
-  "US|CA|E San Fernando Vly": {
-    "region": "E San Fernando Vly, CA",
-    "tier": "watch",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3492
-  },
-  "US|CA|El Centro": {
-    "region": "El Centro, CA",
-    "tier": "watch",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3493
-  },
-  "US|CA|Fresno": {
-    "region": "Fresno, CA",
-    "tier": "alert",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3494
-  },
-  "US|CA|Imperial Valley": {
-    "region": "Imperial Valley, CA",
-    "tier": "watch",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3495
   },
   "US|NV|Las Vegas": {
     "region": "Las Vegas, NV",
-    "tier": "watch",
+    "tier": "alert",
     "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
+    "lastAlertedAt": 1798206158741,
     "issueNumber": 3496
   },
   "US|AZ|Nogales": {
@@ -76,97 +34,6 @@
     "lastAlertedAt": 1798178213035,
     "issueNumber": 3499
   },
-  "WAQI|276": {
-    "region": "Fresno - Garland, Fresno, California, CA",
-    "tier": "alert",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3500
-  },
-  "WAQI|-397999": {
-    "region": "Dyer ES (3493), null",
-    "tier": "watch",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3501
-  },
-  "WAQI|-2216566": {
-    "region": "Calle Inglaterra, null",
-    "tier": "watch",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3502
-  },
-  "WAQI|279": {
-    "region": "Bakersfield-California Avenue, Kern, California, CA",
-    "tier": "watch",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3503
-  },
-  "WAQI|-1882396": {
-    "region": "UACJ_IIT, null",
-    "tier": "alert",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3504
-  },
-  "WAQI|281": {
-    "region": "Hanford-S Irwin Street, Kings, California, CA",
-    "tier": "watch",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3505
-  },
-  "WAQI|-409015": {
-    "region": "Jordan HS (8721), null",
-    "tier": "watch",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3506
-  },
-  "WAQI|-491353": {
-    "region": "Pinetree Lane, null",
-    "tier": "watch",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3507
-  },
-  "WAQI|-3049465": {
-    "region": "Outside Air Quality, null",
-    "tier": "watch",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3508
-  },
-  "WAQI|-2890150": {
-    "region": "Brownsville Sensor #11, null",
-    "tier": "alert",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3509
-  },
-  "WAQI|-1666030": {
-    "region": "Tiwa Blvd, null",
-    "tier": "alert",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3510
-  },
-  "WAQI|8391": {
-    "region": "Nogales Post Office, Arizona, USA, US",
-    "tier": "alert",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3511
-  },
-  "WAQI|-398455": {
-    "region": "Saint Augustine, null",
-    "tier": "alert",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3512
-  },
   "WAQI|-503584": {
     "region": "Mill City, null",
     "tier": "alert",
@@ -188,60 +55,116 @@
     "lastAlertedAt": 1798178213035,
     "issueNumber": 3515
   },
-  "WAQI|-398113": {
-    "region": "Estrella ES (2942), null",
+  "US|CA|Border Area": {
+    "region": "Border Area, CA",
     "tier": "alert",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3516
+    "firstSeen": 1798206158741,
+    "lastAlertedAt": 1798206158741,
+    "issueNumber": 3524
   },
-  "WAQI|277": {
-    "region": "Huron - 4th Street, Fresno, California, null",
-    "tier": "watch",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3517
+  "US|CA|Metro Riverside CO": {
+    "region": "Metro Riverside CO, CA",
+    "tier": "alert",
+    "firstSeen": 1798206158741,
+    "lastAlertedAt": 1798206158741,
+    "issueNumber": 3525
   },
-  "WAQI|-399739": {
-    "region": "ACTS004.1, null",
+  "US|CA|W San Fernando Vly": {
+    "region": "W San Fernando Vly, CA",
     "tier": "watch",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3518
+    "firstSeen": 1798206158741,
+    "lastAlertedAt": 1798206158741,
+    "issueNumber": 3526
   },
-  "WAQI|252": {
-    "region": "Rubidoux - Mission Blvd, Riverside, null",
-    "tier": "watch",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3519
+  "WAQI|-1153696": {
+    "region": "3838 Wilcrest Dr, null",
+    "tier": "alert",
+    "firstSeen": 1798206158741,
+    "lastAlertedAt": 1798206158741,
+    "issueNumber": 3527
   },
-  "WAQI|-512152": {
-    "region": "Pepperwood Hill 1524, null",
+  "WAQI|-500848": {
+    "region": "Pesquería, null",
     "tier": "watch",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3520
+    "firstSeen": 1798206158741,
+    "lastAlertedAt": 1798206158741,
+    "issueNumber": 3528
   },
-  "US-CA-Modesto": {
-    "region": "Modesto, Modesto",
-    "tier": "watch",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3521
+  "WAQI|-399559": {
+    "region": "Budlong ES (2616), null",
+    "tier": "alert",
+    "firstSeen": 1798206158741,
+    "lastAlertedAt": 1798206158741,
+    "issueNumber": 3529
   },
-  "US-CA-San Bernardino": {
-    "region": "San Bernardino, CA",
+  "WAQI|-565105": {
+    "region": "Bakersfield, CA",
     "tier": "watch",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3522
+    "firstSeen": 1798206158741,
+    "lastAlertedAt": 1798206158741,
+    "issueNumber": 3530
   },
-  "US-OR-Bend": {
-    "region": "Bend, OR",
+  "WAQI|-2215303": {
+    "region": "Saint Matthews, null",
+    "tier": "alert",
+    "firstSeen": 1798206158741,
+    "lastAlertedAt": 1798206158741,
+    "issueNumber": 3531
+  },
+  "WAQI|-534031": {
+    "region": "International Border , null",
+    "tier": "alert",
+    "firstSeen": 1798206158741,
+    "lastAlertedAt": 1798206158741,
+    "issueNumber": 3532
+  },
+  "WAQI|-1882399": {
+    "region": "UACJ_Babicora, null",
+    "tier": "alert",
+    "firstSeen": 1798206158741,
+    "lastAlertedAt": 1798206158741,
+    "issueNumber": 3533
+  },
+  "WAQI|-556870": {
+    "region": "Fire Station 44, null",
+    "tier": "alert",
+    "firstSeen": 1798206158741,
+    "lastAlertedAt": 1798206158741,
+    "issueNumber": 3534
+  },
+  "WAQI|-527074": {
+    "region": "MOU 1, null",
     "tier": "watch",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798178213035,
-    "issueNumber": 3523
+    "firstSeen": 1798206158741,
+    "lastAlertedAt": 1798206158741,
+    "issueNumber": 3535
+  },
+  "WAQI|-399214": {
+    "region": "Compton ES (3205), null",
+    "tier": "watch",
+    "firstSeen": 1798206158741,
+    "lastAlertedAt": 1798206158741,
+    "issueNumber": 3536
+  },
+  "WAQI|-2679142": {
+    "region": "Brownsville Sensor #8, null",
+    "tier": "alert",
+    "firstSeen": 1798206158741,
+    "lastAlertedAt": 1798206158741,
+    "issueNumber": 3537
+  },
+  "US-OR-Eugene": {
+    "region": "Eugene-Springfield, OR",
+    "tier": "alert",
+    "firstSeen": 1798206158741,
+    "lastAlertedAt": 1798206158741,
+    "issueNumber": 3538
+  },
+  "US-AZ-Tucson": {
+    "region": "Tucson, AZ",
+    "tier": "watch",
+    "firstSeen": 1798206158741,
+    "lastAlertedAt": 1798206158741,
+    "issueNumber": 3539
   }
 }
