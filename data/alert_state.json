@@ -3,7 +3,7 @@
     "region": "Sisters Forest Service SensOR, null",
     "tier": "alert",
     "firstSeen": 1797980571186,
-    "lastAlertedAt": 1798206158741,
+    "lastAlertedAt": 1798321617934,
     "issueNumber": 3435
   },
   "WAQI|-503584": {
@@ -13,74 +13,32 @@
     "lastAlertedAt": 1798289901177,
     "issueNumber": 3513
   },
-  "US|CA|Metro Riverside CO": {
-    "region": "Metro Riverside CO, CA",
+  "US-OR-Portland": {
+    "region": "Portland metro, OR",
     "tier": "watch",
-    "firstSeen": 1798264209216,
-    "lastAlertedAt": 1798264209216,
-    "issueNumber": 3548
+    "firstSeen": 1798321617934,
+    "lastAlertedAt": 1798321617934,
+    "issueNumber": 3575
   },
-  "US|AZ|Nogales": {
-    "region": "Nogales, AZ",
-    "tier": "alert",
-    "firstSeen": 1798264209216,
-    "lastAlertedAt": 1798264209216,
-    "issueNumber": 3549
-  },
-  "US|AZ|Phoenix": {
-    "region": "Phoenix, AZ",
-    "tier": "alert",
-    "firstSeen": 1798264209216,
-    "lastAlertedAt": 1798264209216,
-    "issueNumber": 3550
-  },
-  "WAQI|8391": {
-    "region": "Nogales Post Office, Arizona, USA, US",
-    "tier": "alert",
-    "firstSeen": 1798264209216,
-    "lastAlertedAt": 1798264209216,
-    "issueNumber": 3553
-  },
-  "WAQI|-3334960": {
-    "region": "UACJ_IIT, null",
-    "tier": "alert",
-    "firstSeen": 1798264209216,
-    "lastAlertedAt": 1798264209216,
-    "issueNumber": 3565
-  },
-  "WAQI|-1882402": {
-    "region": "Doniphan 1 , null",
+  "US-CO-Denver": {
+    "region": "Denver Metro / Front Range, CO",
     "tier": "watch",
-    "firstSeen": 1798289901177,
-    "lastAlertedAt": 1798289901177,
-    "issueNumber": 3570
+    "firstSeen": 1798321617934,
+    "lastAlertedAt": 1798321617934,
+    "issueNumber": 3576
   },
-  "WAQI|-398455": {
-    "region": "Saint Augustine, null",
-    "tier": "alert",
-    "firstSeen": 1798289901177,
-    "lastAlertedAt": 1798289901177,
-    "issueNumber": 3571
-  },
-  "US-CA-Fresno": {
-    "region": "San Joaquin Valley (Fresno), CA",
+  "US-MI-Detroit": {
+    "region": "Metro Detroit, MI",
     "tier": "watch",
-    "firstSeen": 1798289901177,
-    "lastAlertedAt": 1798289901177,
-    "issueNumber": 3572
+    "firstSeen": 1798321617934,
+    "lastAlertedAt": 1798321617934,
+    "issueNumber": 3577
   },
-  "CA-ON-Toronto": {
-    "region": "Toronto, ON",
-    "tier": "watch",
-    "firstSeen": 1798289901177,
-    "lastAlertedAt": 1798289901177,
-    "issueNumber": 3573
-  },
-  "US-TX-El Paso": {
-    "region": "El Paso, TX",
+  "CA-AB-Calgary": {
+    "region": "Calgary, AB",
     "tier": "alert",
-    "firstSeen": 1798289901177,
-    "lastAlertedAt": 1798289901177,
-    "issueNumber": 3574
+    "firstSeen": 1798321617934,
+    "lastAlertedAt": 1798321617934,
+    "issueNumber": 3578
   }
 }
