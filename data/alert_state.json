@@ -13,46 +13,172 @@
     "lastAlertedAt": 1798178213035,
     "issueNumber": 3513
   },
-  "US|WA|Clarkston": {
-    "region": "Clarkston, WA",
+  "US|NM|Albuquerque": {
+    "region": "Albuquerque, NM",
+    "tier": "watch",
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3546
+  },
+  "US|NV|Las Vegas": {
+    "region": "Las Vegas, NV",
     "tier": "alert",
-    "firstSeen": 1798239082620,
-    "lastAlertedAt": 1798239082620,
-    "issueNumber": 3540
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3547
   },
-  "WAQI|-1666024": {
-    "region": "Southside Rd., null",
+  "US|CA|Metro Riverside CO": {
+    "region": "Metro Riverside CO, CA",
     "tier": "watch",
-    "firstSeen": 1798239082620,
-    "lastAlertedAt": 1798239082620,
-    "issueNumber": 3541
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3548
   },
-  "FORECAST|US|AZ|Nogales": {
+  "US|AZ|Nogales": {
     "region": "Nogales, AZ",
-    "tier": "watch",
-    "firstSeen": 1798239082620,
-    "lastAlertedAt": 1798239082620,
-    "issueNumber": 3542
+    "tier": "alert",
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3549
   },
-  "FORECAST|US|AZ|Phoenix": {
+  "US|AZ|Phoenix": {
     "region": "Phoenix, AZ",
-    "tier": "watch",
-    "firstSeen": 1798239082620,
-    "lastAlertedAt": 1798239082620,
-    "issueNumber": 3543
+    "tier": "alert",
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3550
   },
-  "US-MI-Detroit": {
-    "region": "Metro Detroit, MI",
+  "US|CA|Portola": {
+    "region": "Portola, CA",
     "tier": "watch",
-    "firstSeen": 1798239082620,
-    "lastAlertedAt": 1798239082620,
-    "issueNumber": 3544
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3551
   },
-  "US-CO-Denver": {
-    "region": "Denver Metro / Front Range, CO",
+  "US|CA|S Central LA CO": {
+    "region": "S Central LA CO, CA",
     "tier": "watch",
-    "firstSeen": 1798239082620,
-    "lastAlertedAt": 1798239082620,
-    "issueNumber": 3545
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3552
+  },
+  "WAQI|8391": {
+    "region": "Nogales Post Office, Arizona, USA, US",
+    "tier": "alert",
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3553
+  },
+  "WAQI|-494332": {
+    "region": "Oakridge 1, null",
+    "tier": "watch",
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3554
+  },
+  "WAQI|245": {
+    "region": "Reseda, Los Angeles, null",
+    "tier": "watch",
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3555
+  },
+  "WAQI|5358": {
+    "region": "Portola - Gulling Street, Plumas, California, null",
+    "tier": "watch",
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3556
+  },
+  "WAQI|-1666027": {
+    "region": "I-10 W, null",
+    "tier": "alert",
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3557
+  },
+  "WAQI|-2215297": {
+    "region": "Cesar Chavez, null",
+    "tier": "alert",
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3558
+  },
+  "WAQI|-1214068": {
+    "region": "Belen, null",
+    "tier": "watch",
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3559
+  },
+  "WAQI|-2216566": {
+    "region": "Calle Inglaterra, null",
+    "tier": "watch",
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3560
+  },
+  "WAQI|-560545": {
+    "region": "Fire Station 73, null",
+    "tier": "alert",
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3561
+  },
+  "WAQI|6281": {
+    "region": "Santa Fe Airport, New Mexico, USA, US",
+    "tier": "watch",
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3562
+  },
+  "WAQI|-1984750": {
+    "region": "West Beacon, null",
+    "tier": "watch",
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3563
+  },
+  "WAQI|3911": {
+    "region": "Rome, Georgia, USA, GA",
+    "tier": "watch",
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3564
+  },
+  "WAQI|-3334960": {
+    "region": "UACJ_IIT, null",
+    "tier": "alert",
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3565
+  },
+  "WAQI|252": {
+    "region": "Rubidoux - Mission Blvd, Riverside, null",
+    "tier": "watch",
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3566
+  },
+  "WAQI|-506236": {
+    "region": "South Escondido Boulevard, null",
+    "tier": "watch",
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3567
+  },
+  "US-OR-Portland": {
+    "region": "Portland, OR",
+    "tier": "watch",
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3568
+  },
+  "US-OR-Bend": {
+    "region": "Bend, OR",
+    "tier": "watch",
+    "firstSeen": 1798264209216,
+    "lastAlertedAt": 1798264209216,
+    "issueNumber": 3569
   }
 }
