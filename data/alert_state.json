@@ -10,29 +10,8 @@
     "region": "Mill City, null",
     "tier": "alert",
     "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798289901177,
+    "lastAlertedAt": 1798377130458,
     "issueNumber": 3513
-  },
-  "US|NM|Albuquerque": {
-    "region": "Albuquerque, NM",
-    "tier": "watch",
-    "firstSeen": 1798350070353,
-    "lastAlertedAt": 1798350070353,
-    "issueNumber": 3579
-  },
-  "US|AK|Anchorage": {
-    "region": "Anchorage, AK",
-    "tier": "watch",
-    "firstSeen": 1798350070353,
-    "lastAlertedAt": 1798350070353,
-    "issueNumber": 3580
-  },
-  "US|AK|Fairbanks": {
-    "region": "Fairbanks, AK",
-    "tier": "watch",
-    "firstSeen": 1798350070353,
-    "lastAlertedAt": 1798350070353,
-    "issueNumber": 3581
   },
   "US|AZ|Nogales": {
     "region": "Nogales, AZ",
@@ -43,24 +22,10 @@
   },
   "US|AZ|Phoenix": {
     "region": "Phoenix, AZ",
-    "tier": "alert",
+    "tier": "watch",
     "firstSeen": 1798350070353,
     "lastAlertedAt": 1798350070353,
     "issueNumber": 3583
-  },
-  "US|CA|Portola": {
-    "region": "Portola, CA",
-    "tier": "watch",
-    "firstSeen": 1798350070353,
-    "lastAlertedAt": 1798350070353,
-    "issueNumber": 3584
-  },
-  "WAQI|-506236": {
-    "region": "South Escondido Boulevard, null",
-    "tier": "watch",
-    "firstSeen": 1798350070353,
-    "lastAlertedAt": 1798350070353,
-    "issueNumber": 3585
   },
   "WAQI|-3334957": {
     "region": "UACJ_Centro Comunitario, null",
@@ -69,34 +34,6 @@
     "lastAlertedAt": 1798350070353,
     "issueNumber": 3586
   },
-  "WAQI|3908": {
-    "region": "Augusta, Georgia, USA, GA",
-    "tier": "alert",
-    "firstSeen": 1798350070353,
-    "lastAlertedAt": 1798350070353,
-    "issueNumber": 3587
-  },
-  "WAQI|-398455": {
-    "region": "Saint Augustine, null",
-    "tier": "alert",
-    "firstSeen": 1798350070353,
-    "lastAlertedAt": 1798350070353,
-    "issueNumber": 3588
-  },
-  "WAQI|-1882396": {
-    "region": "UACJ_IIT, null",
-    "tier": "alert",
-    "firstSeen": 1798350070353,
-    "lastAlertedAt": 1798350070353,
-    "issueNumber": 3589
-  },
-  "WAQI|5358": {
-    "region": "Portola - Gulling Street, Plumas, California, null",
-    "tier": "watch",
-    "firstSeen": 1798350070353,
-    "lastAlertedAt": 1798350070353,
-    "issueNumber": 3590
-  },
   "WAQI|-408889": {
     "region": "Huntingdon Air Quality, null",
     "tier": "watch",
@@ -104,11 +41,39 @@
     "lastAlertedAt": 1798350070353,
     "issueNumber": 3591
   },
-  "WAQI|6426": {
-    "region": "Glassport High Street, Allegheny, Pennsylvania, USA, US",
+  "US|MN|East Central Minnesota": {
+    "region": "East Central Minnesota, MN",
     "tier": "watch",
-    "firstSeen": 1798350070353,
-    "lastAlertedAt": 1798350070353,
-    "issueNumber": 3592
+    "firstSeen": 1798377130458,
+    "lastAlertedAt": 1798377130458,
+    "issueNumber": 3593
+  },
+  "WAQI|14116": {
+    "region": "Grimshaw, Alberta, Canada, CA",
+    "tier": "watch",
+    "firstSeen": 1798377130458,
+    "lastAlertedAt": 1798377130458,
+    "issueNumber": 3594
+  },
+  "WAQI|-1882402": {
+    "region": "Doniphan 1 , null",
+    "tier": "watch",
+    "firstSeen": 1798377130458,
+    "lastAlertedAt": 1798377130458,
+    "issueNumber": 3595
+  },
+  "US-OR-Portland": {
+    "region": "Portland metro, OR",
+    "tier": "watch",
+    "firstSeen": 1798377130458,
+    "lastAlertedAt": 1798377130458,
+    "issueNumber": 3596
+  },
+  "US-CA-San Francisco": {
+    "region": "San Francisco Bay Area, CA",
+    "tier": "watch",
+    "firstSeen": 1798377130458,
+    "lastAlertedAt": 1798377130458,
+    "issueNumber": 3597
   }
 }
