@@ -3,7 +3,7 @@
     "region": "Sisters Forest Service SensOR, null",
     "tier": "alert",
     "firstSeen": 1797980571186,
-    "lastAlertedAt": 1798321617934,
+    "lastAlertedAt": 1798409663606,
     "issueNumber": 3435
   },
   "WAQI|-503584": {
@@ -13,67 +13,39 @@
     "lastAlertedAt": 1798377130458,
     "issueNumber": 3513
   },
-  "US|AZ|Nogales": {
-    "region": "Nogales, AZ",
+  "US|PR|Catano": {
+    "region": "Catano, PR",
     "tier": "alert",
-    "firstSeen": 1798350070353,
-    "lastAlertedAt": 1798350070353,
-    "issueNumber": 3582
+    "firstSeen": 1798409663606,
+    "lastAlertedAt": 1798409663606,
+    "issueNumber": 3598
   },
-  "US|AZ|Phoenix": {
-    "region": "Phoenix, AZ",
-    "tier": "watch",
-    "firstSeen": 1798350070353,
-    "lastAlertedAt": 1798350070353,
-    "issueNumber": 3583
-  },
-  "WAQI|-3334957": {
-    "region": "UACJ_Centro Comunitario, null",
+  "WAQI|-524542": {
+    "region": "Av De La Ronde, null",
     "tier": "alert",
-    "firstSeen": 1798350070353,
-    "lastAlertedAt": 1798350070353,
-    "issueNumber": 3586
+    "firstSeen": 1798409663606,
+    "lastAlertedAt": 1798409663606,
+    "issueNumber": 3599
   },
-  "WAQI|-408889": {
-    "region": "Huntingdon Air Quality, null",
-    "tier": "watch",
-    "firstSeen": 1798350070353,
-    "lastAlertedAt": 1798350070353,
-    "issueNumber": 3591
+  "WAQI|-566278": {
+    "region": "Rue Nolin, null",
+    "tier": "alert",
+    "firstSeen": 1798409663606,
+    "lastAlertedAt": 1798409663606,
+    "issueNumber": 3600
   },
-  "US|MN|East Central Minnesota": {
-    "region": "East Central Minnesota, MN",
+  "WAQI|-524638": {
+    "region": "Rue Ida-Steinberg, null",
     "tier": "watch",
-    "firstSeen": 1798377130458,
-    "lastAlertedAt": 1798377130458,
-    "issueNumber": 3593
+    "firstSeen": 1798409663606,
+    "lastAlertedAt": 1798409663606,
+    "issueNumber": 3601
   },
-  "WAQI|14116": {
-    "region": "Grimshaw, Alberta, Canada, CA",
+  "WAQI|-405484": {
+    "region": "Halton Hills Air Sensor, null",
     "tier": "watch",
-    "firstSeen": 1798377130458,
-    "lastAlertedAt": 1798377130458,
-    "issueNumber": 3594
-  },
-  "WAQI|-1882402": {
-    "region": "Doniphan 1 , null",
-    "tier": "watch",
-    "firstSeen": 1798377130458,
-    "lastAlertedAt": 1798377130458,
-    "issueNumber": 3595
-  },
-  "US-OR-Portland": {
-    "region": "Portland metro, OR",
-    "tier": "watch",
-    "firstSeen": 1798377130458,
-    "lastAlertedAt": 1798377130458,
-    "issueNumber": 3596
-  },
-  "US-CA-San Francisco": {
-    "region": "San Francisco Bay Area, CA",
-    "tier": "watch",
-    "firstSeen": 1798377130458,
-    "lastAlertedAt": 1798377130458,
-    "issueNumber": 3597
+    "firstSeen": 1798409663606,
+    "lastAlertedAt": 1798409663606,
+    "issueNumber": 3602
   }
 }
