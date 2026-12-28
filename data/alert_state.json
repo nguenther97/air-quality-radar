@@ -13,20 +13,6 @@
     "lastAlertedAt": 1798377130458,
     "issueNumber": 3513
   },
-  "US|PR|Catano": {
-    "region": "Catano, PR",
-    "tier": "alert",
-    "firstSeen": 1798409663606,
-    "lastAlertedAt": 1798409663606,
-    "issueNumber": 3598
-  },
-  "WAQI|-524542": {
-    "region": "Av De La Ronde, null",
-    "tier": "alert",
-    "firstSeen": 1798409663606,
-    "lastAlertedAt": 1798409663606,
-    "issueNumber": 3599
-  },
   "WAQI|-566278": {
     "region": "Rue Nolin, null",
     "tier": "alert",
@@ -34,18 +20,88 @@
     "lastAlertedAt": 1798409663606,
     "issueNumber": 3600
   },
-  "WAQI|-524638": {
-    "region": "Rue Ida-Steinberg, null",
+  "US|NV|Las Vegas": {
+    "region": "Las Vegas, NV",
     "tier": "watch",
-    "firstSeen": 1798409663606,
-    "lastAlertedAt": 1798409663606,
-    "issueNumber": 3601
+    "firstSeen": 1798439017744,
+    "lastAlertedAt": 1798439017744,
+    "issueNumber": 3603
   },
-  "WAQI|-405484": {
-    "region": "Halton Hills Air Sensor, null",
+  "US|AZ|Phoenix": {
+    "region": "Phoenix, AZ",
     "tier": "watch",
-    "firstSeen": 1798409663606,
-    "lastAlertedAt": 1798409663606,
-    "issueNumber": 3602
+    "firstSeen": 1798439017744,
+    "lastAlertedAt": 1798439017744,
+    "issueNumber": 3604
+  },
+  "US|CA|Portola": {
+    "region": "Portola, CA",
+    "tier": "alert",
+    "firstSeen": 1798439017744,
+    "lastAlertedAt": 1798439017744,
+    "issueNumber": 3605
+  },
+  "WAQI|79": {
+    "region": "John Day, Oregon, USA, US",
+    "tier": "alert",
+    "firstSeen": 1798439017744,
+    "lastAlertedAt": 1798439017744,
+    "issueNumber": 3606
+  },
+  "WAQI|-1882396": {
+    "region": "UACJ_IIT, null",
+    "tier": "alert",
+    "firstSeen": 1798439017744,
+    "lastAlertedAt": 1798439017744,
+    "issueNumber": 3607
+  },
+  "WAQI|-662017": {
+    "region": "Richmond Street West, null",
+    "tier": "alert",
+    "firstSeen": 1798439017744,
+    "lastAlertedAt": 1798439017744,
+    "issueNumber": 3608
+  },
+  "WAQI|-2215303": {
+    "region": "Saint Matthews, null",
+    "tier": "watch",
+    "firstSeen": 1798439017744,
+    "lastAlertedAt": 1798439017744,
+    "issueNumber": 3609
+  },
+  "WAQI|-514123": {
+    "region": "Treehouse Village Ecohousing, Bridgewater, NS, null",
+    "tier": "watch",
+    "firstSeen": 1798439017744,
+    "lastAlertedAt": 1798439017744,
+    "issueNumber": 3610
+  },
+  "WAQI|-3334957": {
+    "region": "UACJ_Centro Comunitario, null",
+    "tier": "alert",
+    "firstSeen": 1798439017744,
+    "lastAlertedAt": 1798439017744,
+    "issueNumber": 3611
+  },
+  "WAQI|-2854876": {
+    "region": "Western Ave., null",
+    "tier": "watch",
+    "firstSeen": 1798439017744,
+    "lastAlertedAt": 1798439017744,
+    "issueNumber": 3612
+  },
+  "WAQI|-524650": {
+    "region": "4e Avenue Est, null",
+    "tier": "watch",
+    "firstSeen": 1798439017744,
+    "lastAlertedAt": 1798439017744,
+    "issueNumber": 3613
+  },
+  "WAQI|5358": {
+    "region": "Portola - Gulling Street, Plumas, California, null",
+    "tier": "alert",
+    "firstSeen": 1798439017744,
+    "lastAlertedAt": 1798439017744,
+    "issueNumber": 3614
   }
 }
