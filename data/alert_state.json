@@ -3,105 +3,77 @@
     "region": "Sisters Forest Service SensOR, null",
     "tier": "alert",
     "firstSeen": 1797980571186,
-    "lastAlertedAt": 1798409663606,
+    "lastAlertedAt": 1798496695315,
     "issueNumber": 3435
   },
   "WAQI|-503584": {
     "region": "Mill City, null",
     "tier": "alert",
     "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798377130458,
+    "lastAlertedAt": 1798496695315,
     "issueNumber": 3513
   },
   "WAQI|-566278": {
     "region": "Rue Nolin, null",
     "tier": "alert",
     "firstSeen": 1798409663606,
-    "lastAlertedAt": 1798409663606,
+    "lastAlertedAt": 1798496695315,
     "issueNumber": 3600
   },
-  "US|NV|Las Vegas": {
-    "region": "Las Vegas, NV",
-    "tier": "watch",
-    "firstSeen": 1798439017744,
-    "lastAlertedAt": 1798439017744,
-    "issueNumber": 3603
+  "US|AZ|Rillito": {
+    "region": "Rillito, AZ",
+    "tier": "alert",
+    "firstSeen": 1798496695315,
+    "lastAlertedAt": 1798496695315,
+    "issueNumber": 3615
   },
-  "US|AZ|Phoenix": {
+  "US|NJ|Southeast Burlington and Ocean Counties": {
+    "region": "Southeast Burlington and Ocean Counties, NJ",
+    "tier": "watch",
+    "firstSeen": 1798496695315,
+    "lastAlertedAt": 1798496695315,
+    "issueNumber": 3616
+  },
+  "WAQI|3897": {
+    "region": "San Pablo-Rumrill, Contra Costa, California, CA",
+    "tier": "watch",
+    "firstSeen": 1798496695315,
+    "lastAlertedAt": 1798496695315,
+    "issueNumber": 3617
+  },
+  "WAQI|7635": {
+    "region": "Shreveport Downtown Airport site, Louisiana, USA, US",
+    "tier": "alert",
+    "firstSeen": 1798496695315,
+    "lastAlertedAt": 1798496695315,
+    "issueNumber": 3618
+  },
+  "WAQI|6518": {
+    "region": "Thibodaux site, Louisiana, USA, US",
+    "tier": "watch",
+    "firstSeen": 1798496695315,
+    "lastAlertedAt": 1798496695315,
+    "issueNumber": 3619
+  },
+  "WAQI|9627": {
+    "region": "Daniela Banu NCore, Broward, Florida, USA, US",
+    "tier": "alert",
+    "firstSeen": 1798496695315,
+    "lastAlertedAt": 1798496695315,
+    "issueNumber": 3620
+  },
+  "FORECAST|US|AZ|Nogales": {
+    "region": "Nogales, AZ",
+    "tier": "watch",
+    "firstSeen": 1798496695315,
+    "lastAlertedAt": 1798496695315,
+    "issueNumber": 3621
+  },
+  "FORECAST|US|AZ|Phoenix": {
     "region": "Phoenix, AZ",
-    "tier": "watch",
-    "firstSeen": 1798439017744,
-    "lastAlertedAt": 1798439017744,
-    "issueNumber": 3604
-  },
-  "US|CA|Portola": {
-    "region": "Portola, CA",
     "tier": "alert",
-    "firstSeen": 1798439017744,
-    "lastAlertedAt": 1798439017744,
-    "issueNumber": 3605
-  },
-  "WAQI|79": {
-    "region": "John Day, Oregon, USA, US",
-    "tier": "alert",
-    "firstSeen": 1798439017744,
-    "lastAlertedAt": 1798439017744,
-    "issueNumber": 3606
-  },
-  "WAQI|-1882396": {
-    "region": "UACJ_IIT, null",
-    "tier": "alert",
-    "firstSeen": 1798439017744,
-    "lastAlertedAt": 1798439017744,
-    "issueNumber": 3607
-  },
-  "WAQI|-662017": {
-    "region": "Richmond Street West, null",
-    "tier": "alert",
-    "firstSeen": 1798439017744,
-    "lastAlertedAt": 1798439017744,
-    "issueNumber": 3608
-  },
-  "WAQI|-2215303": {
-    "region": "Saint Matthews, null",
-    "tier": "watch",
-    "firstSeen": 1798439017744,
-    "lastAlertedAt": 1798439017744,
-    "issueNumber": 3609
-  },
-  "WAQI|-514123": {
-    "region": "Treehouse Village Ecohousing, Bridgewater, NS, null",
-    "tier": "watch",
-    "firstSeen": 1798439017744,
-    "lastAlertedAt": 1798439017744,
-    "issueNumber": 3610
-  },
-  "WAQI|-3334957": {
-    "region": "UACJ_Centro Comunitario, null",
-    "tier": "alert",
-    "firstSeen": 1798439017744,
-    "lastAlertedAt": 1798439017744,
-    "issueNumber": 3611
-  },
-  "WAQI|-2854876": {
-    "region": "Western Ave., null",
-    "tier": "watch",
-    "firstSeen": 1798439017744,
-    "lastAlertedAt": 1798439017744,
-    "issueNumber": 3612
-  },
-  "WAQI|-524650": {
-    "region": "4e Avenue Est, null",
-    "tier": "watch",
-    "firstSeen": 1798439017744,
-    "lastAlertedAt": 1798439017744,
-    "issueNumber": 3613
-  },
-  "WAQI|5358": {
-    "region": "Portola - Gulling Street, Plumas, California, null",
-    "tier": "alert",
-    "firstSeen": 1798439017744,
-    "lastAlertedAt": 1798439017744,
-    "issueNumber": 3614
+    "firstSeen": 1798496695315,
+    "lastAlertedAt": 1798496695315,
+    "issueNumber": 3622
   }
 }
