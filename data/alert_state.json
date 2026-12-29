@@ -6,13 +6,6 @@
     "lastAlertedAt": 1798496695315,
     "issueNumber": 3435
   },
-  "WAQI|-503584": {
-    "region": "Mill City, null",
-    "tier": "alert",
-    "firstSeen": 1798178213035,
-    "lastAlertedAt": 1798496695315,
-    "issueNumber": 3513
-  },
   "WAQI|-566278": {
     "region": "Rue Nolin, null",
     "tier": "alert",
@@ -27,20 +20,6 @@
     "lastAlertedAt": 1798496695315,
     "issueNumber": 3615
   },
-  "US|NJ|Southeast Burlington and Ocean Counties": {
-    "region": "Southeast Burlington and Ocean Counties, NJ",
-    "tier": "watch",
-    "firstSeen": 1798496695315,
-    "lastAlertedAt": 1798496695315,
-    "issueNumber": 3616
-  },
-  "WAQI|3897": {
-    "region": "San Pablo-Rumrill, Contra Costa, California, CA",
-    "tier": "watch",
-    "firstSeen": 1798496695315,
-    "lastAlertedAt": 1798496695315,
-    "issueNumber": 3617
-  },
   "WAQI|7635": {
     "region": "Shreveport Downtown Airport site, Louisiana, USA, US",
     "tier": "alert",
@@ -50,24 +29,10 @@
   },
   "WAQI|6518": {
     "region": "Thibodaux site, Louisiana, USA, US",
-    "tier": "watch",
-    "firstSeen": 1798496695315,
-    "lastAlertedAt": 1798496695315,
-    "issueNumber": 3619
-  },
-  "WAQI|9627": {
-    "region": "Daniela Banu NCore, Broward, Florida, USA, US",
     "tier": "alert",
     "firstSeen": 1798496695315,
-    "lastAlertedAt": 1798496695315,
-    "issueNumber": 3620
-  },
-  "FORECAST|US|AZ|Nogales": {
-    "region": "Nogales, AZ",
-    "tier": "watch",
-    "firstSeen": 1798496695315,
-    "lastAlertedAt": 1798496695315,
-    "issueNumber": 3621
+    "lastAlertedAt": 1798527677545,
+    "issueNumber": 3619
   },
   "FORECAST|US|AZ|Phoenix": {
     "region": "Phoenix, AZ",
@@ -75,5 +40,117 @@
     "firstSeen": 1798496695315,
     "lastAlertedAt": 1798496695315,
     "issueNumber": 3622
+  },
+  "US|NM|Albuquerque": {
+    "region": "Albuquerque, NM",
+    "tier": "watch",
+    "firstSeen": 1798527677545,
+    "lastAlertedAt": 1798527677545,
+    "issueNumber": 3623
+  },
+  "US|CA|Calexico": {
+    "region": "Calexico, CA",
+    "tier": "watch",
+    "firstSeen": 1798527677545,
+    "lastAlertedAt": 1798527677545,
+    "issueNumber": 3624
+  },
+  "US|CA|Imperial Valley": {
+    "region": "Imperial Valley, CA",
+    "tier": "watch",
+    "firstSeen": 1798527677545,
+    "lastAlertedAt": 1798527677545,
+    "issueNumber": 3625
+  },
+  "US|OR|John Day": {
+    "region": "John Day, OR",
+    "tier": "watch",
+    "firstSeen": 1798527677545,
+    "lastAlertedAt": 1798527677545,
+    "issueNumber": 3626
+  },
+  "US|AR|Little Rock-North Little Rock": {
+    "region": "Little Rock-North Little Rock, AR",
+    "tier": "watch",
+    "firstSeen": 1798527677545,
+    "lastAlertedAt": 1798527677545,
+    "issueNumber": 3627
+  },
+  "US|AZ|Nogales": {
+    "region": "Nogales, AZ",
+    "tier": "watch",
+    "firstSeen": 1798527677545,
+    "lastAlertedAt": 1798527677545,
+    "issueNumber": 3628
+  },
+  "US|LA|Thibodaux": {
+    "region": "Thibodaux, LA",
+    "tier": "alert",
+    "firstSeen": 1798527677545,
+    "lastAlertedAt": 1798527677545,
+    "issueNumber": 3629
+  },
+  "WAQI|-515179": {
+    "region": "South Overton, null",
+    "tier": "watch",
+    "firstSeen": 1798527677545,
+    "lastAlertedAt": 1798527677545,
+    "issueNumber": 3630
+  },
+  "WAQI|-563551": {
+    "region": "Fire Station 56, null",
+    "tier": "watch",
+    "firstSeen": 1798527677545,
+    "lastAlertedAt": 1798527677545,
+    "issueNumber": 3631
+  },
+  "WAQI|79": {
+    "region": "John Day, Oregon, USA, US",
+    "tier": "watch",
+    "firstSeen": 1798527677545,
+    "lastAlertedAt": 1798527677545,
+    "issueNumber": 3632
+  },
+  "WAQI|-1882396": {
+    "region": "UACJ_IIT, null",
+    "tier": "watch",
+    "firstSeen": 1798527677545,
+    "lastAlertedAt": 1798527677545,
+    "issueNumber": 3633
+  },
+  "WAQI|-3334957": {
+    "region": "UACJ_Centro Comunitario, null",
+    "tier": "watch",
+    "firstSeen": 1798527677545,
+    "lastAlertedAt": 1798527677545,
+    "issueNumber": 3634
+  },
+  "WAQI|9514": {
+    "region": "KNI-Topeka, Kansas, USA, US",
+    "tier": "alert",
+    "firstSeen": 1798527677545,
+    "lastAlertedAt": 1798527677545,
+    "issueNumber": 3635
+  },
+  "WAQI|4213": {
+    "region": "Golden Helipad, British Comlumbia, Canada, CA",
+    "tier": "watch",
+    "firstSeen": 1798527677545,
+    "lastAlertedAt": 1798527677545,
+    "issueNumber": 3636
+  },
+  "WAQI|7432": {
+    "region": "Jackson NCORE, Mississippi, USA, US",
+    "tier": "watch",
+    "firstSeen": 1798527677545,
+    "lastAlertedAt": 1798527677545,
+    "issueNumber": 3637
+  },
+  "WAQI|7383": {
+    "region": "Parr, Arkansas, USA, US",
+    "tier": "watch",
+    "firstSeen": 1798527677545,
+    "lastAlertedAt": 1798527677545,
+    "issueNumber": 3638
   }
 }
