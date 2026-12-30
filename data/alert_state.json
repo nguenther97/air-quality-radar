@@ -3,36 +3,29 @@
     "region": "Sisters Forest Service SensOR, null",
     "tier": "alert",
     "firstSeen": 1797980571186,
-    "lastAlertedAt": 1798496695315,
+    "lastAlertedAt": 1798611533667,
     "issueNumber": 3435
   },
   "WAQI|-566278": {
     "region": "Rue Nolin, null",
     "tier": "alert",
     "firstSeen": 1798409663606,
-    "lastAlertedAt": 1798496695315,
+    "lastAlertedAt": 1798611533667,
     "issueNumber": 3600
   },
   "WAQI|7635": {
     "region": "Shreveport Downtown Airport site, Louisiana, USA, US",
     "tier": "alert",
     "firstSeen": 1798496695315,
-    "lastAlertedAt": 1798496695315,
+    "lastAlertedAt": 1798611533667,
     "issueNumber": 3618
   },
   "FORECAST|US|AZ|Phoenix": {
     "region": "Phoenix, AZ",
     "tier": "alert",
     "firstSeen": 1798496695315,
-    "lastAlertedAt": 1798496695315,
+    "lastAlertedAt": 1798611533667,
     "issueNumber": 3622
-  },
-  "WAQI|5437": {
-    "region": "Rouyn-Noranda - secteur du centre-ville, Quebec, Canada, CA",
-    "tier": "alert",
-    "firstSeen": 1798574147314,
-    "lastAlertedAt": 1798574147314,
-    "issueNumber": 3639
   },
   "FORECAST|US|CA|Brawley": {
     "region": "Brawley, CA",
@@ -82,5 +75,82 @@
     "firstSeen": 1798574147314,
     "lastAlertedAt": 1798574147314,
     "issueNumber": 3646
+  },
+  "US|ID|Pinehurst": {
+    "region": "Pinehurst, ID",
+    "tier": "watch",
+    "firstSeen": 1798611533667,
+    "lastAlertedAt": 1798611533667,
+    "issueNumber": 3647
+  },
+  "US|MT|Seeley Lake": {
+    "region": "Seeley Lake, MT",
+    "tier": "watch",
+    "firstSeen": 1798611533667,
+    "lastAlertedAt": 1798611533667,
+    "issueNumber": 3648
+  },
+  "WAQI|-1882399": {
+    "region": "UACJ_Babicora, null",
+    "tier": "alert",
+    "firstSeen": 1798611533667,
+    "lastAlertedAt": 1798611533667,
+    "issueNumber": 3649
+  },
+  "WAQI|-1666027": {
+    "region": "I-10 W, null",
+    "tier": "alert",
+    "firstSeen": 1798611533667,
+    "lastAlertedAt": 1798611533667,
+    "issueNumber": 3650
+  },
+  "WAQI|-662017": {
+    "region": "Richmond Street West, null",
+    "tier": "alert",
+    "firstSeen": 1798611533667,
+    "lastAlertedAt": 1798611533667,
+    "issueNumber": 3651
+  },
+  "WAQI|7623": {
+    "region": "Pine, Idaho, USA, US",
+    "tier": "watch",
+    "firstSeen": 1798611533667,
+    "lastAlertedAt": 1798611533667,
+    "issueNumber": 3652
+  },
+  "WAQI|-529093": {
+    "region": "Moody Neighborhood Library, null",
+    "tier": "watch",
+    "firstSeen": 1798611533667,
+    "lastAlertedAt": 1798611533667,
+    "issueNumber": 3653
+  },
+  "US-MT-Missoula": {
+    "region": "Missoula, MT",
+    "tier": "watch",
+    "firstSeen": 1798611533667,
+    "lastAlertedAt": 1798611533667,
+    "issueNumber": 3654
+  },
+  "US-WA-Spokane": {
+    "region": "Spokane, WA",
+    "tier": "watch",
+    "firstSeen": 1798611533667,
+    "lastAlertedAt": 1798611533667,
+    "issueNumber": 3655
+  },
+  "US-OR-Bend": {
+    "region": "Bend, OR",
+    "tier": "alert",
+    "firstSeen": 1798611533667,
+    "lastAlertedAt": 1798611533667,
+    "issueNumber": 3656
+  },
+  "US-TX-Houston": {
+    "region": "Houston, TX",
+    "tier": "watch",
+    "firstSeen": 1798611533667,
+    "lastAlertedAt": 1798611533667,
+    "issueNumber": 3657
   }
 }
