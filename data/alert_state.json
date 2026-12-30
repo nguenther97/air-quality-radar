@@ -13,13 +13,6 @@
     "lastAlertedAt": 1798611533667,
     "issueNumber": 3600
   },
-  "WAQI|7635": {
-    "region": "Shreveport Downtown Airport site, Louisiana, USA, US",
-    "tier": "alert",
-    "firstSeen": 1798496695315,
-    "lastAlertedAt": 1798611533667,
-    "issueNumber": 3618
-  },
   "FORECAST|US|AZ|Phoenix": {
     "region": "Phoenix, AZ",
     "tier": "alert",
@@ -76,81 +69,39 @@
     "lastAlertedAt": 1798574147314,
     "issueNumber": 3646
   },
-  "US|ID|Pinehurst": {
-    "region": "Pinehurst, ID",
+  "US|ID|Kamiah - Nez Perce Reservation": {
+    "region": "Kamiah - Nez Perce Reservation, ID",
     "tier": "watch",
-    "firstSeen": 1798611533667,
-    "lastAlertedAt": 1798611533667,
-    "issueNumber": 3647
+    "firstSeen": 1798658935640,
+    "lastAlertedAt": 1798658935640,
+    "issueNumber": 3658
   },
-  "US|MT|Seeley Lake": {
-    "region": "Seeley Lake, MT",
-    "tier": "watch",
-    "firstSeen": 1798611533667,
-    "lastAlertedAt": 1798611533667,
-    "issueNumber": 3648
-  },
-  "WAQI|-1882399": {
-    "region": "UACJ_Babicora, null",
+  "US|CA|Owens Lake": {
+    "region": "Owens Lake, CA",
     "tier": "alert",
-    "firstSeen": 1798611533667,
-    "lastAlertedAt": 1798611533667,
-    "issueNumber": 3649
+    "firstSeen": 1798658935640,
+    "lastAlertedAt": 1798658935640,
+    "issueNumber": 3659
   },
-  "WAQI|-1666027": {
-    "region": "I-10 W, null",
+  "WAQI|-3334960": {
+    "region": "UACJ_IIT, null",
     "tier": "alert",
-    "firstSeen": 1798611533667,
-    "lastAlertedAt": 1798611533667,
-    "issueNumber": 3650
+    "firstSeen": 1798658935640,
+    "lastAlertedAt": 1798658935640,
+    "issueNumber": 3660
   },
-  "WAQI|-662017": {
-    "region": "Richmond Street West, null",
-    "tier": "alert",
-    "firstSeen": 1798611533667,
-    "lastAlertedAt": 1798611533667,
-    "issueNumber": 3651
-  },
-  "WAQI|7623": {
-    "region": "Pine, Idaho, USA, US",
+  "WAQI|7358": {
+    "region": "Branch Street, Missouri, USA, US",
     "tier": "watch",
-    "firstSeen": 1798611533667,
-    "lastAlertedAt": 1798611533667,
-    "issueNumber": 3652
+    "firstSeen": 1798658935640,
+    "lastAlertedAt": 1798658935640,
+    "issueNumber": 3661
   },
-  "WAQI|-529093": {
-    "region": "Moody Neighborhood Library, null",
+  "WAQI|105": {
+    "region": "13th St, Clarkston, Washington, USA, US",
     "tier": "watch",
-    "firstSeen": 1798611533667,
-    "lastAlertedAt": 1798611533667,
-    "issueNumber": 3653
-  },
-  "US-MT-Missoula": {
-    "region": "Missoula, MT",
-    "tier": "watch",
-    "firstSeen": 1798611533667,
-    "lastAlertedAt": 1798611533667,
-    "issueNumber": 3654
-  },
-  "US-WA-Spokane": {
-    "region": "Spokane, WA",
-    "tier": "watch",
-    "firstSeen": 1798611533667,
-    "lastAlertedAt": 1798611533667,
-    "issueNumber": 3655
-  },
-  "US-OR-Bend": {
-    "region": "Bend, OR",
-    "tier": "alert",
-    "firstSeen": 1798611533667,
-    "lastAlertedAt": 1798611533667,
-    "issueNumber": 3656
-  },
-  "US-TX-Houston": {
-    "region": "Houston, TX",
-    "tier": "watch",
-    "firstSeen": 1798611533667,
-    "lastAlertedAt": 1798611533667,
-    "issueNumber": 3657
+    "firstSeen": 1798658935640,
+    "lastAlertedAt": 1798658935640,
+    "issueNumber": 3662
   }
 }
