@@ -55,13 +55,6 @@
     "lastAlertedAt": 1798574147314,
     "issueNumber": 3644
   },
-  "FORECAST|US|AZ|Nogales": {
-    "region": "Nogales, AZ",
-    "tier": "watch",
-    "firstSeen": 1798574147314,
-    "lastAlertedAt": 1798574147314,
-    "issueNumber": 3645
-  },
   "FORECAST|US|CA|Westmorland": {
     "region": "Westmorland, CA",
     "tier": "watch",
@@ -69,39 +62,102 @@
     "lastAlertedAt": 1798574147314,
     "issueNumber": 3646
   },
-  "US|ID|Kamiah - Nez Perce Reservation": {
-    "region": "Kamiah - Nez Perce Reservation, ID",
+  "US|GA|Brunswick": {
+    "region": "Brunswick, GA",
     "tier": "watch",
-    "firstSeen": 1798658935640,
-    "lastAlertedAt": 1798658935640,
-    "issueNumber": 3658
+    "firstSeen": 1798697743609,
+    "lastAlertedAt": 1798697743609,
+    "issueNumber": 3663
   },
-  "US|CA|Owens Lake": {
-    "region": "Owens Lake, CA",
+  "US|IN|Indianapolis": {
+    "region": "Indianapolis, IN",
+    "tier": "watch",
+    "firstSeen": 1798697743609,
+    "lastAlertedAt": 1798697743609,
+    "issueNumber": 3664
+  },
+  "US|AZ|Nogales": {
+    "region": "Nogales, AZ",
+    "tier": "watch",
+    "firstSeen": 1798697743609,
+    "lastAlertedAt": 1798697743609,
+    "issueNumber": 3665
+  },
+  "WAQI|-3334957": {
+    "region": "UACJ_Centro Comunitario, null",
     "tier": "alert",
-    "firstSeen": 1798658935640,
-    "lastAlertedAt": 1798658935640,
-    "issueNumber": 3659
+    "firstSeen": 1798697743609,
+    "lastAlertedAt": 1798697743609,
+    "issueNumber": 3666
   },
-  "WAQI|-3334960": {
+  "WAQI|13979": {
+    "region": "Edmonton McCauley, Alberta, Canada, CA",
+    "tier": "watch",
+    "firstSeen": 1798697743609,
+    "lastAlertedAt": 1798697743609,
+    "issueNumber": 3667
+  },
+  "WAQI|-470470": {
+    "region": "Auburn-29th Street, WA",
+    "tier": "watch",
+    "firstSeen": 1798697743609,
+    "lastAlertedAt": 1798697743609,
+    "issueNumber": 3668
+  },
+  "WAQI|7324": {
+    "region": "Indpls-Washington Park, Indiana, USA, US",
+    "tier": "alert",
+    "firstSeen": 1798697743609,
+    "lastAlertedAt": 1798697743609,
+    "issueNumber": 3669
+  },
+  "WAQI|7432": {
+    "region": "Jackson NCORE, Mississippi, USA, US",
+    "tier": "watch",
+    "firstSeen": 1798697743609,
+    "lastAlertedAt": 1798697743609,
+    "issueNumber": 3670
+  },
+  "WAQI|-1882396": {
     "region": "UACJ_IIT, null",
     "tier": "alert",
-    "firstSeen": 1798658935640,
-    "lastAlertedAt": 1798658935640,
-    "issueNumber": 3660
+    "firstSeen": 1798697743609,
+    "lastAlertedAt": 1798697743609,
+    "issueNumber": 3671
   },
-  "WAQI|7358": {
-    "region": "Branch Street, Missouri, USA, US",
+  "WAQI|-558118": {
+    "region": "Hanes, null",
     "tier": "watch",
-    "firstSeen": 1798658935640,
-    "lastAlertedAt": 1798658935640,
-    "issueNumber": 3661
+    "firstSeen": 1798697743609,
+    "lastAlertedAt": 1798697743609,
+    "issueNumber": 3672
   },
-  "WAQI|105": {
-    "region": "13th St, Clarkston, Washington, USA, US",
+  "WAQI|-662017": {
+    "region": "Richmond Street West, null",
     "tier": "watch",
-    "firstSeen": 1798658935640,
-    "lastAlertedAt": 1798658935640,
-    "issueNumber": 3662
+    "firstSeen": 1798697743609,
+    "lastAlertedAt": 1798697743609,
+    "issueNumber": 3673
+  },
+  "CA-QC-Montreal": {
+    "region": "Montreal, QC",
+    "tier": "alert",
+    "firstSeen": 1798697743609,
+    "lastAlertedAt": 1798697743609,
+    "issueNumber": 3674
+  },
+  "US-OR-Bend": {
+    "region": "Bend, OR",
+    "tier": "watch",
+    "firstSeen": 1798697743609,
+    "lastAlertedAt": 1798697743609,
+    "issueNumber": 3675
+  },
+  "US-CA-Los Angeles": {
+    "region": "Los Angeles, CA",
+    "tier": "watch",
+    "firstSeen": 1798697743609,
+    "lastAlertedAt": 1798697743609,
+    "issueNumber": 3676
   }
 }
