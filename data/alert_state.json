@@ -3,21 +3,21 @@
     "region": "Sisters Forest Service SensOR, null",
     "tier": "alert",
     "firstSeen": 1797980571186,
-    "lastAlertedAt": 1798611533667,
+    "lastAlertedAt": 1798727812543,
     "issueNumber": 3435
   },
   "WAQI|-566278": {
     "region": "Rue Nolin, null",
     "tier": "alert",
     "firstSeen": 1798409663606,
-    "lastAlertedAt": 1798611533667,
+    "lastAlertedAt": 1798727812543,
     "issueNumber": 3600
   },
   "FORECAST|US|AZ|Phoenix": {
     "region": "Phoenix, AZ",
     "tier": "alert",
     "firstSeen": 1798496695315,
-    "lastAlertedAt": 1798611533667,
+    "lastAlertedAt": 1798727812543,
     "issueNumber": 3622
   },
   "FORECAST|US|CA|Brawley": {
@@ -26,13 +26,6 @@
     "firstSeen": 1798574147314,
     "lastAlertedAt": 1798574147314,
     "issueNumber": 3640
-  },
-  "FORECAST|US|CA|Calexico": {
-    "region": "Calexico, CA",
-    "tier": "watch",
-    "firstSeen": 1798574147314,
-    "lastAlertedAt": 1798574147314,
-    "issueNumber": 3641
   },
   "FORECAST|US|CA|El Centro": {
     "region": "El Centro, CA",
@@ -62,33 +55,12 @@
     "lastAlertedAt": 1798574147314,
     "issueNumber": 3646
   },
-  "US|GA|Brunswick": {
-    "region": "Brunswick, GA",
-    "tier": "watch",
-    "firstSeen": 1798697743609,
-    "lastAlertedAt": 1798697743609,
-    "issueNumber": 3663
-  },
-  "US|IN|Indianapolis": {
-    "region": "Indianapolis, IN",
-    "tier": "watch",
-    "firstSeen": 1798697743609,
-    "lastAlertedAt": 1798697743609,
-    "issueNumber": 3664
-  },
   "US|AZ|Nogales": {
     "region": "Nogales, AZ",
     "tier": "watch",
     "firstSeen": 1798697743609,
     "lastAlertedAt": 1798697743609,
     "issueNumber": 3665
-  },
-  "WAQI|-3334957": {
-    "region": "UACJ_Centro Comunitario, null",
-    "tier": "alert",
-    "firstSeen": 1798697743609,
-    "lastAlertedAt": 1798697743609,
-    "issueNumber": 3666
   },
   "WAQI|13979": {
     "region": "Edmonton McCauley, Alberta, Canada, CA",
@@ -97,67 +69,109 @@
     "lastAlertedAt": 1798697743609,
     "issueNumber": 3667
   },
-  "WAQI|-470470": {
-    "region": "Auburn-29th Street, WA",
-    "tier": "watch",
-    "firstSeen": 1798697743609,
-    "lastAlertedAt": 1798697743609,
-    "issueNumber": 3668
-  },
-  "WAQI|7324": {
-    "region": "Indpls-Washington Park, Indiana, USA, US",
-    "tier": "alert",
-    "firstSeen": 1798697743609,
-    "lastAlertedAt": 1798697743609,
-    "issueNumber": 3669
-  },
-  "WAQI|7432": {
-    "region": "Jackson NCORE, Mississippi, USA, US",
-    "tier": "watch",
-    "firstSeen": 1798697743609,
-    "lastAlertedAt": 1798697743609,
-    "issueNumber": 3670
-  },
   "WAQI|-1882396": {
     "region": "UACJ_IIT, null",
-    "tier": "alert",
+    "tier": "watch",
     "firstSeen": 1798697743609,
     "lastAlertedAt": 1798697743609,
     "issueNumber": 3671
   },
-  "WAQI|-558118": {
-    "region": "Hanes, null",
-    "tier": "watch",
-    "firstSeen": 1798697743609,
-    "lastAlertedAt": 1798697743609,
-    "issueNumber": 3672
-  },
-  "WAQI|-662017": {
-    "region": "Richmond Street West, null",
-    "tier": "watch",
-    "firstSeen": 1798697743609,
-    "lastAlertedAt": 1798697743609,
-    "issueNumber": 3673
-  },
   "CA-QC-Montreal": {
     "region": "Montreal, QC",
-    "tier": "alert",
+    "tier": "watch",
     "firstSeen": 1798697743609,
     "lastAlertedAt": 1798697743609,
     "issueNumber": 3674
   },
-  "US-OR-Bend": {
-    "region": "Bend, OR",
+  "US|NM|Albuquerque": {
+    "region": "Albuquerque, NM",
     "tier": "watch",
-    "firstSeen": 1798697743609,
-    "lastAlertedAt": 1798697743609,
-    "issueNumber": 3675
+    "firstSeen": 1798727812543,
+    "lastAlertedAt": 1798727812543,
+    "issueNumber": 3677
   },
-  "US-CA-Los Angeles": {
-    "region": "Los Angeles, CA",
+  "CA|IABOA|Drayton Valley": {
+    "region": "Drayton Valley, CA",
     "tier": "watch",
-    "firstSeen": 1798697743609,
-    "lastAlertedAt": 1798697743609,
-    "issueNumber": 3676
+    "firstSeen": 1798727812543,
+    "lastAlertedAt": 1798727812543,
+    "issueNumber": 3678
+  },
+  "WAQI|-470440": {
+    "region": "Clínica de Nutrición, null",
+    "tier": "alert",
+    "firstSeen": 1798727812543,
+    "lastAlertedAt": 1798727812543,
+    "issueNumber": 3679
+  },
+  "WAQI|7327": {
+    "region": "Indpls-W.18th St, Indiana, USA, US",
+    "tier": "watch",
+    "firstSeen": 1798727812543,
+    "lastAlertedAt": 1798727812543,
+    "issueNumber": 3680
+  },
+  "WAQI|7358": {
+    "region": "Branch Street, Missouri, USA, US",
+    "tier": "watch",
+    "firstSeen": 1798727812543,
+    "lastAlertedAt": 1798727812543,
+    "issueNumber": 3681
+  },
+  "WAQI|8391": {
+    "region": "Nogales Post Office, Arizona, USA, US",
+    "tier": "watch",
+    "firstSeen": 1798727812543,
+    "lastAlertedAt": 1798727812543,
+    "issueNumber": 3682
+  },
+  "WAQI|5476": {
+    "region": "Bruderheim, Alberta, Canada, CA",
+    "tier": "watch",
+    "firstSeen": 1798727812543,
+    "lastAlertedAt": 1798727812543,
+    "issueNumber": 3683
+  },
+  "WAQI|-881590": {
+    "region": "South Chicago 1, null",
+    "tier": "watch",
+    "firstSeen": 1798727812543,
+    "lastAlertedAt": 1798727812543,
+    "issueNumber": 3684
+  },
+  "WAQI|-881524": {
+    "region": "Riverdale 3, null",
+    "tier": "alert",
+    "firstSeen": 1798727812543,
+    "lastAlertedAt": 1798727812543,
+    "issueNumber": 3685
+  },
+  "WAQI|-2626660": {
+    "region": "Sand Point Weather, null",
+    "tier": "watch",
+    "firstSeen": 1798727812543,
+    "lastAlertedAt": 1798727812543,
+    "issueNumber": 3686
+  },
+  "WAQI|5481": {
+    "region": "Drayton Valley, Alberta, Canada, CA",
+    "tier": "watch",
+    "firstSeen": 1798727812543,
+    "lastAlertedAt": 1798727812543,
+    "issueNumber": 3687
+  },
+  "CA-ON-Toronto": {
+    "region": "Toronto, ON",
+    "tier": "watch",
+    "firstSeen": 1798727812543,
+    "lastAlertedAt": 1798727812543,
+    "issueNumber": 3688
+  },
+  "US-MN-Minneapolis": {
+    "region": "Minneapolis-St. Paul, MN",
+    "tier": "watch",
+    "firstSeen": 1798727812543,
+    "lastAlertedAt": 1798727812543,
+    "issueNumber": 3689
   }
 }
