@@ -3,126 +3,112 @@
     "region": "Sisters Forest Service SensOR, null",
     "tier": "alert",
     "firstSeen": 1797980571186,
-    "lastAlertedAt": 1798727812543,
+    "lastAlertedAt": 1798897164331,
     "issueNumber": 3435
   },
   "WAQI|-566278": {
     "region": "Rue Nolin, null",
     "tier": "alert",
     "firstSeen": 1798409663606,
-    "lastAlertedAt": 1798727812543,
+    "lastAlertedAt": 1798897164331,
     "issueNumber": 3600
   },
-  "FORECAST|US|AZ|Phoenix": {
-    "region": "Phoenix, AZ",
+  "US|SC|Greenville-Spartanburg": {
+    "region": "Greenville-Spartanburg, SC",
+    "tier": "watch",
+    "firstSeen": 1798897164331,
+    "lastAlertedAt": 1798897164331,
+    "issueNumber": 3808
+  },
+  "US|FL|Jacksonville": {
+    "region": "Jacksonville, FL",
+    "tier": "watch",
+    "firstSeen": 1798897164331,
+    "lastAlertedAt": 1798897164331,
+    "issueNumber": 3809
+  },
+  "US|NC|Rowan County": {
+    "region": "Rowan County, NC",
+    "tier": "watch",
+    "firstSeen": 1798897164331,
+    "lastAlertedAt": 1798897164331,
+    "issueNumber": 3810
+  },
+  "WAQI|-515179": {
+    "region": "South Overton, null",
+    "tier": "watch",
+    "firstSeen": 1798897164331,
+    "lastAlertedAt": 1798897164331,
+    "issueNumber": 3811
+  },
+  "WAQI|9628": {
+    "region": "Kooker Park, Jacksonville, Duval, Florida, USA, US",
+    "tier": "watch",
+    "firstSeen": 1798897164331,
+    "lastAlertedAt": 1798897164331,
+    "issueNumber": 3812
+  },
+  "WAQI|-399688": {
+    "region": "Walgrove ES (7603), null",
+    "tier": "watch",
+    "firstSeen": 1798897164331,
+    "lastAlertedAt": 1798897164331,
+    "issueNumber": 3813
+  },
+  "WAQI|-1984750": {
+    "region": "West Beacon, null",
     "tier": "alert",
-    "firstSeen": 1798496695315,
-    "lastAlertedAt": 1798727812543,
-    "issueNumber": 3622
+    "firstSeen": 1798897164331,
+    "lastAlertedAt": 1798897164331,
+    "issueNumber": 3814
   },
-  "WAQI|-470440": {
-    "region": "Clínica de Nutrición, null",
+  "WAQI|6286": {
+    "region": "Lake City - Veterans Domicile, Columbia, Florida, USA, US",
+    "tier": "watch",
+    "firstSeen": 1798897164331,
+    "lastAlertedAt": 1798897164331,
+    "issueNumber": 3815
+  },
+  "WAQI|-2211553": {
+    "region": "Armstrong Site (Solar), null",
+    "tier": "watch",
+    "firstSeen": 1798897164331,
+    "lastAlertedAt": 1798897164331,
+    "issueNumber": 3816
+  },
+  "WAQI|-3029236": {
+    "region": "4e Rue, null",
+    "tier": "watch",
+    "firstSeen": 1798897164331,
+    "lastAlertedAt": 1798897164331,
+    "issueNumber": 3817
+  },
+  "WAQI|13138": {
+    "region": "Rockwell, North Carolina, USA, US",
+    "tier": "watch",
+    "firstSeen": 1798897164331,
+    "lastAlertedAt": 1798897164331,
+    "issueNumber": 3818
+  },
+  "WAQI|-1666024": {
+    "region": "Southside Rd., null",
     "tier": "alert",
-    "firstSeen": 1798727812543,
-    "lastAlertedAt": 1798727812543,
-    "issueNumber": 3679
+    "firstSeen": 1798897164331,
+    "lastAlertedAt": 1798897164331,
+    "issueNumber": 3819
   },
-  "WAQI|7327": {
-    "region": "Indpls-W.18th St, Indiana, USA, US",
+  "WAQI|7482": {
+    "region": "TK Gregg, South Carolina, USA, US",
     "tier": "watch",
-    "firstSeen": 1798727812543,
-    "lastAlertedAt": 1798727812543,
-    "issueNumber": 3680
+    "firstSeen": 1798897164331,
+    "lastAlertedAt": 1798897164331,
+    "issueNumber": 3820
   },
-  "US|CA|Big Bear Lake": {
-    "region": "Big Bear Lake, CA",
-    "tier": "watch",
-    "firstSeen": 1798760059459,
-    "lastAlertedAt": 1798760059459,
-    "issueNumber": 3690
-  },
-  "US|IN|Indianapolis": {
-    "region": "Indianapolis, IN",
-    "tier": "watch",
-    "firstSeen": 1798760059459,
-    "lastAlertedAt": 1798760059459,
-    "issueNumber": 3691
-  },
-  "CA|IACMW|Edson": {
-    "region": "Edson, CA",
-    "tier": "watch",
-    "firstSeen": 1798760059459,
-    "lastAlertedAt": 1798760059459,
-    "issueNumber": 3692
-  },
-  "CA|IAEJS|Red Deer": {
-    "region": "Red Deer, AB",
-    "tier": "watch",
-    "firstSeen": 1798760059459,
-    "lastAlertedAt": 1798760059459,
-    "issueNumber": 3693
-  },
-  "WAQI|5900": {
-    "region": "Lancaster Downwind, Pennsylvania, USA, US",
-    "tier": "watch",
-    "firstSeen": 1798760059459,
-    "lastAlertedAt": 1798760059459,
-    "issueNumber": 3694
-  },
-  "WAQI|-498667": {
-    "region": "Misión San Juan, null",
-    "tier": "watch",
-    "firstSeen": 1798760059459,
-    "lastAlertedAt": 1798760059459,
-    "issueNumber": 3695
-  },
-  "WAQI|5485": {
-    "region": "Edson, Alberta, Canada, CA",
+  "WAQI|-524695": {
+    "region": "Farmington Community Hall, null",
     "tier": "alert",
-    "firstSeen": 1798760059459,
-    "lastAlertedAt": 1798760059459,
-    "issueNumber": 3696
-  },
-  "WAQI|-548659": {
-    "region": "Breckenridge, null",
-    "tier": "watch",
-    "firstSeen": 1798760059459,
-    "lastAlertedAt": 1798760059459,
-    "issueNumber": 3697
-  },
-  "WAQI|-662017": {
-    "region": "Richmond Street West, null",
-    "tier": "alert",
-    "firstSeen": 1798760059459,
-    "lastAlertedAt": 1798760059459,
-    "issueNumber": 3698
-  },
-  "FORECAST|US|AZ|Nogales": {
-    "region": "Nogales, AZ",
-    "tier": "alert",
-    "firstSeen": 1798760059459,
-    "lastAlertedAt": 1798760059459,
-    "issueNumber": 3699
-  },
-  "CA|AB|Edmonton": {
-    "region": "Edmonton, AB",
-    "tier": "watch",
-    "firstSeen": 1798760059459,
-    "lastAlertedAt": 1798760059459,
-    "issueNumber": 3700
-  },
-  "US|PA|Harrisburg": {
-    "region": "Harrisburg, PA",
-    "tier": "watch",
-    "firstSeen": 1798760059459,
-    "lastAlertedAt": 1798760059459,
-    "issueNumber": 3701
-  },
-  "US|CO|Denver": {
-    "region": "Denver, CO",
-    "tier": "watch",
-    "firstSeen": 1798760059459,
-    "lastAlertedAt": 1798760059459,
-    "issueNumber": 3702
+    "firstSeen": 1798897164331,
+    "lastAlertedAt": 1798897164331,
+    "issueNumber": 3821
   }
 }
